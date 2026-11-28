@@ -1,77 +1,40 @@
 {
-  "date": "2026-11-27",
-  "summary": "2 posted, 3 rejected, 0 earlier cards removed",
+  "date": "2026-11-28",
+  "summary": "2 posted, 2 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
       "designer": "Tremaine Emory",
       "brand": "Denim Tears",
-      "headline": "Denim Tears and Timberland Team Up for Two New Boots",
-      "source": "houseofheat",
-      "url": "https://houseofheat.co/timberland/denim-tears-timberland-boots-december-2026",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/bd7f5de3cc357555af9b3618809e7e34915a68c7-1600x900.png?rect=0,30,1600,840&w=1200&h=630",
-      "photo_note": "article's main photo; photo checked (1200x630)",
-      "rejected_photos": [
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/bd8c3d733cfb075ef957ff3e85177de8d426cb3f-2000x1250.png/denim-tears-x-timberland-premium-6-inch-boot-black-nubuck-emboss.png?w=320&h=200&auto=format",
-          "reason": "too small (320x200)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/6b9208729df00e52f72ed5d190869ffaefb48668-2000x1250.png/denim-tears-x-timberland-field-boot-dark-blue-denim-tb0a5pkm-06i.png?w=320&h=200&auto=format",
-          "reason": "too small (320x200)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/bd7f5de3cc357555af9b3618809e7e34915a68c7-1600x900.png/denim-tears-timberland-boots-december-2026-0.png?w=320&h=180&auto=format",
-          "reason": "too small (320x180)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/b3d6d6cf2ea3d1d59e131acc05c2613760964aab-1000x720.jpg/denim-tears-timberland-boots-december-2026-3.jpg?rect=0,1,1000,719&w=320&h=230&auto=format",
-          "reason": "too small (320x230)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/79462e3ec3d5abc7744f247a1514f812e2b0d86b-1000x592.jpg/denim-tears-timberland-boots-december-2026-7.jpg?rect=0,1,1000,591&w=320&h=189&auto=format",
-          "reason": "too small (320x189)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/f9c1fb936e0f1afec5f67f8f625f227e5af232be-1000x727.jpg/denim-tears-timberland-boots-december-2026-4.jpg?rect=1,0,998,727&w=320&h=233&auto=format",
-          "reason": "too small (320x233)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/93c38bccb2673ce3b67bf286d78f8cfc15abb794-1000x573.jpg/denim-tears-timberland-boots-december-2026-8.jpg?rect=0,1,1000,572&w=320&h=183&auto=format",
-          "reason": "too small (320x183)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/581a7d9f171a725672da96bda254988619c95e22-1000x757.jpg/denim-tears-timberland-boots-december-2026.jpg?rect=0,1,1000,756&w=320&h=242&auto=format",
-          "reason": "too small (320x242)"
-        },
-        {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/d57f0ee371ea7f5fb9ff0b34c2feb7a8ce11fa32-1000x599.jpg/denim-tears-timberland-boots-december-2026-5.jpg?rect=1,0,998,599&w=320&h=192&auto=format",
-          "reason": "too small (320x192)"
-        }
-      ]
-    },
-    {
-      "gallery": "designers",
-      "designer": "Don C",
-      "brand": "Just Don",
-      "headline": "‘Some Things You Just Don’t Take Off The Menu’: Denny’s Seems Pretty Thrilled To Have Jensen Huang Back",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/dennys-statement-jensen-huang_n_6b0878c7e4b01f494a032998",
+      "headline": "Denim Tears x Timberland 26FW『6-Inch Boot & Field Boot Denim』が12月3日より発売 [TB0A5RNWA5K / TB0A5PKM06I]",
+      "source": "uptodate",
+      "url": "https://uptodate.tokyo/denim-tears-x-timberland-26fw『6-inch-boot-field-boot-denim/",
       "result": "rejected",
-      "reason": "article text does not name this designer or brand",
+      "reason": "article is not in English (language: ja)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Ye (Kanye West)",
-      "brand": "Yeezy",
-      "headline": "Ye drops new track ‘Out Of My Mind’ after teasing at Yeezy fashion show",
-      "source": "mixmag",
-      "url": "https://mixmag.asia/read/ye-new-single-out-of-my-mind-yeezy-fashion-show-news",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "headline": "Denim Tears Wraps Timberland's 6-Inch Boot and Field Boot in Cotton Wreaths and Denim",
+      "source": "Hypebeast",
+      "url": "https://hypebeast.com/2026/11/denim-tears-timberland-6-inch-boot-field-boot-tb0a5rnwa5k-tb0a5pkm06i-release-info",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fdenim-tears-x-timberland-6-inch-boot-field-boot-release-info-001.jpg?q=90&w=800&cbr=1&fit=max",
+      "photo_note": "alt text names the designer; photo checked (800x533)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Ev Bravado & Téla D'Amore",
+      "brand": "Who Decides War",
+      "headline": "Naomi Osaka in her custom Who Decides War look ahead of her first round match for the 2026 US Open on Aug. 31.",
+      "source": "Lufkin Daily News",
+      "url": "https://lufkindailynews.com/news_reuters/national/naomi-osaka-in-her-custom-who-decides-war-look-ahead-of-her-first-round-match/image_d4de5de2-2a62-50bf-94a6-8cfbca7d544a.html",
       "result": "rejected",
       "reason": "no designer talk near the name (likely a different person)",
       "photo": "",
@@ -80,28 +43,15 @@
     },
     {
       "gallery": "designers",
-      "designer": "Joe Robinson",
-      "brand": "Joe Freshgoods",
-      "headline": "New Balance 990v7 Surfaces on Joe Freshgoods' Feet",
-      "source": "kicksundercost.com",
-      "url": "https://kicksundercost.com/news/new-balance-990v7-joe-freshgoods-look",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh’s interview for Perfect Issue 0.",
+      "source": "theperfectmagazine",
+      "url": "https://www.theperfectmagazine.com/features/itbu8b9s0enpz5k02g2s8yjhlipb93",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://kicksundercost.com/images/news/ed0d92b0f57a07dcb12d9b114ab98a8fe8e25a46.jpg",
-      "photo_note": "article's main photo; photo checked (1068x757)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Rihanna Shares Unfiltered Moments With Her Kids From Savage X Fenty Shoot: ‘Behind the Scenes With the Actual Gifts’",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/rihanna-shares-unfiltered-moments-her-090522710.html",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
+      "photo": "https://images.squarespace-cdn.com/content/v1/605c6aa462ce2d326bb1cb7b/1795866606823-WCTWKCL4CO5C69QP0CPI/Screenshot+2026-11-28+at+11.29.45.png",
+      "photo_note": "alt text names the designer; photo checked (602x874)",
       "rejected_photos": []
     }
   ],
@@ -112,8 +62,8 @@
       "result": "opens"
     },
     {
-      "designer": "Keith Herron",
-      "website": "https://advisry.shop",
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
       "result": "opens"
     },
     {
@@ -237,6 +187,11 @@
       "result": "opens"
     },
     {
+      "designer": "Keith Herron",
+      "website": "https://advisry.shop",
+      "result": "opens"
+    },
+    {
       "designer": "Heron Preston",
       "website": "https://www.heronpreston.com",
       "result": "opens"
@@ -339,11 +294,6 @@
     {
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
       "result": "opens"
     }
   ],
