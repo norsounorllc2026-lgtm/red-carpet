@@ -1,7 +1,33 @@
 {
-  "date": "2026-11-28",
-  "summary": "2 posted, 2 rejected, 0 earlier cards removed",
+  "date": "2026-11-29",
+  "summary": "2 posted, 4 rejected, 0 earlier cards removed",
   "articles": [
+    {
+      "gallery": "designers",
+      "designer": "LaQuan Smith",
+      "brand": "LaQuan Smith",
+      "headline": "Ali Larter, 50, wows in metallic silver LaQuan Smith gown",
+      "source": "Your Movie Review Guy on MSN",
+      "url": "https://www.msn.com/en-us/news/other/ali-larter-50-wows-in-metallic-silver-laquan-smith-gown/vi-AA2ir9pU",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "headline": "NEWS｜Denim Tears x Timberland 、Panini 携手《GTA VI》推出集换式卡牌系列",
+      "source": "搜狐",
+      "url": "https://www.sohu.com/a/1107678814_121124699",
+      "result": "rejected",
+      "reason": "article is not in English (language: zh-cn)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
     {
       "gallery": "designers",
       "designer": "Tremaine Emory",
@@ -17,41 +43,41 @@
     },
     {
       "gallery": "designers",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "headline": "Denim Tears Wraps Timberland's 6-Inch Boot and Field Boot in Cotton Wreaths and Denim",
-      "source": "Hypebeast",
-      "url": "https://hypebeast.com/2026/11/denim-tears-timberland-6-inch-boot-field-boot-tb0a5rnwa5k-tb0a5pkm06i-release-info",
+      "designer": "Tyler, the Creator",
+      "brand": "Golf Wang / Golf le Fleur",
+      "headline": "Tyler, The Creator’s Golf Wang Sets Century City Store Opening",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/tyler-the-creators-golf-wang-sets-century-city-store-opening/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fdenim-tears-x-timberland-6-inch-boot-field-boot-release-info-001.jpg?q=90&w=800&cbr=1&fit=max",
-      "photo_note": "alt text names the designer; photo checked (800x533)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Ev Bravado & Téla D'Amore",
-      "brand": "Who Decides War",
-      "headline": "Naomi Osaka in her custom Who Decides War look ahead of her first round match for the 2026 US Open on Aug. 31.",
-      "source": "Lufkin Daily News",
-      "url": "https://lufkindailynews.com/news_reuters/national/naomi-osaka-in-her-custom-who-decides-war-look-ahead-of-her-first-round-match/image_d4de5de2-2a62-50bf-94a6-8cfbca7d544a.html",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
+      "photo": "https://allhiphop.com/wp-content/uploads/2025/05/Tyler-the-Creator.jpg",
+      "photo_note": "article's main photo; photo checked (1200x800)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Virgil Abloh’s interview for Perfect Issue 0.",
-      "source": "theperfectmagazine",
-      "url": "https://www.theperfectmagazine.com/features/itbu8b9s0enpz5k02g2s8yjhlipb93",
+      "headline": "Shannon Abloh Reflects on Virgil Abloh’s Enduring Legacy Five Years Later",
+      "source": "AceShowbiz",
+      "url": "https://www.aceshowbiz.com/news/view/00263623.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://images.squarespace-cdn.com/content/v1/605c6aa462ce2d326bb1cb7b/1795866606823-WCTWKCL4CO5C69QP0CPI/Screenshot+2026-11-28+at+11.29.45.png",
-      "photo_note": "alt text names the designer; photo checked (602x874)",
+      "photo": "https://www.aceshowbiz.com/display/images/photo/2026/11/29/auto_00263623_1795886339.webp",
+      "photo_note": "captioned with the designer's name; photo checked (1280x800)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "ASAP Rocky Shows the Joy Fatherhood Brings in Sweet Clip With 14-Month-Old Daughter Rocki",
+      "source": "Complex",
+      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/asap-rocky-daughter-rocki-video-rihanna-watch",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     }
   ],
@@ -62,18 +88,13 @@
       "result": "opens"
     },
     {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
+      "designer": "Virgil Abloh",
+      "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
       "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
       "website": "https://fubu.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Virgil Abloh",
-      "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
@@ -294,6 +315,11 @@
     {
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     }
   ],
