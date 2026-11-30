@@ -1,90 +1,25 @@
 {
-  "date": "2026-11-29",
-  "summary": "2 posted, 4 rejected, 0 earlier cards removed",
+  "date": "2026-11-30",
+  "summary": "1 posted, 0 rejected, 0 earlier cards removed",
   "articles": [
-    {
-      "gallery": "designers",
-      "designer": "LaQuan Smith",
-      "brand": "LaQuan Smith",
-      "headline": "Ali Larter, 50, wows in metallic silver LaQuan Smith gown",
-      "source": "Your Movie Review Guy on MSN",
-      "url": "https://www.msn.com/en-us/news/other/ali-larter-50-wows-in-metallic-silver-laquan-smith-gown/vi-AA2ir9pU",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "headline": "NEWS｜Denim Tears x Timberland 、Panini 携手《GTA VI》推出集换式卡牌系列",
-      "source": "搜狐",
-      "url": "https://www.sohu.com/a/1107678814_121124699",
-      "result": "rejected",
-      "reason": "article is not in English (language: zh-cn)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "headline": "Denim Tears x Timberland 26FW『6-Inch Boot & Field Boot Denim』が12月3日より発売 [TB0A5RNWA5K / TB0A5PKM06I]",
-      "source": "uptodate",
-      "url": "https://uptodate.tokyo/denim-tears-x-timberland-26fw『6-inch-boot-field-boot-denim/",
-      "result": "rejected",
-      "reason": "article is not in English (language: ja)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "headline": "Tyler, The Creator’s Golf Wang Sets Century City Store Opening",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/tyler-the-creators-golf-wang-sets-century-city-store-opening/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://allhiphop.com/wp-content/uploads/2025/05/Tyler-the-Creator.jpg",
-      "photo_note": "article's main photo; photo checked (1200x800)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Shannon Abloh Reflects on Virgil Abloh’s Enduring Legacy Five Years Later",
-      "source": "AceShowbiz",
-      "url": "https://www.aceshowbiz.com/news/view/00263623.html",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://www.aceshowbiz.com/display/images/photo/2026/11/29/auto_00263623_1795886339.webp",
-      "photo_note": "captioned with the designer's name; photo checked (1280x800)",
-      "rejected_photos": []
-    },
     {
       "gallery": "designers",
       "designer": "Rihanna",
       "brand": "Savage X Fenty",
-      "headline": "ASAP Rocky Shows the Joy Fatherhood Brings in Sweet Clip With 14-Month-Old Daughter Rocki",
-      "source": "Complex",
-      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/asap-rocky-daughter-rocki-video-rihanna-watch",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
+      "headline": "Rihanna reveals how a rejection fueled her dream lingerie brand",
+      "source": "The News International",
+      "url": "https://www.thenews.com.pk/latest/1425780-rihanna-reveals-how-a-rejection-fueled-her-savage-x-fenty-dream",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://www.thenews.com.pk/assets/uploads/2026-11-30/1425780_040223_updates.jpg",
+      "photo_note": "article's main photo; photo checked (1200x686)",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
@@ -190,6 +125,11 @@
     {
       "designer": "Dapper Dan",
       "website": "https://dapperdanofharlem.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
       "result": "opens"
     },
     {
@@ -315,11 +255,6 @@
     {
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
       "result": "opens"
     }
   ],
