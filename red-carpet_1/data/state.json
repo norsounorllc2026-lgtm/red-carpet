@@ -49,10 +49,120 @@
     "theperfectmagazine|virgil ablohs interview for perfect issue 0": "2026-11-28",
     "allhiphop|tyler the creators golf wang sets century city store opening": "2026-11-29",
     "aceshowbiz|shannon abloh reflects on virgil ablohs enduring legacy five years later": "2026-11-29",
-    "the news international|rihanna reveals how a rejection fueled her dream lingerie brand": "2026-11-30"
+    "the news international|rihanna reveals how a rejection fueled her dream lingerie brand": "2026-11-30",
+    "texas metro news|black business christopher john rogers": "2026-12-01",
+    "gear patrol|fear of god is drawing on its adidas history for its first performance sneaker": "2026-12-01",
+    "justfreshkicks|denim tears x timberland cotton wreath pack releases december 4": "2026-12-01",
+    "hypebeast|tyler the creator takes golf wang back to the mall with a new westfield century city store": "2026-12-01",
+    "mr magazine|christina paik and rizzoli open the vault with kiss  cry virgil abloh a working archive": "2026-12-01",
+    "yahoo finance|i went and made my own line rihanna says a very big lingerie company rejected her she went on to build a billiondollar brand instead": "2026-12-01"
   },
   "next": 0,
   "carousel": [
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Christopher John Rogers",
+      "brand": "Christopher John Rogers",
+      "website": "https://www.christopherjohnrogers.com",
+      "details": "https://www.bing.com/search?q=Christopher+John+Rogers+Christopher+John+Rogers+designer",
+      "instagram": "",
+      "categories": [
+        "dresses",
+        "couture"
+      ],
+      "image": "https://wwd.com/wp-content/uploads/2025/02/Christopher-John-Rogers-A-Kaleidoscope-of-Color-in-Fashion23-2.jpg",
+      "photo_source": "",
+      "headline": "Black Business: Christopher John Rogers – Luxury Fashion Brand",
+      "url": "https://texasmetronews.com/black-business-christopher-john-rogers-luxury-fashion-brand/",
+      "source": "Texas Metro News",
+      "published": "2026-12-01T03:21:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Jerry Lorenzo",
+      "brand": "Fear of God",
+      "website": "https://fearofgod.com",
+      "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear",
+        "comfort"
+      ],
+      "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Fear-of-God-Trainer-4x3-Edited-1.webp",
+      "photo_source": "",
+      "headline": "Fear of God Is Drawing on Its Adidas History for Its First Performance Sneaker",
+      "url": "https://www.gearpatrol.com/footwear/fear-of-god-trainer-2026/",
+      "source": "Gear Patrol",
+      "published": "2026-11-30T09:46:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "website": "https://denimtears.com",
+      "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+      "instagram": "",
+      "categories": [
+        "denim",
+        "streetwear"
+      ],
+      "image": "https://justfreshkicks.com/wp-content/uploads/2026/11/denim-tears-timberland-cotton-wreath-pack-tb0a5rnw-a5k-tb0a5pkm-06i-pair-4-1068x756.webp",
+      "photo_source": "",
+      "headline": "Denim Tears x Timberland “Cotton Wreath” Pack Releases December 4",
+      "url": "https://justfreshkicks.com/denim-tears-timberland-cotton-wreath-pack/",
+      "source": "justfreshkicks",
+      "published": "2026-11-30T12:54:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Nigerian heritage",
+      "designer": "Tyler, the Creator",
+      "brand": "Golf Wang / Golf le Fleur",
+      "website": "https://golfwang.com",
+      "details": "https://www.bing.com/search?q=Golf+Wang+%2F+Golf+le+Fleur+Tyler%2C+the+Creator+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear"
+      ],
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Ftyler-the-creator-GOLF-WANG-Westfield-Century-City-Store-los-angeles-Opening-Info-1.jpg?q=90&w=800&cbr=1&fit=max",
+      "photo_source": "",
+      "headline": "Tyler, The Creator Takes GOLF WANG Back to the Mall With a New Westfield Century City Store",
+      "url": "https://hypebeast.com/2026/12/tyler-the-creator-golf-wang-westfield-century-city-store-los-angeles-opening-info",
+      "source": "Hypebeast",
+      "published": "2026-12-01T00:45:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Ghanaian heritage",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "website": "https://www.off---white.com",
+      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear",
+        "couture"
+      ],
+      "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
+      "photo_source": "",
+      "headline": "Christina Paik and Rizzoli Open the Vault With ‘Kiss & Cry: Virgil Abloh: A Working Archive’",
+      "url": "https://mr-mag.com/christina-paik-and-rizzoli-open-the-vault-with-kiss-cry-virgil-abloh-a-working-archive/",
+      "source": "MR Magazine",
+      "published": "2026-11-30T13:28:00+00:00"
+    },
     {
       "kind": "article",
       "group": "designers",
@@ -66,117 +176,12 @@
       "categories": [
         "swim"
       ],
-      "image": "https://www.thenews.com.pk/assets/uploads/2026-11-30/1425780_040223_updates.jpg",
+      "image": "https://s.yimg.com/lo/mysterio/api/19ec4003572799c72b043a1a8f683500fa730112254475583633360812436b82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2Fbd5ad916c38db3110a2f1507f9d06eb9.jpg",
       "photo_source": "",
-      "headline": "Rihanna reveals how a rejection fueled her dream lingerie brand",
-      "url": "https://www.thenews.com.pk/latest/1425780-rihanna-reveals-how-a-rejection-fueled-her-savage-x-fenty-dream",
-      "source": "The News International",
-      "published": "2026-11-30T03:01:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://www.aceshowbiz.com/display/images/photo/2026/11/29/auto_00263623_1795886339.webp",
-      "photo_source": "",
-      "headline": "Shannon Abloh Reflects on Virgil Abloh’s Enduring Legacy Five Years Later",
-      "url": "https://www.aceshowbiz.com/news/view/00263623.html",
-      "source": "AceShowbiz",
-      "published": "2026-11-28T16:00:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Trinidadian heritage (Daymond John)",
-      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
-      "brand": "FUBU",
-      "website": "https://fubu.com",
-      "details": "https://www.bing.com/search?q=FUBU+Daymond+John%2C+J.+Alexander+Martin%2C+Keith+Perrin+%26+Carl+Brown+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "denim"
-      ],
-      "image": "https://img.etimg.com/thumb/msid-136171824,width-950,height-641,imgsize-48298,resizemode-4/he-spent-40-on-fabric-sewed-hats-and-sold-them-on-the-street-his-mother-mortgaged-her-house-for-100000-to-back-his-clothing-brand-it-became-fubu-with-more-than-6-billion-in-sales-image-wikipedia.jpg",
-      "photo_source": "",
-      "headline": "He spent $40 on fabric, sewed hats and sold them on the street; his mother mortgaged her house for $100,000 to back his clothing brand. It became FUBU, with more than $6 ...",
-      "url": "https://economictimes.indiatimes.com/world/people/he-spent-40-on-fabric-sewed-hats-and-sold-them-on-the-street-his-mother-mortgaged-her-house-for-100000-to-back-his-clothing-brand-it-became-fubu-with-more-than-6-billion-in-sales/articleshow/136171160.cms",
-      "source": "The Economic Times",
-      "published": "2026-11-25T12:18:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://s.yimg.com/lo/mysterio/api/f441b658db671e26584be29a08b69855dc351238f37126a40ae88ad680547aab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F7666c02c96739ac9df0ae5a2eb72f1b7.jpg_up.jpg",
-      "photo_source": "",
-      "headline": "READYMADE: Yuta Hosokawa’s Japanese Fashion Brand Explained",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/readymade-yuta-hosokawa-japanese-fashion-182243697.html",
-      "source": "Yahoo",
-      "published": "2026-11-25T10:22:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://assets.contentsvc.com/offwhite/sha256/718079b837bdf45f6f7567a2a7048a75b93bef5819f84e2636128676eab053ad/Nuovo_progetto_20261117T174806057.jpg?w=1152&h=1694&fm=avif",
-      "photo_source": "",
-      "headline": "Offset Discusses His Fashion Style, Creative Influences, and Personal Journey",
-      "url": "https://www.esquire.com/videos/cardi-b-s-style-sophomore-album-like-interview/",
-      "source": "Esquire",
-      "published": "2026-11-18T19:50:00+00:00"
-    },
-    {
-      "kind": "profile",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Liberian heritage",
-      "designer": "Telfar Clemens",
-      "brand": "Telfar",
-      "website": "https://telfar.net",
-      "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
-      "instagram": "",
-      "categories": [
-        "bags",
-        "streetwear"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/0880/7204/files/TELFAR-NYC-SKULLY-BLACK-FRONT.jpg?v=1790888465&width=900&height=900&crop=center",
-      "photo_source": "https://telfar.net",
-      "headline": "",
-      "url": "",
-      "source": "",
-      "published": ""
+      "headline": "‘I went and made my own line’: Rihanna says a ‘very big lingerie company’ rejected her. She went on to build a billion-dollar brand instead",
+      "url": "https://finance.yahoo.com/small-business/articles/went-made-own-line-rihanna-080000832.html",
+      "source": "Yahoo Finance",
+      "published": "2026-12-01T00:01:00+00:00"
     },
     {
       "kind": "profile",
@@ -268,21 +273,21 @@
         "group": "designers",
         "role": "designer",
         "origin": "Black American",
-        "designer": "Sergio Hudson",
-        "brand": "Sergio Hudson",
-        "website": "https://www.sergiohudson.com",
-        "details": "https://www.bing.com/search?q=Sergio+Hudson+Sergio+Hudson+designer",
+        "designer": "Christopher John Rogers",
+        "brand": "Christopher John Rogers",
+        "website": "https://www.christopherjohnrogers.com",
+        "details": "https://www.bing.com/search?q=Christopher+John+Rogers+Christopher+John+Rogers+designer",
         "instagram": "",
         "categories": [
-          "suiting",
-          "dresses"
+          "dresses",
+          "couture"
         ],
-        "image": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/11/17954832328653-e1795524302727.jpg?strip=all&quality=90",
+        "image": "https://wwd.com/wp-content/uploads/2025/02/Christopher-John-Rogers-A-Kaleidoscope-of-Color-in-Fashion23-2.jpg",
         "photo_source": "",
-        "headline": "Sergio Hudson x Fashion Trust Dinner: Looks We Loved",
-        "url": "https://hellobeautiful.com/4608880/brandy-sergio-hudson-fashion-trust/",
-        "source": "HelloBeautiful",
-        "published": "2026-11-24T05:17:00+00:00"
+        "headline": "Black Business: Christopher John Rogers – Luxury Fashion Brand",
+        "url": "https://texasmetronews.com/black-business-christopher-john-rogers-luxury-fashion-brand/",
+        "source": "Texas Metro News",
+        "published": "2026-12-01T03:21:00+00:00"
       },
       {
         "kind": "article",
@@ -489,12 +494,12 @@
           "denim",
           "streetwear"
         ],
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fdenim-tears-x-timberland-6-inch-boot-field-boot-release-info-001.jpg?q=90&w=800&cbr=1&fit=max",
+        "image": "https://justfreshkicks.com/wp-content/uploads/2026/11/denim-tears-timberland-cotton-wreath-pack-tb0a5rnw-a5k-tb0a5pkm-06i-pair-4-1068x756.webp",
         "photo_source": "",
-        "headline": "Denim Tears Wraps Timberland's 6-Inch Boot and Field Boot in Cotton Wreaths and Denim",
-        "url": "https://hypebeast.com/2026/11/denim-tears-timberland-6-inch-boot-field-boot-tb0a5rnwa5k-tb0a5pkm06i-release-info",
-        "source": "Hypebeast",
-        "published": "2026-11-27T20:00:00+00:00"
+        "headline": "Denim Tears x Timberland “Cotton Wreath” Pack Releases December 4",
+        "url": "https://justfreshkicks.com/denim-tears-timberland-cotton-wreath-pack/",
+        "source": "justfreshkicks",
+        "published": "2026-11-30T12:54:00+00:00"
       },
       {
         "kind": "article",
@@ -586,6 +591,48 @@
         "kind": "article",
         "group": "designers",
         "role": "designer",
+        "origin": "Black American",
+        "designer": "Jerry Lorenzo",
+        "brand": "Fear of God",
+        "website": "https://fearofgod.com",
+        "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
+        "instagram": "",
+        "categories": [
+          "streetwear",
+          "comfort"
+        ],
+        "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Fear-of-God-Trainer-4x3-Edited-1.webp",
+        "photo_source": "",
+        "headline": "Fear of God Is Drawing on Its Adidas History for Its First Performance Sneaker",
+        "url": "https://www.gearpatrol.com/footwear/fear-of-god-trainer-2026/",
+        "source": "Gear Patrol",
+        "published": "2026-11-30T09:46:00+00:00"
+      },
+      {
+        "kind": "article",
+        "group": "designers",
+        "role": "designer",
+        "origin": "Black American",
+        "designer": "Tremaine Emory",
+        "brand": "Denim Tears",
+        "website": "https://denimtears.com",
+        "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+        "instagram": "",
+        "categories": [
+          "denim",
+          "streetwear"
+        ],
+        "image": "https://justfreshkicks.com/wp-content/uploads/2026/11/denim-tears-timberland-cotton-wreath-pack-tb0a5rnw-a5k-tb0a5pkm-06i-pair-4-1068x756.webp",
+        "photo_source": "",
+        "headline": "Denim Tears x Timberland “Cotton Wreath” Pack Releases December 4",
+        "url": "https://justfreshkicks.com/denim-tears-timberland-cotton-wreath-pack/",
+        "source": "justfreshkicks",
+        "published": "2026-11-30T12:54:00+00:00"
+      },
+      {
+        "kind": "article",
+        "group": "designers",
+        "role": "designer",
         "origin": "Nigerian heritage",
         "designer": "Tyler, the Creator",
         "brand": "Golf Wang / Golf le Fleur",
@@ -595,53 +642,12 @@
         "categories": [
           "streetwear"
         ],
-        "image": "https://allhiphop.com/wp-content/uploads/2025/05/Tyler-the-Creator.jpg",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Ftyler-the-creator-GOLF-WANG-Westfield-Century-City-Store-los-angeles-Opening-Info-1.jpg?q=90&w=800&cbr=1&fit=max",
         "photo_source": "",
-        "headline": "Tyler, The Creator’s Golf Wang Sets Century City Store Opening",
-        "url": "https://allhiphop.com/news/tyler-the-creators-golf-wang-sets-century-city-store-opening/",
-        "source": "AllHipHop",
-        "published": "2026-11-28T04:00:00+00:00"
-      },
-      {
-        "kind": "article",
-        "group": "designers",
-        "role": "designer",
-        "origin": "",
-        "designer": "Keith Herron",
-        "brand": "Advisry",
-        "website": "https://advisry.shop",
-        "details": "https://www.bing.com/search?q=Advisry+Keith+Herron+designer",
-        "instagram": "",
-        "categories": [
-          "streetwear"
-        ],
-        "image": "https://s.yimg.com/lo/mysterio/api/e82da81c1b329bdb5947e3d45b709e07cf514948f9582978cd072235e5db23a4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_athlete_lifestyle_on_si_596%2F54d87a4c9679d7e9abd8871bc6de7654.jpg_up.jpg",
-        "photo_source": "",
-        "headline": "Ja'Marr Chase Gives Nike a High-Fashion Makeover With Surprising Collaboration",
-        "url": "https://sports.yahoo.com/sports-business/articles/jamarr-chase-gives-nike-high-212500485.html",
-        "source": "Yahoo Sports",
-        "published": "2026-11-25T13:25:00+00:00"
-      },
-      {
-        "kind": "article",
-        "group": "designers",
-        "role": "designer",
-        "origin": "Trinidadian heritage (Daymond John)",
-        "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
-        "brand": "FUBU",
-        "website": "https://fubu.com",
-        "details": "https://www.bing.com/search?q=FUBU+Daymond+John%2C+J.+Alexander+Martin%2C+Keith+Perrin+%26+Carl+Brown+designer",
-        "instagram": "",
-        "categories": [
-          "streetwear",
-          "denim"
-        ],
-        "image": "https://img.etimg.com/thumb/msid-136171824,width-950,height-641,imgsize-48298,resizemode-4/he-spent-40-on-fabric-sewed-hats-and-sold-them-on-the-street-his-mother-mortgaged-her-house-for-100000-to-back-his-clothing-brand-it-became-fubu-with-more-than-6-billion-in-sales-image-wikipedia.jpg",
-        "photo_source": "",
-        "headline": "He spent $40 on fabric, sewed hats and sold them on the street; his mother mortgaged her house for $100,000 to back his clothing brand. It became FUBU, with more than $6 ...",
-        "url": "https://economictimes.indiatimes.com/world/people/he-spent-40-on-fabric-sewed-hats-and-sold-them-on-the-street-his-mother-mortgaged-her-house-for-100000-to-back-his-clothing-brand-it-became-fubu-with-more-than-6-billion-in-sales/articleshow/136171160.cms",
-        "source": "The Economic Times",
-        "published": "2026-11-25T12:18:00+00:00"
+        "headline": "Tyler, The Creator Takes GOLF WANG Back to the Mall With a New Westfield Century City Store",
+        "url": "https://hypebeast.com/2026/12/tyler-the-creator-golf-wang-westfield-century-city-store-los-angeles-opening-info",
+        "source": "Hypebeast",
+        "published": "2026-12-01T00:45:00+00:00"
       },
       {
         "kind": "article",
@@ -657,12 +663,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://www.aceshowbiz.com/display/images/photo/2026/11/29/auto_00263623_1795886339.webp",
+        "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
         "photo_source": "",
-        "headline": "Shannon Abloh Reflects on Virgil Abloh’s Enduring Legacy Five Years Later",
-        "url": "https://www.aceshowbiz.com/news/view/00263623.html",
-        "source": "AceShowbiz",
-        "published": "2026-11-28T16:00:00+00:00"
+        "headline": "Christina Paik and Rizzoli Open the Vault With ‘Kiss & Cry: Virgil Abloh: A Working Archive’",
+        "url": "https://mr-mag.com/christina-paik-and-rizzoli-open-the-vault-with-kiss-cry-virgil-abloh-a-working-archive/",
+        "source": "MR Magazine",
+        "published": "2026-11-30T13:28:00+00:00"
       },
       {
         "kind": "profile",
@@ -806,12 +812,12 @@
           "streetwear",
           "comfort"
         ],
-        "image": "https://s.yimg.com/lo/mysterio/api/570e34f21f8f9d7a04a0902a5015ffd5f086942a7c875f7d087ad84c6ceac872/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F9cfd9f46833c2149e48cd69e5279f2a0.jpg",
+        "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Fear-of-God-Trainer-4x3-Edited-1.webp",
         "photo_source": "",
-        "headline": "Fear of God Trainer Summer 2027 Release Date",
-        "url": "https://shopping.yahoo.com/style/shoes/articles/fear-god-trainer-summer-2027-182529476.html",
-        "source": "YAHOO!",
-        "published": "2026-11-24T10:25:00+00:00"
+        "headline": "Fear of God Is Drawing on Its Adidas History for Its First Performance Sneaker",
+        "url": "https://www.gearpatrol.com/footwear/fear-of-god-trainer-2026/",
+        "source": "Gear Patrol",
+        "published": "2026-11-30T09:46:00+00:00"
       },
       {
         "kind": "profile",
@@ -973,12 +979,12 @@
         "categories": [
           "swim"
         ],
-        "image": "https://www.thenews.com.pk/assets/uploads/2026-11-30/1425780_040223_updates.jpg",
+        "image": "https://s.yimg.com/lo/mysterio/api/19ec4003572799c72b043a1a8f683500fa730112254475583633360812436b82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2Fbd5ad916c38db3110a2f1507f9d06eb9.jpg",
         "photo_source": "",
-        "headline": "Rihanna reveals how a rejection fueled her dream lingerie brand",
-        "url": "https://www.thenews.com.pk/latest/1425780-rihanna-reveals-how-a-rejection-fueled-her-savage-x-fenty-dream",
-        "source": "The News International",
-        "published": "2026-11-30T03:01:00+00:00"
+        "headline": "‘I went and made my own line’: Rihanna says a ‘very big lingerie company’ rejected her. She went on to build a billion-dollar brand instead",
+        "url": "https://finance.yahoo.com/small-business/articles/went-made-own-line-rihanna-080000832.html",
+        "source": "Yahoo Finance",
+        "published": "2026-12-01T00:01:00+00:00"
       }
     ],
     "bags": [
@@ -1192,6 +1198,27 @@
         "kind": "article",
         "group": "designers",
         "role": "designer",
+        "origin": "Black American",
+        "designer": "Christopher John Rogers",
+        "brand": "Christopher John Rogers",
+        "website": "https://www.christopherjohnrogers.com",
+        "details": "https://www.bing.com/search?q=Christopher+John+Rogers+Christopher+John+Rogers+designer",
+        "instagram": "",
+        "categories": [
+          "dresses",
+          "couture"
+        ],
+        "image": "https://wwd.com/wp-content/uploads/2025/02/Christopher-John-Rogers-A-Kaleidoscope-of-Color-in-Fashion23-2.jpg",
+        "photo_source": "",
+        "headline": "Black Business: Christopher John Rogers – Luxury Fashion Brand",
+        "url": "https://texasmetronews.com/black-business-christopher-john-rogers-luxury-fashion-brand/",
+        "source": "Texas Metro News",
+        "published": "2026-12-01T03:21:00+00:00"
+      },
+      {
+        "kind": "article",
+        "group": "designers",
+        "role": "designer",
         "origin": "Ghanaian heritage",
         "designer": "Virgil Abloh",
         "brand": "Off-White",
@@ -1202,33 +1229,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://www.aceshowbiz.com/display/images/photo/2026/11/29/auto_00263623_1795886339.webp",
+        "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
         "photo_source": "",
-        "headline": "Shannon Abloh Reflects on Virgil Abloh’s Enduring Legacy Five Years Later",
-        "url": "https://www.aceshowbiz.com/news/view/00263623.html",
-        "source": "AceShowbiz",
-        "published": "2026-11-28T16:00:00+00:00"
-      },
-      {
-        "kind": "profile",
-        "group": "designers",
-        "role": "designer",
-        "origin": "Haitian heritage",
-        "designer": "Kerby Jean-Raymond",
-        "brand": "Pyer Moss",
-        "website": "https://pyermoss.com",
-        "details": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
-        "instagram": "",
-        "categories": [
-          "suiting",
-          "couture"
-        ],
-        "image": "https://checktherunway.com/wp-content/uploads/2025/08/Kirby-Jean-Raymond-Pyer-Moss-Check-The-Runway-5-e1756242362303.jpg",
-        "photo_source": "https://checktherunway.com/2025/08/flashback-friday-kerby-jean-raymond-fashion-with-a-conscience/",
-        "headline": "",
-        "url": "",
-        "source": "",
-        "published": ""
+        "headline": "Christina Paik and Rizzoli Open the Vault With ‘Kiss & Cry: Virgil Abloh: A Working Archive’",
+        "url": "https://mr-mag.com/christina-paik-and-rizzoli-open-the-vault-with-kiss-cry-virgil-abloh-a-working-archive/",
+        "source": "MR Magazine",
+        "published": "2026-11-30T13:28:00+00:00"
       },
       {
         "kind": "profile",
@@ -1491,7 +1497,10 @@
     "Rihanna": {
       "site": "https://www.rihannanow.com",
       "looked": "2026-11-14",
-      "instagram": ""
+      "instagram": "",
+      "photo": "https://rihanna.store/cdn/shop/files/TalkThatTalkHoodie_ShareImage.png?v=1795023615",
+      "photo_source": "https://www.rihannanow.com",
+      "photo_date": "2026-12-01"
     },
     "Don C": {
       "photo": "https://justdon.com/cdn/shop/files/jd-sk_front.jpg?v=1794594956",
@@ -1525,7 +1534,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-11-30",
+      "photo_date": "2026-12-01",
       "instagram": ""
     },
     "Simone I. Smith": {
@@ -1571,9 +1580,9 @@
     },
     "Virgil Abloh": {
       "instagram": "",
-      "photo": "https://assets.contentsvc.com/offwhite/sha256/718079b837bdf45f6f7567a2a7048a75b93bef5819f84e2636128676eab053ad/Nuovo_progetto_20261117T174806057.jpg?w=1152&h=1694&fm=avif",
+      "photo": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
       "photo_source": "https://www.off---white.com",
-      "photo_date": "2026-11-19"
+      "photo_date": "2026-12-01"
     },
     "Pharrell Williams": {
       "instagram": ""
