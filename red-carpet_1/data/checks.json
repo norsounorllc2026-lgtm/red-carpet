@@ -1,165 +1,93 @@
 {
-  "date": "2026-12-01",
-  "summary": "6 posted, 5 rejected, 1 earlier cards removed",
+  "date": "2026-12-02",
+  "summary": "5 posted, 0 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Christopher John Rogers",
-      "brand": "Christopher John Rogers",
-      "headline": "Black Business: Christopher John Rogers – Luxury Fashion Brand",
-      "source": "Texas Metro News",
-      "url": "https://texasmetronews.com/black-business-christopher-john-rogers-luxury-fashion-brand/",
+      "designer": "LaQuan Smith",
+      "brand": "LaQuan Smith",
+      "headline": "Sydney Sweeney",
+      "source": "Hello!",
+      "url": "https://www.hellomagazine.com/tags/sydney-sweeney/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://wwd.com/wp-content/uploads/2025/02/Christopher-John-Rogers-A-Kaleidoscope-of-Color-in-Fashion23-2.jpg",
-      "photo_note": "no usable article photo; used a photo of them from wwd.com",
-      "rejected_photos": [
-        {
-          "photo": "https://texasmetronews.com/wp-content/uploads/2026/12/12-1-26-Black-Business-e1796124081768.png",
-          "reason": "too small (201x144)"
-        },
-        {
-          "photo": "https://i0.wp.com/texasmetronews.com/wp-content/uploads/2026/12/12-1-26-Black-Business-e1796124081768.png?resize=201%2C144&ssl=1",
-          "reason": "too small (201x144)"
-        }
-      ]
+      "photo": "https://images.hellomagazine.com/horizon/landscape/1200/bb0e5386f6bd-gettyimages-637802396.jpg",
+      "photo_note": "article's main photo; photo checked (1200x675)",
+      "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Jerry Lorenzo",
       "brand": "Fear of God",
-      "headline": "Fear of God Is Drawing on Its Adidas History for Its First Performance Sneaker",
-      "source": "Gear Patrol",
-      "url": "https://www.gearpatrol.com/footwear/fear-of-god-trainer-2026/",
+      "headline": "Zendaya Takes on Jimmy Kimmel Show in Slinky Fear of God Dress & Coat",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-takes-jimmy-kimmel-show-085234461.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Fear-of-God-Trainer-4x3-Edited-1.webp",
-      "photo_note": "captioned with the designer's name; photo checked (1600x1200)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/033c0f6675188923c52e33943b9a74ff6ff80ff1e22265cfdc540617766e69eb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F3d9ffde305781b3c5dc069e0c5b8eb62.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "headline": "Denim Tears x Timberland “Cotton Wreath” Pack Releases December 4",
-      "source": "justfreshkicks",
-      "url": "https://justfreshkicks.com/denim-tears-timberland-cotton-wreath-pack/",
+      "designer": "Joe Robinson",
+      "brand": "Joe Freshgoods",
+      "headline": "Joe Freshgoods Revisits the New Balance 990v3 With “Uniform Clothes”",
+      "source": "modernnotoriety",
+      "url": "https://modernnotoriety.com/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://justfreshkicks.com/wp-content/uploads/2026/11/denim-tears-timberland-cotton-wreath-pack-tb0a5rnw-a5k-tb0a5pkm-06i-pair-4-1068x756.webp",
-      "photo_note": "captioned with the designer's name; photo checked (1068x756)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Pharrell Williams",
-      "brand": "Billionaire Boys Club / ICECREAM",
-      "headline": "Tony plans a trip to get Carmelo Anthony back to the Knicks & Michael Beasley isn't afraid of super teams",
-      "source": "YouTube on MSN",
-      "url": "https://www.msn.com/en-us/news/other/tony-plans-a-trip-to-get-carmelo-anthony-back-to-the-knicks-michael-beasley-isnt-afraid-of-super-teams/vi-AA2iAaAx",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Rebecca Henry & Akua Shabaka",
-      "brand": "House of Aama",
-      "headline": "Meet House of Aama: The mother-daughter duo reimagining Black storytelling through fashion",
-      "source": "EBONY on MSN",
-      "url": "https://www.msn.com/en-us/entertainment/general/meet-house-of-aama-the-mother-daughter-duo-reimagining-black-storytelling-through-fashion/ar-AA2iyR8A",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Charles Harbison",
-      "brand": "Harbison Studio",
-      "headline": "From Hickory to the Met Gala",
-      "source": "Queen City News",
-      "url": "https://www.qcnews.com/positively-charlotte/from-hickory-to-the-met-gala/",
-      "result": "rejected",
-      "reason": "link returned error 403",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "headline": "Tyler, The Creator Takes GOLF WANG Back to the Mall With a New Westfield Century City Store",
-      "source": "Hypebeast",
-      "url": "https://hypebeast.com/2026/12/tyler-the-creator-golf-wang-westfield-century-city-store-los-angeles-opening-info",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Ftyler-the-creator-GOLF-WANG-Westfield-Century-City-Store-los-angeles-Opening-Info-1.jpg?q=90&w=800&cbr=1&fit=max",
-      "photo_note": "alt text names the designer; photo checked (800x533)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Ye (Kanye West)",
-      "brand": "Yeezy",
-      "headline": "Ye's 'Out of My Mind' arrives as a one-track single after Yeezy presentation",
-      "source": "Music Times on MSN",
-      "url": "https://www.msn.com/en-us/entertainment/music/ye-s-out-of-my-mind-arrives-as-a-one-track-single-after-yeezy-presentation/ar-AA2ixkHu",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
+      "photo": "https://modernnotoriety.com/wp-content/uploads/2026/12/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date.jpg",
+      "photo_note": "file name names the designer; photo checked (1200x628)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Chief Keef wears Virgil Abloh's Supreme Pan-African flag box logo hoodie in campaign",
-      "source": "Complex on MSN",
-      "url": "https://www.msn.com/en-us/news/other/chief-keef-wears-virgil-abloh-s-supreme-pan-african-flag-box-logo-hoodie-in-campaign/ar-AA2izCej",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Christina Paik and Rizzoli Open the Vault With ‘Kiss & Cry: Virgil Abloh: A Working Archive’",
-      "source": "MR Magazine",
-      "url": "https://mr-mag.com/christina-paik-and-rizzoli-open-the-vault-with-kiss-cry-virgil-abloh-a-working-archive/",
+      "headline": "Inside Shannon Abloh’s Chicago Home, a Moving Tribute to the Visionary Virgil Abloh",
+      "source": "Architectural Digest",
+      "url": "https://www.architecturaldigest.com/story/shannon-ablohs-chicago-home-designed-by-kara-mann",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
-      "photo_note": "no usable article photo; used a photo of them from off---white.com",
+      "photo": "https://media.architecturaldigest.com/photos/6b073194a95de24e7910eac8/16:9/w_1280,c_limit/AD0127_ABLOH_33%20copy.jpg",
+      "photo_note": "article's main photo; photo checked (1280x720)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Rihanna",
       "brand": "Savage X Fenty",
-      "headline": "‘I went and made my own line’: Rihanna says a ‘very big lingerie company’ rejected her. She went on to build a billion-dollar brand instead",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/small-business/articles/went-made-own-line-rihanna-080000832.html",
+      "headline": "Alexander McQueen Names Virginia Burlina Creative Director as Victoria's Secret Eyes Savage X Fenty Strategy",
+      "source": "fashiontimes",
+      "url": "https://www.fashiontimes.co.uk/alexander-mcqueen-virginia-burlina-victorias-secret-hires-executives-1768938",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/19ec4003572799c72b043a1a8f683500fa730112254475583633360812436b82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2Fbd5ad916c38db3110a2f1507f9d06eb9.jpg",
-      "photo_note": "article's main photo; photo checked (1200x767)",
+      "photo": "https://d.fashiontimes.co.uk/en/full/1787356/virginia-burlina.jpg?w=900&f=4474d05d394c5b290087f1ab481c8806",
+      "photo_note": "captioned with the designer's name; photo checked (900x600)",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Rihanna",
-      "website": "https://www.rihannanow.com",
-      "result": "listed website did NOT open; using website found earlier"
+      "designer": "Christopher John Rogers",
+      "website": "https://www.christopherjohnrogers.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Jerry Lorenzo",
+      "website": "https://fearofgod.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
+      "result": "opens"
     },
     {
       "designer": "Virgil Abloh",
@@ -167,14 +95,9 @@
       "result": "opens"
     },
     {
-      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
-      "website": "https://fubu.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Telfar Clemens",
-      "website": "https://telfar.net",
-      "result": "opens"
+      "designer": "Rihanna",
+      "website": "https://www.rihannanow.com",
+      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Brandon Blackwood",
@@ -237,11 +160,6 @@
       "result": "opens"
     },
     {
-      "designer": "Sergio Hudson",
-      "website": "https://www.sergiohudson.com",
-      "result": "opens"
-    },
-    {
       "designer": "Kenya Freeman",
       "website": "https://kenyafreeman.com",
       "result": "opens"
@@ -257,6 +175,11 @@
       "result": "opens"
     },
     {
+      "designer": "Sergio Hudson",
+      "website": "https://www.sergiohudson.com",
+      "result": "opens"
+    },
+    {
       "designer": "Kerby Jean-Raymond",
       "website": "https://pyermoss.com",
       "result": "opens"
@@ -264,11 +187,6 @@
     {
       "designer": "Dapper Dan",
       "website": "https://dapperdanofharlem.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
       "result": "opens"
     },
     {
@@ -287,13 +205,8 @@
       "result": "opens"
     },
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Keith Herron",
-      "website": "https://advisry.shop",
+      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
+      "website": "https://fubu.com",
       "result": "opens"
     },
     {
@@ -315,11 +228,6 @@
       "designer": "Rachel Scott",
       "website": "https://diotima.world",
       "result": "using website found earlier"
-    },
-    {
-      "designer": "Jerry Lorenzo",
-      "website": "https://fearofgod.com",
-      "result": "opens"
     },
     {
       "designer": "Aaron Potts",
@@ -344,6 +252,11 @@
     {
       "designer": "Shiara Robinson",
       "website": "https://www.lasette.shop",
+      "result": "opens"
+    },
+    {
+      "designer": "Telfar Clemens",
+      "website": "https://telfar.net",
       "result": "opens"
     },
     {
@@ -397,36 +310,18 @@
       "result": "opens"
     },
     {
-      "designer": "Christopher John Rogers",
-      "website": "https://www.christopherjohnrogers.com",
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
       "result": "opens"
     }
   ],
-  "rechecked": [
-    {
-      "designer": "Rihanna",
-      "headline": "Rihanna reveals how a rejection fueled her dream lingerie brand",
-      "removed_because": "link returned error 403"
-    }
-  ],
+  "rechecked": [],
   "photos": [
-    {
-      "person": "Rihanna",
-      "photo": "https://rihanna.store/cdn/shop/files/TalkThatTalkHoodie_ShareImage.png?v=1795023615",
-      "from": "https://www.rihannanow.com",
-      "how": "their website"
-    },
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",
       "from": "",
       "how": ""
-    },
-    {
-      "person": "Virgil Abloh",
-      "photo": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
-      "from": "https://www.off---white.com",
-      "how": "their website"
     }
   ]
 }
