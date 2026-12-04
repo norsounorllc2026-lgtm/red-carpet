@@ -1,95 +1,55 @@
 {
   "date": "2026-12-04",
-  "summary": "4 posted, 3 rejected, 0 earlier cards removed",
+  "summary": "5 posted, 3 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Frederick Anderson",
-      "brand": "Frederick Anderson",
-      "headline": "Frederick Anderson",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
+      "designer": "Pharrell Williams",
+      "brand": "Billionaire Boys Club / ICECREAM",
+      "headline": "ASOS adds four brands to menswear range in streetwear push",
+      "source": "Retail Gazette",
+      "url": "https://www.retailgazette.co.uk/blog/2026/12/asos-four-brands-menswear/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/16:9/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-      "photo_note": "article's main photo; photo checked (2512x1413)",
-      "rejected_photos": [
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00002-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00003-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00004-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00005-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00007-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00006-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00014-frederick-anderson-pre-fall-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00001-frederick-anderson-resort-2027-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00001-frederick-anderson-spring-2027-ready-to-wear-credit-gorunway.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00001-frederick-anderson-fall-2026-ready-to-wear-credit-gorunway.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00001-frederick-anderson-pre-fall-2026-credit-brand.jpg",
-          "reason": "photo did not load (error 404)"
-        },
-        {
-          "photo": "https://www.vogue.com/fashion-shows/pre-fall-2027/c_limit/00001-frederick-anderson-resort-2026-credit-rocio-segura.jpg",
-          "reason": "photo did not load (error 404)"
-        }
-      ]
+      "photo": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/ASOS_Colt-1.jpg",
+      "photo_note": "article's main photo; photo checked (1200x800)",
+      "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Kimora Lee Simmons",
       "brand": "Baby Phat",
-      "headline": "The Y2K Glam: Feminine Energy Meets Streetwear",
-      "source": "The Corsair",
-      "url": "https://www.thecorsaironline.com/corsair/2026/12/3/the-y2k-glam-feminine-energy-meets-streetwearnbsp",
+      "headline": "The Y2K Glam: Feminine Energy Meets Streetwear — The",
+      "source": "europesays",
+      "url": "https://www.europesays.com/3419515/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://images.squarespace-cdn.com/content/v1/58d09402db29d660e4781a57/1796342782088-2LQY0P47PRW9C15ASTTU/%24_OCHOA_MILO_BABYPHAT_24.jpg",
-      "photo_note": "alt text names the designer; photo loads (size not readable)",
+      "photo": "https://www.europesays.com/wp-content/uploads/2026/12/1796344688.webp",
+      "photo_note": "article's main photo; photo checked (1725x1725)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Joe Robinson",
       "brand": "Joe Freshgoods",
-      "headline": "Las New Balance 990v3 de Joe Freshgoods son unas bonitas zapatillas retro que rememoran los momentos más felices de una infancia",
-      "source": "GQ España",
-      "url": "https://www.revistagq.com/articulo/new-balance-990v3-joe-freshgoods",
+      "headline": "Joe Freshgoods x New Balance 990v3 “Uniform Clothes”: Los tenis de running retro para recordar tus años de escuela",
+      "source": "GQ México y Latinoamérica",
+      "url": "https://www.gq.com.mx/articulo/tenis-joe-freshgoods-x-new-balance-990v3-uniform-clothes-precio-fotos-lanzamiento-04-12-2026",
       "result": "rejected",
-      "reason": "article is not in English (language: es-es)",
+      "reason": "article is not in English (language: es-mx)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Joe Robinson",
+      "brand": "Joe Freshgoods",
+      "headline": "New Balance serviert Schokomilch und Donuts in Sneaker-Form",
+      "source": "GQ Germany",
+      "url": "https://www.gq-magazin.de/artikel/new-balance-serviert-schokomilch-und-donuts-in-sneaker-form",
+      "result": "rejected",
+      "reason": "article is not in English (language: de-de)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -98,11 +58,11 @@
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Japan's Andy Warhol has arrived with signature pop art",
-      "source": "Goulburn Post",
-      "url": "https://www.goulburnpost.com.au/story/9403327/japans-andy-warhol-has-arrived-with-signature-pop-art/",
+      "headline": "Community Goods founder opens Sonico restaurant and lounge in WeHo",
+      "source": "Women's Wear Daily on MSN",
+      "url": "https://www.msn.com/en-us/money/general/community-goods-founder-opens-sonico-restaurant-and-lounge-in-weho/ar-AA2iSCsG",
       "result": "rejected",
-      "reason": "link returned error 403",
+      "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -111,65 +71,51 @@
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Virgil Abloh Archive Air Force 1 \"New York\" Surfaces Online",
-      "source": "kicksundercost.com",
-      "url": "https://kicksundercost.com/news/virgil-abloh-archive-nike-air-force-1-new-york",
+      "headline": "Virgil Abloh’s ‘TELEVISED RADIO’ Returns At Apple Music",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/music/articles/virgil-abloh-televised-radio-returns-134500338.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
-      "photo_note": "no usable article photo; used a photo of them from off---white.com",
-      "rejected_photos": [
-        {
-          "photo": "https://kicksundercost.com/logo-kicks.jpg",
-          "reason": "looks like a logo, icon or placeholder"
-        },
-        {
-          "photo": "http://www.bing.com/th?id=ONUT.7FxS6QgMfoHKNW3PJEJztQ&pid=News",
-          "reason": "too small (200x200)"
-        }
-      ]
+      "photo": "https://s.yimg.com/lo/mysterio/api/28354de66b32a6ffe41c57b97219dec3942cd77ce62a051b859e5cec568ad70a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2F80a11eede006785475ebce1a8f639e36.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x640)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "Shannon Thornton Serves Heart-Stopping Heat In Savage X Fenty",
+      "source": "MadameNoire",
+      "url": "https://madamenoire.com/1698814/fine-af-fridays-sexy-hot-celebrities-vol-55/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://madamenoire.com/wp-content/uploads/sites/9/2026/12/image-collage.jpg?quality=80&strip=all&w=1680&crop=0,0,100,960px",
+      "photo_note": "article's main photo; photo checked (1680x960)",
+      "rejected_photos": []
     },
     {
       "gallery": "hair",
       "designer": "Coree Moreno",
       "brand": "The Hair Prophet",
-      "headline": "Перукар Zendaya розповів, як створив її зачіску піксі-маллет для прем’єри Дюни",
-      "source": "hmstudio.com.ua",
-      "url": "https://hmstudio.com.ua/perukar-zendaya-rozpoviv-yak-stvoryv-yiyi-zachisku-piksi-mallet-dlya-premyery-dyuny/",
-      "result": "rejected",
-      "reason": "article is not in English (language: uk)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "hair",
-      "designer": "Jawara Wauchope",
-      "brand": "Celebrity hair stylist (Beyoncé, Erykah Badu)",
-      "headline": "Gisou apre il Gloss Shop a New York con Sephora: il pop-up beauty dove scoprire l’Honey Glow e incontrare Jawara",
-      "source": "Metropolitan Magazine",
-      "url": "https://metropolitanmagazine.it/gisou-apre-il-gloss-shop-a-new-york-con-sephora-il-pop-up-beauty-dove-scoprire-lhoney-glow-e-incontrare-jawara/",
+      "headline": "Cara Menciptakan Rambut Pixie Mullet ala Zendaya di Premiere Dune: Part Three",
+      "source": "Harper's Bazaar Indonesia",
+      "url": "https://harpersbazaar.co.id/articles/read/12/2026/26756/cara-menciptakan-rambut-pixie-mullet-ala-zendaya-di-premiere-dune-part-three",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://metropolitanmagazine.it/wp-content/uploads/2026/12/Gisou1-NEW.webp",
-      "photo_note": "article's main photo; photo checked (1000x563)",
+      "photo": "https://images.harpersbazaar.co.id/unsafe/0x0/smart/media/body_1b1348ab44cd492f9886056bc4187499.jpeg",
+      "photo_note": "article's main photo; photo checked (1167x1534)",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "LaQuan Smith",
-      "website": "https://www.laquansmith.com",
+      "designer": "Frederick Anderson",
+      "website": "https://www.frederickandersondesigner.com",
       "result": "opens"
     },
     {
-      "designer": "Jerry Lorenzo",
-      "website": "https://fearofgod.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
       "result": "opens"
     },
     {
@@ -193,18 +139,13 @@
       "result": "opens"
     },
     {
-      "designer": "Frederick Anderson",
-      "website": "https://www.frederickandersondesigner.com",
-      "result": "opens"
-    },
-    {
       "designer": "Kimberly Goldson",
       "website": "https://kimberlygoldson.com",
       "result": "opens"
     },
     {
-      "designer": "Ursula Stephen",
-      "website": "https://www.a-frameagency.com/artists/us/hair/ursula-stephen",
+      "designer": "Jawara Wauchope",
+      "website": "https://jawarawauchope.com",
       "result": "opens"
     },
     {
@@ -253,6 +194,11 @@
       "result": "opens"
     },
     {
+      "designer": "LaQuan Smith",
+      "website": "https://www.laquansmith.com",
+      "result": "opens"
+    },
+    {
       "designer": "Felisha Noel",
       "website": "https://fenoel.com",
       "result": "opens"
@@ -273,11 +219,6 @@
       "result": "opens"
     },
     {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
-      "result": "opens"
-    },
-    {
       "designer": "Ev Bravado & Téla D'Amore",
       "website": "https://whodecideswar.com",
       "result": "opens"
@@ -295,6 +236,11 @@
     {
       "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
       "website": "https://fubu.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
       "result": "opens"
     },
     {
@@ -323,14 +269,14 @@
       "result": "using website found earlier"
     },
     {
+      "designer": "Jerry Lorenzo",
+      "website": "https://fearofgod.com",
+      "result": "opens"
+    },
+    {
       "designer": "Aaron Potts",
       "website": "(none)",
       "result": "listed website did NOT open; no website (looked recently) — using a search link"
-    },
-    {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
-      "result": "opens"
     },
     {
       "designer": "Ye (Kanye West)",
@@ -399,12 +345,17 @@
     },
     {
       "designer": "B Michael",
-      "website": "https://bmichaelamerica.com",
+      "website": "(none)",
+      "result": "listed website did NOT open; no official website found — using a search link"
+    },
+    {
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
       "result": "opens"
     },
     {
-      "designer": "Jawara Wauchope",
-      "website": "https://jawarawauchope.com",
+      "designer": "Coree Moreno",
+      "website": "https://www.a-frameagency.com/artists/us/hair/coree-moreno",
       "result": "opens"
     }
   ],
