@@ -60,7 +60,11 @@
     "yahoo|zendaya takes on jimmy kimmel show in slinky fear of god dress  coat": "2026-12-02",
     "modernnotoriety|joe freshgoods revisits the new balance 990v3 with uniform clothes": "2026-12-02",
     "architectural digest|inside shannon ablohs chicago home a moving tribute to the visionary virgil abloh": "2026-12-02",
-    "fashiontimes|alexander mcqueen names virginia burlina creative director as victorias secret eyes savage x fenty strategy": "2026-12-02"
+    "fashiontimes|alexander mcqueen names virginia burlina creative director as victorias secret eyes savage x fenty strategy": "2026-12-02",
+    "vogue|frederick anderson": "2026-12-04",
+    "the corsair|the y2k glam feminine energy meets streetwear": "2026-12-04",
+    "kicksundercost.com|virgil abloh archive air force 1 new york surfaces online": "2026-12-04",
+    "metropolitan magazine|gisou apre il gloss shop a new york con sephora il popup beauty dove scoprire lhoney glow e incontrare jawara": "2026-12-04"
   },
   "next": 0,
   "carousel": [
@@ -68,62 +72,65 @@
       "kind": "article",
       "group": "designers",
       "role": "designer",
-      "origin": "Black American",
-      "designer": "LaQuan Smith",
-      "brand": "LaQuan Smith",
-      "website": "https://www.laquansmith.com",
-      "details": "https://www.bing.com/search?q=LaQuan+Smith+LaQuan+Smith+designer",
+      "origin": "",
+      "designer": "Frederick Anderson",
+      "brand": "Frederick Anderson",
+      "website": "https://www.frederickandersondesigner.com",
+      "details": "https://www.bing.com/search?q=Frederick+Anderson+Frederick+Anderson+designer",
       "instagram": "",
       "categories": [
-        "dresses"
+        "knitwear",
+        "suiting"
       ],
-      "image": "https://images.hellomagazine.com/horizon/landscape/1200/bb0e5386f6bd-gettyimages-637802396.jpg",
+      "image": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/16:9/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
       "photo_source": "",
-      "headline": "Sydney Sweeney",
-      "url": "https://www.hellomagazine.com/tags/sydney-sweeney/",
-      "source": "Hello!",
-      "published": "2026-12-01T03:31:00+00:00"
+      "headline": "Frederick Anderson",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
+      "source": "Vogue",
+      "published": "2026-12-03T10:07:00+00:00"
     },
     {
       "kind": "article",
       "group": "designers",
       "role": "designer",
       "origin": "Black American",
-      "designer": "Jerry Lorenzo",
-      "brand": "Fear of God",
-      "website": "https://fearofgod.com",
-      "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
+      "designer": "Kimora Lee Simmons",
+      "brand": "Baby Phat",
+      "website": "https://babyphat.com",
+      "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
+      "instagram": "https://www.instagram.com/kimoraleesimmons/",
+      "categories": [
+        "streetwear",
+        "denim",
+        "comfort"
+      ],
+      "image": "https://images.squarespace-cdn.com/content/v1/58d09402db29d660e4781a57/1796342782088-2LQY0P47PRW9C15ASTTU/%24_OCHOA_MILO_BABYPHAT_24.jpg",
+      "photo_source": "",
+      "headline": "The Y2K Glam: Feminine Energy Meets Streetwear",
+      "url": "https://www.thecorsaironline.com/corsair/2026/12/3/the-y2k-glam-feminine-energy-meets-streetwearnbsp",
+      "source": "The Corsair",
+      "published": "2026-12-03T16:09:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Ghanaian heritage",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "website": "https://www.off---white.com",
+      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
       "instagram": "",
       "categories": [
         "streetwear",
-        "comfort"
+        "couture"
       ],
-      "image": "https://s.yimg.com/lo/mysterio/api/033c0f6675188923c52e33943b9a74ff6ff80ff1e22265cfdc540617766e69eb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F3d9ffde305781b3c5dc069e0c5b8eb62.jpg",
+      "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
       "photo_source": "",
-      "headline": "Zendaya Takes on Jimmy Kimmel Show in Slinky Fear of God Dress & Coat",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-takes-jimmy-kimmel-show-085234461.html",
-      "source": "Yahoo",
-      "published": "2026-12-02T00:52:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "",
-      "designer": "Joe Robinson",
-      "brand": "Joe Freshgoods",
-      "website": "https://joefreshgoods.com",
-      "details": "https://www.bing.com/search?q=Joe+Freshgoods+Joe+Robinson+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear"
-      ],
-      "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date.jpg",
-      "photo_source": "",
-      "headline": "Joe Freshgoods Revisits the New Balance 990v3 With “Uniform Clothes”",
-      "url": "https://modernnotoriety.com/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date/",
-      "source": "modernnotoriety",
-      "published": "2026-12-01T10:17:00+00:00"
+      "headline": "Virgil Abloh Archive Air Force 1 \"New York\" Surfaces Online",
+      "url": "https://kicksundercost.com/news/virgil-abloh-archive-nike-air-force-1-new-york",
+      "source": "kicksundercost.com",
+      "published": "2026-12-03T13:45:00+00:00"
     },
     {
       "kind": "article",
@@ -398,7 +405,7 @@
         "published": "2026-11-24T05:17:00+00:00"
       },
       {
-        "kind": "profile",
+        "kind": "article",
         "group": "designers",
         "role": "designer",
         "origin": "",
@@ -411,12 +418,12 @@
           "knitwear",
           "suiting"
         ],
-        "image": "https://assets.vogue.com/photos/6470dd38175bd4b8ed064efe/master/w_2560%2Cc_limit/00009-frederick-anderson-resort-2024-credit-brand.JPG",
-        "photo_source": "https://www.vogue.com/fashion-shows/resort-2024/frederick-anderson",
-        "headline": "",
-        "url": "",
-        "source": "",
-        "published": ""
+        "image": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/16:9/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
+        "photo_source": "",
+        "headline": "Frederick Anderson",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
+        "source": "Vogue",
+        "published": "2026-12-03T10:07:00+00:00"
       },
       {
         "kind": "profile",
@@ -488,21 +495,22 @@
         "group": "designers",
         "role": "designer",
         "origin": "Black American",
-        "designer": "Tremaine Emory",
-        "brand": "Denim Tears",
-        "website": "https://denimtears.com",
-        "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
-        "instagram": "",
+        "designer": "Kimora Lee Simmons",
+        "brand": "Baby Phat",
+        "website": "https://babyphat.com",
+        "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
+        "instagram": "https://www.instagram.com/kimoraleesimmons/",
         "categories": [
+          "streetwear",
           "denim",
-          "streetwear"
+          "comfort"
         ],
-        "image": "https://justfreshkicks.com/wp-content/uploads/2026/11/denim-tears-timberland-cotton-wreath-pack-tb0a5rnw-a5k-tb0a5pkm-06i-pair-4-1068x756.webp",
+        "image": "https://images.squarespace-cdn.com/content/v1/58d09402db29d660e4781a57/1796342782088-2LQY0P47PRW9C15ASTTU/%24_OCHOA_MILO_BABYPHAT_24.jpg",
         "photo_source": "",
-        "headline": "Denim Tears x Timberland “Cotton Wreath” Pack Releases December 4",
-        "url": "https://justfreshkicks.com/denim-tears-timberland-cotton-wreath-pack/",
-        "source": "justfreshkicks",
-        "published": "2026-11-30T12:54:00+00:00"
+        "headline": "The Y2K Glam: Feminine Energy Meets Streetwear",
+        "url": "https://www.thecorsaironline.com/corsair/2026/12/3/the-y2k-glam-feminine-energy-meets-streetwearnbsp",
+        "source": "The Corsair",
+        "published": "2026-12-03T16:09:00+00:00"
       },
       {
         "kind": "article",
@@ -594,21 +602,23 @@
         "kind": "article",
         "group": "designers",
         "role": "designer",
-        "origin": "",
-        "designer": "Joe Robinson",
-        "brand": "Joe Freshgoods",
-        "website": "https://joefreshgoods.com",
-        "details": "https://www.bing.com/search?q=Joe+Freshgoods+Joe+Robinson+designer",
-        "instagram": "",
+        "origin": "Black American",
+        "designer": "Kimora Lee Simmons",
+        "brand": "Baby Phat",
+        "website": "https://babyphat.com",
+        "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
+        "instagram": "https://www.instagram.com/kimoraleesimmons/",
         "categories": [
-          "streetwear"
+          "streetwear",
+          "denim",
+          "comfort"
         ],
-        "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date.jpg",
+        "image": "https://images.squarespace-cdn.com/content/v1/58d09402db29d660e4781a57/1796342782088-2LQY0P47PRW9C15ASTTU/%24_OCHOA_MILO_BABYPHAT_24.jpg",
         "photo_source": "",
-        "headline": "Joe Freshgoods Revisits the New Balance 990v3 With “Uniform Clothes”",
-        "url": "https://modernnotoriety.com/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date/",
-        "source": "modernnotoriety",
-        "published": "2026-12-01T10:17:00+00:00"
+        "headline": "The Y2K Glam: Feminine Energy Meets Streetwear",
+        "url": "https://www.thecorsaironline.com/corsair/2026/12/3/the-y2k-glam-feminine-energy-meets-streetwearnbsp",
+        "source": "The Corsair",
+        "published": "2026-12-03T16:09:00+00:00"
       },
       {
         "kind": "article",
@@ -665,12 +675,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://media.architecturaldigest.com/photos/6b073194a95de24e7910eac8/16:9/w_1280,c_limit/AD0127_ABLOH_33%20copy.jpg",
+        "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
         "photo_source": "",
-        "headline": "Inside Shannon Abloh’s Chicago Home, a Moving Tribute to the Visionary Virgil Abloh",
-        "url": "https://www.architecturaldigest.com/story/shannon-ablohs-chicago-home-designed-by-kara-mann",
-        "source": "Architectural Digest",
-        "published": "2026-12-02T05:00:00+00:00"
+        "headline": "Virgil Abloh Archive Air Force 1 \"New York\" Surfaces Online",
+        "url": "https://kicksundercost.com/news/virgil-abloh-archive-nike-air-force-1-new-york",
+        "source": "kicksundercost.com",
+        "published": "2026-12-03T13:45:00+00:00"
       },
       {
         "kind": "profile",
@@ -715,7 +725,7 @@
         "published": ""
       },
       {
-        "kind": "profile",
+        "kind": "article",
         "group": "designers",
         "role": "designer",
         "origin": "",
@@ -728,12 +738,12 @@
           "knitwear",
           "suiting"
         ],
-        "image": "https://theimpression.com/wp-content/uploads/2023/06/Anderson-Resort-PO-S24-027-scaled.jpg",
-        "photo_source": "https://theimpression.com/frederick-anderson-resort-2024-fashion-show/",
-        "headline": "",
-        "url": "",
-        "source": "",
-        "published": ""
+        "image": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/16:9/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
+        "photo_source": "",
+        "headline": "Frederick Anderson",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
+        "source": "Vogue",
+        "published": "2026-12-03T10:07:00+00:00"
       },
       {
         "kind": "profile",
@@ -864,7 +874,7 @@
         "published": ""
       },
       {
-        "kind": "profile",
+        "kind": "article",
         "group": "designers",
         "role": "designer",
         "origin": "Black American",
@@ -878,12 +888,12 @@
           "denim",
           "comfort"
         ],
-        "image": "https://babyphat.com/cdn/shop/files/L02_1066copy.jpg?v=1793212943&width=640",
-        "photo_source": "https://babyphat.com",
-        "headline": "",
-        "url": "",
-        "source": "",
-        "published": ""
+        "image": "https://images.squarespace-cdn.com/content/v1/58d09402db29d660e4781a57/1796342782088-2LQY0P47PRW9C15ASTTU/%24_OCHOA_MILO_BABYPHAT_24.jpg",
+        "photo_source": "",
+        "headline": "The Y2K Glam: Feminine Energy Meets Streetwear",
+        "url": "https://www.thecorsaironline.com/corsair/2026/12/3/the-y2k-glam-feminine-energy-meets-streetwearnbsp",
+        "source": "The Corsair",
+        "published": "2026-12-03T16:09:00+00:00"
       },
       {
         "kind": "article",
@@ -1231,12 +1241,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://media.architecturaldigest.com/photos/6b073194a95de24e7910eac8/16:9/w_1280,c_limit/AD0127_ABLOH_33%20copy.jpg",
+        "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
         "photo_source": "",
-        "headline": "Inside Shannon Abloh’s Chicago Home, a Moving Tribute to the Visionary Virgil Abloh",
-        "url": "https://www.architecturaldigest.com/story/shannon-ablohs-chicago-home-designed-by-kara-mann",
-        "source": "Architectural Digest",
-        "published": "2026-12-02T05:00:00+00:00"
+        "headline": "Virgil Abloh Archive Air Force 1 \"New York\" Surfaces Online",
+        "url": "https://kicksundercost.com/news/virgil-abloh-archive-nike-air-force-1-new-york",
+        "source": "kicksundercost.com",
+        "published": "2026-12-03T13:45:00+00:00"
       },
       {
         "kind": "profile",
@@ -1536,7 +1546,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-02",
+      "photo_date": "2026-12-04",
       "instagram": ""
     },
     "Simone I. Smith": {
@@ -1600,6 +1610,9 @@
     },
     "Tyler, the Creator": {
       "instagram": ""
+    },
+    "Jawara Wauchope": {
+      "instagram": ""
     }
   },
   "groups": {
@@ -1607,22 +1620,22 @@
       "next": 0,
       "carousel": [
         {
-          "kind": "profile",
+          "kind": "article",
           "group": "hair",
           "role": "hair stylist",
           "origin": "",
-          "designer": "Ursula Stephen",
-          "brand": "Ursula Stephen The Salon",
-          "website": "https://www.a-frameagency.com/artists/us/hair/ursula-stephen",
-          "details": "https://www.bing.com/search?q=Ursula+Stephen+hair+stylist",
+          "designer": "Jawara Wauchope",
+          "brand": "Celebrity hair stylist (Beyoncé, Erykah Badu)",
+          "website": "https://jawarawauchope.com",
+          "details": "https://www.bing.com/search?q=Jawara+Wauchope+hair+stylist",
           "instagram": "",
           "categories": [],
-          "image": "https://cdn.sanity.io/images/22k5bv0o/production/595a4829324d13f402c18e2078e3beb1a51d09ae-3496x2331.jpg?rect=0,253,3496,1827&w=1200&h=627&fit=crop&auto=format",
-          "photo_source": "https://www.a-frameagency.com/artists/us/hair/ursula-stephen",
-          "headline": "",
-          "url": "",
-          "source": "",
-          "published": ""
+          "image": "https://metropolitanmagazine.it/wp-content/uploads/2026/12/Gisou1-NEW.webp",
+          "photo_source": "",
+          "headline": "Gisou apre il Gloss Shop a New York con Sephora: il pop-up beauty dove scoprire l’Honey Glow e incontrare Jawara",
+          "url": "https://metropolitanmagazine.it/gisou-apre-il-gloss-shop-a-new-york-con-sephora-il-pop-up-beauty-dove-scoprire-lhoney-glow-e-incontrare-jawara/",
+          "source": "Metropolitan Magazine",
+          "published": "2026-12-03T02:00:00+00:00"
         },
         {
           "kind": "profile",
