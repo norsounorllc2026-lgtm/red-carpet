@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-04",
-  "summary": "5 posted, 3 rejected, 0 earlier cards removed",
+  "date": "2026-12-05",
+  "summary": "2 posted, 4 rejected, 1 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Pharrell Williams",
-      "brand": "Billionaire Boys Club / ICECREAM",
-      "headline": "ASOS adds four brands to menswear range in streetwear push",
-      "source": "Retail Gazette",
-      "url": "https://www.retailgazette.co.uk/blog/2026/12/asos-four-brands-menswear/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://www.retailgazette.co.uk/wp-content/uploads/2026/12/ASOS_Colt-1.jpg",
-      "photo_note": "article's main photo; photo checked (1200x800)",
+      "designer": "Sergio Hudson",
+      "brand": "Sergio Hudson",
+      "headline": "Tracy Tutor Sheds Light on Her Dynamic With Kyle Richards — and Mauricio Umansky — Today",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/tracy-tutor-sheds-light-her-182203270.html",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Kimora Lee Simmons",
-      "brand": "Baby Phat",
-      "headline": "The Y2K Glam: Feminine Energy Meets Streetwear — The",
-      "source": "europesays",
-      "url": "https://www.europesays.com/3419515/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://www.europesays.com/wp-content/uploads/2026/12/1796344688.webp",
-      "photo_note": "article's main photo; photo checked (1725x1725)",
+      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
+      "brand": "FUBU",
+      "headline": "From FUBU to the Motor City: J Alexander Martin talks fashion, culture and legacy",
+      "source": "FOX 2 Detroit on MSN",
+      "url": "https://www.msn.com/en-us/news/other/from-fubu-to-the-motor-city-j-alexander-martin-talks-fashion-culture-and-legacy/vi-AA2iSi9b",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Joe Robinson",
       "brand": "Joe Freshgoods",
-      "headline": "Joe Freshgoods x New Balance 990v3 “Uniform Clothes”: Los tenis de running retro para recordar tus años de escuela",
+      "headline": "Joe Freshgoods x New Balance 990v3 Uniform Clothes: Los tenis de running retro para recordar tus años de escuela",
       "source": "GQ México y Latinoamérica",
       "url": "https://www.gq.com.mx/articulo/tenis-joe-freshgoods-x-new-balance-990v3-uniform-clothes-precio-fotos-lanzamiento-04-12-2026",
       "result": "rejected",
@@ -43,13 +43,13 @@
     },
     {
       "gallery": "designers",
-      "designer": "Joe Robinson",
-      "brand": "Joe Freshgoods",
-      "headline": "New Balance serviert Schokomilch und Donuts in Sneaker-Form",
-      "source": "GQ Germany",
-      "url": "https://www.gq-magazin.de/artikel/new-balance-serviert-schokomilch-und-donuts-in-sneaker-form",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "‘My world flipped upside down’: Shannon Abloh on husband Virgil’s legacy and life without him",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
       "result": "rejected",
-      "reason": "article is not in English (language: de-de)",
+      "reason": "link returned error 403",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -58,59 +58,33 @@
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Community Goods founder opens Sonico restaurant and lounge in WeHo",
-      "source": "Women's Wear Daily on MSN",
-      "url": "https://www.msn.com/en-us/money/general/community-goods-founder-opens-sonico-restaurant-and-lounge-in-weho/ar-AA2iSCsG",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Virgil Abloh’s ‘TELEVISED RADIO’ Returns At Apple Music",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/music/articles/virgil-abloh-televised-radio-returns-134500338.html",
+      "headline": "Chief Keef Models Virgil Abloh’s Pan-African Supreme Box Logo For Its Retail Debut",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/chief-keef-models-virgil-ablohs-pan-african-supreme-box-logo-for-its-retail-debut/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/28354de66b32a6ffe41c57b97219dec3942cd77ce62a051b859e5cec568ad70a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2F80a11eede006785475ebce1a8f639e36.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x640)",
+      "photo": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
+      "photo_note": "no usable article photo; used a photo of them from off---white.com",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Rihanna",
       "brand": "Savage X Fenty",
-      "headline": "Shannon Thornton Serves Heart-Stopping Heat In Savage X Fenty",
-      "source": "MadameNoire",
-      "url": "https://madamenoire.com/1698814/fine-af-fridays-sexy-hot-celebrities-vol-55/",
+      "headline": "Rihanna Implies Victoria's Secret Rejected Her Before Savage X Fenty",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/rihanna-implies-victorias-secret-rejected-145127167.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://madamenoire.com/wp-content/uploads/sites/9/2026/12/image-collage.jpg?quality=80&strip=all&w=1680&crop=0,0,100,960px",
-      "photo_note": "article's main photo; photo checked (1680x960)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "hair",
-      "designer": "Coree Moreno",
-      "brand": "The Hair Prophet",
-      "headline": "Cara Menciptakan Rambut Pixie Mullet ala Zendaya di Premiere Dune: Part Three",
-      "source": "Harper's Bazaar Indonesia",
-      "url": "https://harpersbazaar.co.id/articles/read/12/2026/26756/cara-menciptakan-rambut-pixie-mullet-ala-zendaya-di-premiere-dune-part-three",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://images.harpersbazaar.co.id/unsafe/0x0/smart/media/body_1b1348ab44cd492f9886056bc4187499.jpeg",
-      "photo_note": "article's main photo; photo checked (1167x1534)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/f05cf2e9e0cdbbbddd4b5b2907daa2d8b6cab22c62a45d7dbd1655b95c15fee7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fe8c9e40d62eccaaa88486d21966e3a3f.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x628)",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Frederick Anderson",
-      "website": "https://www.frederickandersondesigner.com",
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
       "result": "opens"
     },
     {
@@ -139,13 +113,18 @@
       "result": "opens"
     },
     {
+      "designer": "Frederick Anderson",
+      "website": "https://www.frederickandersondesigner.com",
+      "result": "opens"
+    },
+    {
       "designer": "Kimberly Goldson",
       "website": "https://kimberlygoldson.com",
       "result": "opens"
     },
     {
-      "designer": "Jawara Wauchope",
-      "website": "https://jawarawauchope.com",
+      "designer": "Coree Moreno",
+      "website": "https://www.a-frameagency.com/artists/us/hair/coree-moreno",
       "result": "opens"
     },
     {
@@ -236,11 +215,6 @@
     {
       "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
       "website": "https://fubu.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
       "result": "opens"
     },
     {
@@ -345,22 +319,24 @@
     },
     {
       "designer": "B Michael",
-      "website": "(none)",
-      "result": "listed website did NOT open; no official website found — using a search link"
-    },
-    {
-      "designer": "Pharrell Williams",
-      "website": "https://www.bbcicecream.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Coree Moreno",
-      "website": "https://www.a-frameagency.com/artists/us/hair/coree-moreno",
+      "website": "https://bmichaelamerica.com",
       "result": "opens"
     }
   ],
-  "rechecked": [],
+  "rechecked": [
+    {
+      "designer": "Pat McGrath",
+      "headline": "Dame Pat McGrath wins 2026 Beauty Inc award amid Hailey Bieber Rhode Birthday Collection",
+      "removed_because": "no makeup artist talk near the name (likely a different person)"
+    }
+  ],
   "photos": [
+    {
+      "person": "Pat McGrath",
+      "photo": "https://www.patmcgrath.com/cdn/shop/files/HP-desktop-image-28-AUG-2026_v2_1.png?v=1787874496&width=1500",
+      "from": "https://www.patmcgrath.com",
+      "how": "their website"
+    },
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",
