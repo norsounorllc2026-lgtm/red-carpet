@@ -1,97 +1,84 @@
 {
-  "date": "2026-12-05",
-  "summary": "2 posted, 4 rejected, 1 earlier cards removed",
+  "date": "2026-12-06",
+  "summary": "5 posted, 0 rejected, 0 earlier cards removed",
   "articles": [
-    {
-      "gallery": "designers",
-      "designer": "Sergio Hudson",
-      "brand": "Sergio Hudson",
-      "headline": "Tracy Tutor Sheds Light on Her Dynamic With Kyle Richards — and Mauricio Umansky — Today",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/tracy-tutor-sheds-light-her-182203270.html",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
-      "brand": "FUBU",
-      "headline": "From FUBU to the Motor City: J Alexander Martin talks fashion, culture and legacy",
-      "source": "FOX 2 Detroit on MSN",
-      "url": "https://www.msn.com/en-us/news/other/from-fubu-to-the-motor-city-j-alexander-martin-talks-fashion-culture-and-legacy/vi-AA2iSi9b",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
     {
       "gallery": "designers",
       "designer": "Joe Robinson",
       "brand": "Joe Freshgoods",
-      "headline": "Joe Freshgoods x New Balance 990v3 Uniform Clothes: Los tenis de running retro para recordar tus años de escuela",
-      "source": "GQ México y Latinoamérica",
-      "url": "https://www.gq.com.mx/articulo/tenis-joe-freshgoods-x-new-balance-990v3-uniform-clothes-precio-fotos-lanzamiento-04-12-2026",
-      "result": "rejected",
-      "reason": "article is not in English (language: es-mx)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "‘My world flipped upside down’: Shannon Abloh on husband Virgil’s legacy and life without him",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
-      "result": "rejected",
-      "reason": "link returned error 403",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Chief Keef Models Virgil Abloh’s Pan-African Supreme Box Logo For Its Retail Debut",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/chief-keef-models-virgil-ablohs-pan-african-supreme-box-logo-for-its-retail-debut/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
-      "photo_note": "no usable article photo; used a photo of them from off---white.com",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Rihanna Implies Victoria's Secret Rejected Her Before Savage X Fenty",
+      "headline": "New Balance’s Newest Collaboration With Joe Freshgoods Is Already Building up Buzz Ahead of Its Release",
       "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/rihanna-implies-victorias-secret-rejected-145127167.html",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/balance-newest-collaboration-joe-freshgoods-162858613.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/f05cf2e9e0cdbbbddd4b5b2907daa2d8b6cab22c62a45d7dbd1655b95c15fee7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fe8c9e40d62eccaaa88486d21966e3a3f.jpg",
+      "photo": "https://s.yimg.com/lo/mysterio/api/4d058707dfdd0b18831e74f2ea46a87b3286002c14a2430a961a37fc2755b65f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2Fdd886eee8ae71c47545db7ce2fd8d7ff.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x650)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Chief Keef Wears Virgil Abloh's Supreme Pan-African Flag Box Logo Hoodie",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/chief-keef-wears-virgil-ablohs-234240518.html",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://s.yimg.com/lo/mysterio/api/4c40521bc966584c3ec96eca3221ab4f7ea3a7dc69a97bcdd6df07dca229f972/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F5311d74e73293bdc98589bf1583f87d1.jpg",
       "photo_note": "captioned with the designer's name; photo checked (1200x628)",
       "rejected_photos": []
+    },
+    {
+      "gallery": "hair",
+      "designer": "Coree Moreno",
+      "brand": "The Hair Prophet",
+      "headline": "Zendaya Looks So Different Pairing Edgy Long Mullet With Other-Worldly Sculptural Sideless Dress",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-looks-different-pairing-edgy-131705339.html",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://s.yimg.com/lo/mysterio/api/31ff0a287a1e9b239312e896caae0f88c9bc1532130c21382c5a0a572776f626/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F7fc2738478d37a390d7f8ba9f3720129.jpg",
+      "photo_note": "article's main photo; photo checked (1200x900)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "makeup",
+      "designer": "Jackie Aina",
+      "brand": "FORVR Mood",
+      "headline": "Jackie Aina's Complete Morning Hair and Makeup Routine in NYC",
+      "source": "ELLE",
+      "url": "https://www.elle.com/videos/makeup-routine-watch-jackie-aina-like-tutorial/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://forvrmood.com/cdn/shop/files/nov20_desktop.jpg?v=1795039194&width=1920",
+      "photo_note": "no usable article photo; used a photo of them from forvrmood.com",
+      "rejected_photos": [
+        {
+          "photo": "http://www.bing.com/th?id=ONUT.hEOtweRV2M8zFoGCJaNzWg&pid=News",
+          "reason": "too small (700x394)"
+        }
+      ]
+    },
+    {
+      "gallery": "makeup",
+      "designer": "Pat McGrath",
+      "brand": "Pat McGrath Labs",
+      "headline": "Kristina Rodulfo Tests Liquid Eyeliner on New York City's Moving Vehicles",
+      "source": "ELLE",
+      "url": "https://www.elle.com/videos/moving-vehicle-without-messing-liner-demo/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://www.patmcgrath.com/cdn/shop/files/glass001-duo-essense-01.jpg?v=1796334891&width=2800",
+      "photo_note": "no usable article photo; used a photo of them from patmcgrath.com",
+      "rejected_photos": [
+        {
+          "photo": "http://www.bing.com/th?id=ONUT.xQ0-jf9y2-7UvZRcIunHIg&pid=News",
+          "reason": "too small (700x393)"
+        }
+      ]
     }
   ],
   "websites": [
-    {
-      "designer": "Pharrell Williams",
-      "website": "https://www.bbcicecream.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
-      "result": "opens"
-    },
     {
       "designer": "Virgil Abloh",
       "website": "https://www.off---white.com",
@@ -198,6 +185,11 @@
       "result": "opens"
     },
     {
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
+      "result": "opens"
+    },
+    {
       "designer": "Ev Bravado & Téla D'Amore",
       "website": "https://whodecideswar.com",
       "result": "opens"
@@ -215,6 +207,11 @@
     {
       "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
       "website": "https://fubu.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
       "result": "opens"
     },
     {
@@ -321,27 +318,37 @@
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
       "result": "opens"
-    }
-  ],
-  "rechecked": [
-    {
-      "designer": "Pat McGrath",
-      "headline": "Dame Pat McGrath wins 2026 Beauty Inc award amid Hailey Bieber Rhode Birthday Collection",
-      "removed_because": "no makeup artist talk near the name (likely a different person)"
-    }
-  ],
-  "photos": [
-    {
-      "person": "Pat McGrath",
-      "photo": "https://www.patmcgrath.com/cdn/shop/files/HP-desktop-image-28-AUG-2026_v2_1.png?v=1787874496&width=1500",
-      "from": "https://www.patmcgrath.com",
-      "how": "their website"
     },
+    {
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Jackie Aina",
+      "website": "https://forvrmood.com",
+      "result": "opens"
+    }
+  ],
+  "rechecked": [],
+  "photos": [
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",
       "from": "",
       "how": ""
+    },
+    {
+      "person": "Jackie Aina",
+      "photo": "https://forvrmood.com/cdn/shop/files/nov20_desktop.jpg?v=1795039194&width=1920",
+      "from": "https://forvrmood.com",
+      "how": "their website"
+    },
+    {
+      "person": "Pat McGrath",
+      "photo": "https://www.patmcgrath.com/cdn/shop/files/glass001-duo-essense-01.jpg?v=1796334891&width=2800",
+      "from": "https://www.patmcgrath.com/",
+      "how": "search result: file name names the designer"
     }
   ]
 }
