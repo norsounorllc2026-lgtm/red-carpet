@@ -1,113 +1,116 @@
 {
   "date": "2026-12-08",
-  "summary": "5 posted, 2 rejected, 0 earlier cards removed",
+  "summary": "5 posted, 3 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Connor McKnight",
-      "brand": "Connor McKnight",
-      "headline": "Robin Hood pantomime at Worcester Swan Theatre review",
-      "source": "Worcester News",
-      "url": "https://www.worcesternews.co.uk/news/26793426.robin-hood-pantomime-worcester-swan-theatre-review/",
+      "designer": "Telfar Clemens",
+      "brand": "Telfar",
+      "headline": "How did a Kmart catwalk prop become Telfar's best selling bag?",
+      "source": "understitch, on MSN",
+      "url": "https://www.msn.com/en-us/news/other/how-did-a-kmart-catwalk-prop-become-telfars-best-selling-bag/vi-AA2j7zOz",
       "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
+      "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "headline": "Tyler, The Creator's GOLF WANG Opens New LA Store Inspired by Malls",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/tyler-creators-golf-wang-opens-025440400.html",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "headline": "Denim Tears x Timberland 6-inch boot & field boot release date",
+      "source": "Women's Wear Daily on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/denim-tears-x-timberland-6-inch-boot-field-boot-release-date/ar-AA2j9kNh",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
+      "source": "MR Magazine",
+      "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/804da3b5787610ad516a3d4cd768fecd06d3b65db020bfb8235a5bd40646c284/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Ff2110620f670c3d16e90f531abf7f02f.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x682)",
+      "photo": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
+      "photo_note": "no usable article photo; used a photo of them from denimtears.com",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Jason Rembert",
+      "brand": "Aliétte",
+      "headline": "The Snowclog Makes a Comeback",
+      "source": "Office Magazine",
+      "url": "https://officemagazine.net/snowclog-makes-comeback",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "http://www.bing.com/th?id=ONUT.Vysa8Pm3FfruYfsZpCwb4A&pid=News",
+      "photo_note": "news feed thumbnail; photo checked (583x700)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Russell Simmons",
+      "brand": "Phat Farm",
+      "headline": "Joey Bada$$ Stars in True Religion x Phat Farm’s New Campaign as Two Hip-Hop Fashion Icons Join Forces",
+      "source": "The Source",
+      "url": "https://thesource.com/2026/12/08/joey-bada-stars-in-true-religion-x-phat-farms-new-campaign-as-two-hip-hop-fashion-icons-join-forces/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://thesource.com/wp-content/uploads/2026/12/LOOK_02_0542-scaled.jpg",
+      "photo_note": "article's main photo; photo checked (2560x1708)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Simone I. Smith",
+      "brand": "Simone I. Smith",
+      "headline": "Simone I. Smith",
+      "source": "Complex",
+      "url": "https://www.complex.com/tag/simone-i-smith",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://images.complex.com/complex/image/upload/c_crop,h_1914,w_2938,x_0,y_0/g_auto:aoi_1175_766_588_383/sanity-new/zy5oqsd4qs9d6txw08xg",
+      "photo_note": "alt text names the designer; photo checked (2938x1912)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Virgil Abloh Archives X Nike AF1 Desert Sand Raffle is Open Now",
-      "source": "resellcalendar",
-      "url": "https://resellcalendar.com/news/news/virgil-abloh-af1-desert-sand-raffle-the-codes/",
+      "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
+      "source": "justfreshkicks",
+      "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://resellcalendar.com/wp-content/uploads/2026/12/vaaaf1rafflequeue.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (900x900)",
+      "photo": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
+      "photo_note": "file name names the designer; photo checked (1068x756)",
       "rejected_photos": []
     },
     {
-      "gallery": "designers",
-      "designer": "Patrick Kelly",
-      "brand": "Patrick Kelly Paris",
-      "headline": "Patrick Kelly Joins Factory as VP Sales for Asia",
-      "source": "hrtoday.in",
-      "url": "https://hrtoday.in/patrick-kelly-joins-factory-as-vp-sales-for-asia/",
+      "gallery": "hair",
+      "designer": "Coree Moreno",
+      "brand": "The Hair Prophet",
+      "headline": "How Zendaya Took Her Slick Back to an “Otherworldly” Dimension for the ‘Dune: Part Three’ Paris Premiere (Exclusive)",
+      "source": "InStyle",
+      "url": "https://www.instyle.com/zendaya-dune-three-paris-premiere-hair-12356839",
       "result": "rejected",
       "reason": "link returned error 403",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Women React to Rihanna's Bold and Playful Savage x Fenty Lingerie",
-      "source": "Cosmopolitan",
-      "url": "https://www.cosmopolitan.com/videos/women-try-wildest-savage-like-demo/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://rihanna.store/cdn/shop/files/TalkThatTalkHoodie_ShareImage.png?v=1795023615",
-      "photo_note": "no usable article photo; used a photo of them from rihannanow.com",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "hair",
-      "designer": "Vernon François",
-      "brand": "Vernon François Haircare",
-      "headline": "Vernon Francois Demonstrates 7 Simple Styles for Textured, Curly, and Wavy Hair",
-      "source": "Cosmopolitan",
-      "url": "https://www.cosmopolitan.com/videos/wavy-hair-easy-ways-continues-tutorial/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://cdn.shopify.com/s/files/1/1479/8778/t/7/assets/vernon-francois-profile.jpg",
-      "photo_note": "no usable article photo; used a photo of them from vernonfrancois.com",
-      "rejected_photos": [
-        {
-          "photo": "http://www.bing.com/th?id=ONUT.T3x6Nr7h7vMP9kbWjKamhg&pid=News",
-          "reason": "too small (700x393)"
-        }
-      ]
-    },
-    {
-      "gallery": "makeup",
-      "designer": "Sir John",
-      "brand": "Celebrity makeup artist (Beyoncé)",
-      "headline": "Cameron-James Wilson and Sir John Create Shudu Gram's Digital Makeup Look",
-      "source": "Cosmopolitan",
-      "url": "https://www.cosmopolitan.com/videos/the-making-digital-influencer-love-interview/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://www.istitutomarangoni.com/marangoni/entities/magazinearticle/T_SIR-JOHN-ANNOUNCEMENT_KEY-VISUAL_SIR-JOHN-x-LRP_FULL.jpg",
-      "photo_note": "no usable article photo; used a photo of them from istitutomarangoni.com",
-      "rejected_photos": [
-        {
-          "photo": "http://www.bing.com/th?id=ONUT.2H0iOYjIEF8wd841SmcEzA&pid=News",
-          "reason": "too small (700x393)"
-        }
-      ]
     }
   ],
   "websites": [
     {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
@@ -141,8 +144,8 @@
       "result": "opens"
     },
     {
-      "designer": "Coree Moreno",
-      "website": "https://www.a-frameagency.com/artists/us/hair/coree-moreno",
+      "designer": "Vernon François",
+      "website": "https://www.vernonfrancois.com",
       "result": "opens"
     },
     {
@@ -161,18 +164,13 @@
       "result": "opens"
     },
     {
-      "designer": "Jackie Aina",
-      "website": "https://forvrmood.com",
+      "designer": "Sir John",
+      "website": "https://models.com/people/sir-john",
       "result": "opens"
     },
     {
       "designer": "Pat McGrath",
       "website": "https://www.patmcgrath.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Sir John",
-      "website": "https://models.com/people/sir-john",
       "result": "opens"
     },
     {
@@ -241,8 +239,8 @@
       "result": "opens"
     },
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
       "result": "opens"
     },
     {
@@ -346,9 +344,19 @@
       "result": "opens"
     },
     {
-      "designer": "Vernon François",
-      "website": "https://www.vernonfrancois.com",
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
       "result": "opens"
+    },
+    {
+      "designer": "Jason Rembert",
+      "website": "(none)",
+      "result": "no official website found — using a search link"
+    },
+    {
+      "designer": "Russell Simmons",
+      "website": "https://www.phatfarm.com",
+      "result": "using website found earlier"
     }
   ],
   "rechecked": [],
@@ -360,16 +368,10 @@
       "how": ""
     },
     {
-      "person": "Vernon François",
-      "photo": "https://cdn.shopify.com/s/files/1/1479/8778/t/7/assets/vernon-francois-profile.jpg",
-      "from": "https://www.vernonfrancois.com",
+      "person": "Tremaine Emory",
+      "photo": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
+      "from": "https://denimtears.com",
       "how": "their website"
-    },
-    {
-      "person": "Sir John",
-      "photo": "https://www.istitutomarangoni.com/marangoni/entities/magazinearticle/T_SIR-JOHN-ANNOUNCEMENT_KEY-VISUAL_SIR-JOHN-x-LRP_FULL.jpg",
-      "from": "https://www.istitutomarangoni.com/en/maze35/beauty/beyonces-go-to-make-up-artist-sir-john-to-create-your-new-nightlife-look",
-      "how": "image search"
     }
   ]
 }

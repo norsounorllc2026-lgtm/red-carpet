@@ -1,25 +1,86 @@
 {
-  "updated": "2026-12-08T00:41:28.278380+00:00",
+  "updated": "2026-12-08T22:34:27.446793+00:00",
   "carousel": [
     {
       "kind": "article",
       "group": "designers",
       "role": "designer",
-      "origin": "Nigerian heritage",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "website": "https://golfwang.com",
-      "details": "https://www.bing.com/search?q=Golf+Wang+%2F+Golf+le+Fleur+Tyler%2C+the+Creator+designer",
+      "origin": "Black American",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "website": "https://denimtears.com",
+      "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+      "instagram": "",
+      "categories": [
+        "denim",
+        "streetwear"
+      ],
+      "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
+      "photo_source": "",
+      "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
+      "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
+      "source": "MR Magazine",
+      "published": "2026-12-08T12:29:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Martinican heritage",
+      "designer": "Jason Rembert",
+      "brand": "Aliétte",
+      "website": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
+      "details": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
+      "instagram": "",
+      "categories": [
+        "dresses"
+      ],
+      "image": "http://www.bing.com/th?id=ONUT.Vysa8Pm3FfruYfsZpCwb4A&pid=News",
+      "photo_source": "",
+      "headline": "The Snowclog Makes a Comeback",
+      "url": "https://officemagazine.net/snowclog-makes-comeback",
+      "source": "Office Magazine",
+      "published": "2026-12-07T12:08:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Russell Simmons",
+      "brand": "Phat Farm",
+      "website": "https://www.phatfarm.com",
+      "details": "https://www.bing.com/search?q=Phat+Farm+Russell+Simmons+designer",
       "instagram": "",
       "categories": [
         "streetwear"
       ],
-      "image": "https://s.yimg.com/lo/mysterio/api/804da3b5787610ad516a3d4cd768fecd06d3b65db020bfb8235a5bd40646c284/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Ff2110620f670c3d16e90f531abf7f02f.jpg",
+      "image": "https://thesource.com/wp-content/uploads/2026/12/LOOK_02_0542-scaled.jpg",
       "photo_source": "",
-      "headline": "Tyler, The Creator's GOLF WANG Opens New LA Store Inspired by Malls",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/tyler-creators-golf-wang-opens-025440400.html",
-      "source": "Yahoo",
-      "published": "2026-12-06T16:00:00+00:00"
+      "headline": "Joey Bada$$ Stars in True Religion x Phat Farm’s New Campaign as Two Hip-Hop Fashion Icons Join Forces",
+      "url": "https://thesource.com/2026/12/08/joey-bada-stars-in-true-religion-x-phat-farms-new-campaign-as-two-hip-hop-fashion-icons-join-forces/",
+      "source": "The Source",
+      "published": "2026-12-08T13:33:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "",
+      "designer": "Simone I. Smith",
+      "brand": "Simone I. Smith",
+      "website": "https://simoneismith.com",
+      "details": "https://www.bing.com/search?q=Simone+I.+Smith+Simone+I.+Smith+designer",
+      "instagram": "",
+      "categories": [
+        "jewelry"
+      ],
+      "image": "https://images.complex.com/complex/image/upload/c_crop,h_1914,w_2938,x_0,y_0/g_auto:aoi_1175_766_588_383/sanity-new/zy5oqsd4qs9d6txw08xg",
+      "photo_source": "",
+      "headline": "Simone I. Smith",
+      "url": "https://www.complex.com/tag/simone-i-smith",
+      "source": "Complex",
+      "published": "2026-12-07T20:32:00+00:00"
     },
     {
       "kind": "article",
@@ -35,72 +96,12 @@
         "streetwear",
         "couture"
       ],
-      "image": "https://resellcalendar.com/wp-content/uploads/2026/12/vaaaf1rafflequeue.jpg",
+      "image": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
       "photo_source": "",
-      "headline": "Virgil Abloh Archives X Nike AF1 Desert Sand Raffle is Open Now",
-      "url": "https://resellcalendar.com/news/news/virgil-abloh-af1-desert-sand-raffle-the-codes/",
-      "source": "resellcalendar",
-      "published": "2026-12-07T15:48:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Born in Barbados",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "website": "https://www.rihannanow.com",
-      "details": "https://www.bing.com/search?q=Savage+X+Fenty+Rihanna+designer",
-      "instagram": "",
-      "categories": [
-        "swim"
-      ],
-      "image": "https://rihanna.store/cdn/shop/files/TalkThatTalkHoodie_ShareImage.png?v=1795023615",
-      "photo_source": "",
-      "headline": "Women React to Rihanna's Bold and Playful Savage x Fenty Lingerie",
-      "url": "https://www.cosmopolitan.com/videos/women-try-wildest-savage-like-demo/",
-      "source": "Cosmopolitan",
-      "published": "2026-12-07T09:37:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Born in Barbados",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "website": "https://www.rihannanow.com",
-      "details": "https://www.bing.com/search?q=Savage+X+Fenty+Rihanna+designer",
-      "instagram": "",
-      "categories": [
-        "swim"
-      ],
-      "image": "https://madamenoire.com/wp-content/uploads/sites/9/2026/12/image-collage.jpg?quality=80&strip=all&w=1680&crop=0,0,100,960px",
-      "photo_source": "",
-      "headline": "Shannon Thornton Serves Heart-Stopping Heat In Savage X Fenty",
-      "url": "https://madamenoire.com/1698814/fine-af-fridays-sexy-hot-celebrities-vol-55/",
-      "source": "MadameNoire",
-      "published": "2026-12-04T03:00:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Born in Barbados",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "website": "https://www.rihannanow.com",
-      "details": "https://www.bing.com/search?q=Savage+X+Fenty+Rihanna+designer",
-      "instagram": "",
-      "categories": [
-        "swim"
-      ],
-      "image": "https://d.fashiontimes.co.uk/en/full/1787356/virginia-burlina.jpg?w=900&f=4474d05d394c5b290087f1ab481c8806",
-      "photo_source": "",
-      "headline": "Alexander McQueen Names Virginia Burlina Creative Director as Victoria's Secret Eyes Savage X Fenty Strategy",
-      "url": "https://www.fashiontimes.co.uk/alexander-mcqueen-virginia-burlina-victorias-secret-hires-executives-1768938",
-      "source": "fashiontimes",
-      "published": "2026-12-02T01:33:00+00:00"
+      "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
+      "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
+      "source": "justfreshkicks",
+      "published": "2026-12-08T11:52:00+00:00"
     },
     {
       "kind": "article",
@@ -214,22 +215,21 @@
           "kind": "article",
           "group": "designers",
           "role": "designer",
-          "origin": "Black American",
-          "designer": "Christopher John Rogers",
-          "brand": "Christopher John Rogers",
-          "website": "https://www.christopherjohnrogers.com",
-          "details": "https://www.bing.com/search?q=Christopher+John+Rogers+Christopher+John+Rogers+designer",
+          "origin": "Martinican heritage",
+          "designer": "Jason Rembert",
+          "brand": "Aliétte",
+          "website": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
+          "details": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
           "instagram": "",
           "categories": [
-            "dresses",
-            "couture"
+            "dresses"
           ],
-          "image": "https://wwd.com/wp-content/uploads/2025/02/Christopher-John-Rogers-A-Kaleidoscope-of-Color-in-Fashion23-2.jpg",
+          "image": "http://www.bing.com/th?id=ONUT.Vysa8Pm3FfruYfsZpCwb4A&pid=News",
           "photo_source": "",
-          "headline": "Black Business: Christopher John Rogers – Luxury Fashion Brand",
-          "url": "https://texasmetronews.com/black-business-christopher-john-rogers-luxury-fashion-brand/",
-          "source": "Texas Metro News",
-          "published": "2026-12-01T03:21:00+00:00"
+          "headline": "The Snowclog Makes a Comeback",
+          "url": "https://officemagazine.net/snowclog-makes-comeback",
+          "source": "Office Magazine",
+          "published": "2026-12-07T12:08:00+00:00"
         },
         {
           "kind": "article",
@@ -435,22 +435,21 @@
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
-          "designer": "Kimora Lee Simmons",
-          "brand": "Baby Phat",
-          "website": "https://babyphat.com",
-          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-          "instagram": "https://www.instagram.com/kimoraleesimmons/",
+          "designer": "Tremaine Emory",
+          "brand": "Denim Tears",
+          "website": "https://denimtears.com",
+          "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+          "instagram": "",
           "categories": [
-            "streetwear",
             "denim",
-            "comfort"
+            "streetwear"
           ],
-          "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796344688.webp",
+          "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
           "photo_source": "",
-          "headline": "The Y2K Glam: Feminine Energy Meets Streetwear — The",
-          "url": "https://www.europesays.com/3419515/",
-          "source": "europesays",
-          "published": "2026-12-03T16:00:00+00:00"
+          "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
+          "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
+          "source": "MR Magazine",
+          "published": "2026-12-08T12:29:00+00:00"
         },
         {
           "kind": "article",
@@ -546,43 +545,42 @@
           "kind": "article",
           "group": "designers",
           "role": "designer",
-          "origin": "",
-          "designer": "Joe Robinson",
-          "brand": "Joe Freshgoods",
-          "website": "https://joefreshgoods.com",
-          "details": "https://www.bing.com/search?q=Joe+Freshgoods+Joe+Robinson+designer",
+          "origin": "Black American",
+          "designer": "Tremaine Emory",
+          "brand": "Denim Tears",
+          "website": "https://denimtears.com",
+          "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
           "instagram": "",
           "categories": [
+            "denim",
             "streetwear"
           ],
-          "image": "https://s.yimg.com/lo/mysterio/api/4d058707dfdd0b18831e74f2ea46a87b3286002c14a2430a961a37fc2755b65f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2Fdd886eee8ae71c47545db7ce2fd8d7ff.jpg",
+          "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
           "photo_source": "",
-          "headline": "New Balance’s Newest Collaboration With Joe Freshgoods Is Already Building up Buzz Ahead of Its Release",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/balance-newest-collaboration-joe-freshgoods-162858613.html",
-          "source": "Yahoo",
-          "published": "2026-12-06T08:28:00+00:00"
+          "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
+          "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
+          "source": "MR Magazine",
+          "published": "2026-12-08T12:29:00+00:00"
         },
         {
           "kind": "article",
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
-          "designer": "Kimora Lee Simmons",
-          "brand": "Baby Phat",
-          "website": "https://babyphat.com",
-          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-          "instagram": "https://www.instagram.com/kimoraleesimmons/",
+          "designer": "Russell Simmons",
+          "brand": "Phat Farm",
+          "website": "https://www.phatfarm.com",
+          "details": "https://www.bing.com/search?q=Phat+Farm+Russell+Simmons+designer",
+          "instagram": "",
           "categories": [
-            "streetwear",
-            "denim",
-            "comfort"
+            "streetwear"
           ],
-          "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796344688.webp",
+          "image": "https://thesource.com/wp-content/uploads/2026/12/LOOK_02_0542-scaled.jpg",
           "photo_source": "",
-          "headline": "The Y2K Glam: Feminine Energy Meets Streetwear — The",
-          "url": "https://www.europesays.com/3419515/",
-          "source": "europesays",
-          "published": "2026-12-03T16:00:00+00:00"
+          "headline": "Joey Bada$$ Stars in True Religion x Phat Farm’s New Campaign as Two Hip-Hop Fashion Icons Join Forces",
+          "url": "https://thesource.com/2026/12/08/joey-bada-stars-in-true-religion-x-phat-farms-new-campaign-as-two-hip-hop-fashion-icons-join-forces/",
+          "source": "The Source",
+          "published": "2026-12-08T13:33:00+00:00"
         },
         {
           "kind": "article",
@@ -618,12 +616,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://resellcalendar.com/wp-content/uploads/2026/12/vaaaf1rafflequeue.jpg",
+          "image": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
           "photo_source": "",
-          "headline": "Virgil Abloh Archives X Nike AF1 Desert Sand Raffle is Open Now",
-          "url": "https://resellcalendar.com/news/news/virgil-abloh-af1-desert-sand-raffle-the-codes/",
-          "source": "resellcalendar",
-          "published": "2026-12-07T15:48:00+00:00"
+          "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
+          "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
+          "source": "justfreshkicks",
+          "published": "2026-12-08T11:52:00+00:00"
         },
         {
           "kind": "profile",
@@ -1140,12 +1138,12 @@
           "categories": [
             "jewelry"
           ],
-          "image": "https://mediatakeout.com/wp-content/uploads/2023/04/LL-Coolj.png",
+          "image": "https://images.complex.com/complex/image/upload/c_crop,h_1914,w_2938,x_0,y_0/g_auto:aoi_1175_766_588_383/sanity-new/zy5oqsd4qs9d6txw08xg",
           "photo_source": "",
-          "headline": "LL Cool J Gives The SECRET To Being Married 31 Yrs IN HOLLYWOOD!",
-          "url": "https://mediatakeout.com/ll-cool-j-gives-the-secret-to-being-married-31-yrs-in-hollywood",
-          "source": "Media Take Out",
-          "published": "2026-11-15T07:36:00+00:00"
+          "headline": "Simone I. Smith",
+          "url": "https://www.complex.com/tag/simone-i-smith",
+          "source": "Complex",
+          "published": "2026-12-07T20:32:00+00:00"
         },
         {
           "kind": "profile",
@@ -1208,12 +1206,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://resellcalendar.com/wp-content/uploads/2026/12/vaaaf1rafflequeue.jpg",
+          "image": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
           "photo_source": "",
-          "headline": "Virgil Abloh Archives X Nike AF1 Desert Sand Raffle is Open Now",
-          "url": "https://resellcalendar.com/news/news/virgil-abloh-af1-desert-sand-raffle-the-codes/",
-          "source": "resellcalendar",
-          "published": "2026-12-07T15:48:00+00:00"
+          "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
+          "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
+          "source": "justfreshkicks",
+          "published": "2026-12-08T11:52:00+00:00"
         },
         {
           "kind": "profile",
