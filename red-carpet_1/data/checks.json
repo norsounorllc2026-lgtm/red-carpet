@@ -1,84 +1,115 @@
 {
-  "date": "2026-12-06",
-  "summary": "5 posted, 0 rejected, 0 earlier cards removed",
+  "date": "2026-12-08",
+  "summary": "5 posted, 2 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Joe Robinson",
-      "brand": "Joe Freshgoods",
-      "headline": "New Balance’s Newest Collaboration With Joe Freshgoods Is Already Building up Buzz Ahead of Its Release",
+      "designer": "Connor McKnight",
+      "brand": "Connor McKnight",
+      "headline": "Robin Hood pantomime at Worcester Swan Theatre review",
+      "source": "Worcester News",
+      "url": "https://www.worcesternews.co.uk/news/26793426.robin-hood-pantomime-worcester-swan-theatre-review/",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Tyler, the Creator",
+      "brand": "Golf Wang / Golf le Fleur",
+      "headline": "Tyler, The Creator's GOLF WANG Opens New LA Store Inspired by Malls",
       "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/balance-newest-collaboration-joe-freshgoods-162858613.html",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/tyler-creators-golf-wang-opens-025440400.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/4d058707dfdd0b18831e74f2ea46a87b3286002c14a2430a961a37fc2755b65f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2Fdd886eee8ae71c47545db7ce2fd8d7ff.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x650)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/804da3b5787610ad516a3d4cd768fecd06d3b65db020bfb8235a5bd40646c284/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Ff2110620f670c3d16e90f531abf7f02f.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x682)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Chief Keef Wears Virgil Abloh's Supreme Pan-African Flag Box Logo Hoodie",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/chief-keef-wears-virgil-ablohs-234240518.html",
+      "headline": "Virgil Abloh Archives X Nike AF1 Desert Sand Raffle is Open Now",
+      "source": "resellcalendar",
+      "url": "https://resellcalendar.com/news/news/virgil-abloh-af1-desert-sand-raffle-the-codes/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/4c40521bc966584c3ec96eca3221ab4f7ea3a7dc69a97bcdd6df07dca229f972/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F5311d74e73293bdc98589bf1583f87d1.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x628)",
+      "photo": "https://resellcalendar.com/wp-content/uploads/2026/12/vaaaf1rafflequeue.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (900x900)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Patrick Kelly",
+      "brand": "Patrick Kelly Paris",
+      "headline": "Patrick Kelly Joins Factory as VP Sales for Asia",
+      "source": "hrtoday.in",
+      "url": "https://hrtoday.in/patrick-kelly-joins-factory-as-vp-sales-for-asia/",
+      "result": "rejected",
+      "reason": "link returned error 403",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "Women React to Rihanna's Bold and Playful Savage x Fenty Lingerie",
+      "source": "Cosmopolitan",
+      "url": "https://www.cosmopolitan.com/videos/women-try-wildest-savage-like-demo/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://rihanna.store/cdn/shop/files/TalkThatTalkHoodie_ShareImage.png?v=1795023615",
+      "photo_note": "no usable article photo; used a photo of them from rihannanow.com",
       "rejected_photos": []
     },
     {
       "gallery": "hair",
-      "designer": "Coree Moreno",
-      "brand": "The Hair Prophet",
-      "headline": "Zendaya Looks So Different Pairing Edgy Long Mullet With Other-Worldly Sculptural Sideless Dress",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-looks-different-pairing-edgy-131705339.html",
+      "designer": "Vernon François",
+      "brand": "Vernon François Haircare",
+      "headline": "Vernon Francois Demonstrates 7 Simple Styles for Textured, Curly, and Wavy Hair",
+      "source": "Cosmopolitan",
+      "url": "https://www.cosmopolitan.com/videos/wavy-hair-easy-ways-continues-tutorial/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/31ff0a287a1e9b239312e896caae0f88c9bc1532130c21382c5a0a572776f626/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F7fc2738478d37a390d7f8ba9f3720129.jpg",
-      "photo_note": "article's main photo; photo checked (1200x900)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "makeup",
-      "designer": "Jackie Aina",
-      "brand": "FORVR Mood",
-      "headline": "Jackie Aina's Complete Morning Hair and Makeup Routine in NYC",
-      "source": "ELLE",
-      "url": "https://www.elle.com/videos/makeup-routine-watch-jackie-aina-like-tutorial/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://forvrmood.com/cdn/shop/files/nov20_desktop.jpg?v=1795039194&width=1920",
-      "photo_note": "no usable article photo; used a photo of them from forvrmood.com",
+      "photo": "https://cdn.shopify.com/s/files/1/1479/8778/t/7/assets/vernon-francois-profile.jpg",
+      "photo_note": "no usable article photo; used a photo of them from vernonfrancois.com",
       "rejected_photos": [
         {
-          "photo": "http://www.bing.com/th?id=ONUT.hEOtweRV2M8zFoGCJaNzWg&pid=News",
-          "reason": "too small (700x394)"
+          "photo": "http://www.bing.com/th?id=ONUT.T3x6Nr7h7vMP9kbWjKamhg&pid=News",
+          "reason": "too small (700x393)"
         }
       ]
     },
     {
       "gallery": "makeup",
-      "designer": "Pat McGrath",
-      "brand": "Pat McGrath Labs",
-      "headline": "Kristina Rodulfo Tests Liquid Eyeliner on New York City's Moving Vehicles",
-      "source": "ELLE",
-      "url": "https://www.elle.com/videos/moving-vehicle-without-messing-liner-demo/",
+      "designer": "Sir John",
+      "brand": "Celebrity makeup artist (Beyoncé)",
+      "headline": "Cameron-James Wilson and Sir John Create Shudu Gram's Digital Makeup Look",
+      "source": "Cosmopolitan",
+      "url": "https://www.cosmopolitan.com/videos/the-making-digital-influencer-love-interview/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://www.patmcgrath.com/cdn/shop/files/glass001-duo-essense-01.jpg?v=1796334891&width=2800",
-      "photo_note": "no usable article photo; used a photo of them from patmcgrath.com",
+      "photo": "https://www.istitutomarangoni.com/marangoni/entities/magazinearticle/T_SIR-JOHN-ANNOUNCEMENT_KEY-VISUAL_SIR-JOHN-x-LRP_FULL.jpg",
+      "photo_note": "no usable article photo; used a photo of them from istitutomarangoni.com",
       "rejected_photos": [
         {
-          "photo": "http://www.bing.com/th?id=ONUT.xQ0-jf9y2-7UvZRcIunHIg&pid=News",
+          "photo": "http://www.bing.com/th?id=ONUT.2H0iOYjIEF8wd841SmcEzA&pid=News",
           "reason": "too small (700x393)"
         }
       ]
     }
   ],
   "websites": [
+    {
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
+      "result": "opens"
+    },
     {
       "designer": "Virgil Abloh",
       "website": "https://www.off---white.com",
@@ -130,13 +161,13 @@
       "result": "opens"
     },
     {
-      "designer": "Pat McGrath",
-      "website": "https://www.patmcgrath.com",
+      "designer": "Jackie Aina",
+      "website": "https://forvrmood.com",
       "result": "opens"
     },
     {
-      "designer": "AJ Crimson",
-      "website": "https://ajcrimson.com",
+      "designer": "Pat McGrath",
+      "website": "https://www.patmcgrath.com",
       "result": "opens"
     },
     {
@@ -207,11 +238,6 @@
     {
       "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
       "website": "https://fubu.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Pharrell Williams",
-      "website": "https://www.bbcicecream.com",
       "result": "opens"
     },
     {
@@ -320,13 +346,8 @@
       "result": "opens"
     },
     {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Jackie Aina",
-      "website": "https://forvrmood.com",
+      "designer": "Vernon François",
+      "website": "https://www.vernonfrancois.com",
       "result": "opens"
     }
   ],
@@ -339,16 +360,16 @@
       "how": ""
     },
     {
-      "person": "Jackie Aina",
-      "photo": "https://forvrmood.com/cdn/shop/files/nov20_desktop.jpg?v=1795039194&width=1920",
-      "from": "https://forvrmood.com",
+      "person": "Vernon François",
+      "photo": "https://cdn.shopify.com/s/files/1/1479/8778/t/7/assets/vernon-francois-profile.jpg",
+      "from": "https://www.vernonfrancois.com",
       "how": "their website"
     },
     {
-      "person": "Pat McGrath",
-      "photo": "https://www.patmcgrath.com/cdn/shop/files/glass001-duo-essense-01.jpg?v=1796334891&width=2800",
-      "from": "https://www.patmcgrath.com/",
-      "how": "search result: file name names the designer"
+      "person": "Sir John",
+      "photo": "https://www.istitutomarangoni.com/marangoni/entities/magazinearticle/T_SIR-JOHN-ANNOUNCEMENT_KEY-VISUAL_SIR-JOHN-x-LRP_FULL.jpg",
+      "from": "https://www.istitutomarangoni.com/en/maze35/beauty/beyonces-go-to-make-up-artist-sir-john-to-create-your-new-nightlife-look",
+      "how": "image search"
     }
   ]
 }
