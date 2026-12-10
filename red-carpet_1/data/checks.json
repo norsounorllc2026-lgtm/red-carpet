@@ -1,116 +1,135 @@
 {
-  "date": "2026-12-08",
-  "summary": "5 posted, 3 rejected, 0 earlier cards removed",
+  "date": "2026-12-10",
+  "summary": "4 posted, 3 rejected, 1 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
       "designer": "Telfar Clemens",
       "brand": "Telfar",
-      "headline": "How did a Kmart catwalk prop become Telfar's best selling bag?",
-      "source": "understitch, on MSN",
-      "url": "https://www.msn.com/en-us/news/other/how-did-a-kmart-catwalk-prop-become-telfars-best-selling-bag/vi-AA2j7zOz",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
+      "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
+      "source": "The Cool Hour",
+      "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+      "photo_note": "alt text names the designer; photo checked (801x1203)",
+      "rejected_photos": [
+        {
+          "photo": "https://media.thecoolhour.com/wp-content/uploads/2023/01/24081811/social-share-facebook.png",
+          "reason": "looks like a logo, icon or placeholder"
+        },
+        {
+          "photo": "https://media.thecoolhour.com/wp-content/uploads/2023/01/24081806/social-share-pinterest.png",
+          "reason": "looks like a logo, icon or placeholder"
+        },
+        {
+          "photo": "https://media.thecoolhour.com/wp-content/uploads/2023/01/24081714/social-share-twitter.png",
+          "reason": "looks like a logo, icon or placeholder"
+        },
+        {
+          "photo": "https://media.thecoolhour.com/wp-content/uploads/2023/02/17101204/social-share-icon.png",
+          "reason": "looks like a logo, icon or placeholder"
+        }
+      ]
     },
     {
       "gallery": "designers",
       "designer": "Tremaine Emory",
       "brand": "Denim Tears",
-      "headline": "Denim Tears x Timberland 6-inch boot & field boot release date",
-      "source": "Women's Wear Daily on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/denim-tears-x-timberland-6-inch-boot-field-boot-release-date/ar-AA2j9kNh",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
-      "source": "MR Magazine",
-      "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
-      "photo_note": "no usable article photo; used a photo of them from denimtears.com",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Jason Rembert",
-      "brand": "Aliétte",
-      "headline": "The Snowclog Makes a Comeback",
-      "source": "Office Magazine",
-      "url": "https://officemagazine.net/snowclog-makes-comeback",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "http://www.bing.com/th?id=ONUT.Vysa8Pm3FfruYfsZpCwb4A&pid=News",
-      "photo_note": "news feed thumbnail; photo checked (583x700)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Russell Simmons",
-      "brand": "Phat Farm",
-      "headline": "Joey Bada$$ Stars in True Religion x Phat Farm’s New Campaign as Two Hip-Hop Fashion Icons Join Forces",
+      "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
       "source": "The Source",
-      "url": "https://thesource.com/2026/12/08/joey-bada-stars-in-true-religion-x-phat-farms-new-campaign-as-two-hip-hop-fashion-icons-join-forces/",
+      "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://thesource.com/wp-content/uploads/2026/12/LOOK_02_0542-scaled.jpg",
-      "photo_note": "article's main photo; photo checked (2560x1708)",
+      "photo": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
+      "photo_note": "article's main photo; photo checked (986x1222)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Simone I. Smith",
       "brand": "Simone I. Smith",
-      "headline": "Simone I. Smith",
-      "source": "Complex",
-      "url": "https://www.complex.com/tag/simone-i-smith",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://images.complex.com/complex/image/upload/c_crop,h_1914,w_2938,x_0,y_0/g_auto:aoi_1175_766_588_383/sanity-new/zy5oqsd4qs9d6txw08xg",
-      "photo_note": "alt text names the designer; photo checked (2938x1912)",
+      "headline": "LL Cool J’s Wife Ignored Him for Two Weeks Over His ‘Doin’ It’ Video",
+      "source": "Power 98 FM",
+      "url": "https://power98fm.com/2026/12/09/ll-cool-j-wife-ignored-him-for-two-weeks-over-his-doin-it-video/",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Tyler, the Creator",
+      "brand": "Golf Wang / Golf le Fleur",
+      "headline": "GOLF WANG x NFL 全新別注系列正式登場",
+      "source": "hk",
+      "url": "https://hk.news.yahoo.com/golf-wang-x-nfl-全新別注系列正式登場-043132058.html",
+      "result": "rejected",
+      "reason": "article is not in English (language: zh-hant-hk)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
-      "source": "justfreshkicks",
-      "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
+      "headline": "Retrospective Honors Late Fashion Trailblazer Virgil Abloh",
+      "source": "Barron's",
+      "url": "https://www.barrons.com/news/retrospective-honors-late-fashion-trailblazer-virgil-abloh-b3197c63",
+      "result": "rejected",
+      "reason": "link returned error 401",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
-      "photo_note": "file name names the designer; photo checked (1068x756)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x1600)",
       "rejected_photos": []
     },
     {
       "gallery": "hair",
       "designer": "Coree Moreno",
       "brand": "The Hair Prophet",
-      "headline": "How Zendaya Took Her Slick Back to an “Otherworldly” Dimension for the ‘Dune: Part Three’ Paris Premiere (Exclusive)",
-      "source": "InStyle",
-      "url": "https://www.instyle.com/zendaya-dune-three-paris-premiere-hair-12356839",
-      "result": "rejected",
-      "reason": "link returned error 403",
-      "photo": "",
-      "photo_note": "",
+      "headline": "Zendaya Just Debuted a “Neo-Mullet” Haircut, and Her Hairstylist Tells Us How He Created It (Exclusive)",
+      "source": "Cosmopolitan",
+      "url": "https://www.cosmopolitan.com/style-beauty/beauty/a74655944/zendaya-dune-hairstyle/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://hips.hearstapps.com/hmg-prod/images/74a968c7-89bf-4c31-ab81-75464700cf4f.jpeg?crop=1xw:0.749862107005xh;center,top&resize=1200:*",
+      "photo_note": "article's main photo; photo checked (1200x600)",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Jason Rembert",
+      "website": "(none)",
+      "result": "no website (looked recently) — using a search link"
+    },
+    {
+      "designer": "Russell Simmons",
+      "website": "https://www.phatfarm.com",
+      "result": "using website found earlier"
+    },
+    {
+      "designer": "Simone I. Smith",
+      "website": "https://simoneismith.com",
       "result": "opens"
     },
     {
@@ -179,11 +198,6 @@
       "result": "opens"
     },
     {
-      "designer": "Christopher John Rogers",
-      "website": "https://www.christopherjohnrogers.com",
-      "result": "opens"
-    },
-    {
       "designer": "Kenya Freeman",
       "website": "https://kenyafreeman.com",
       "result": "opens"
@@ -214,11 +228,6 @@
       "result": "opens"
     },
     {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
-      "result": "opens"
-    },
-    {
       "designer": "Ev Bravado & Téla D'Amore",
       "website": "https://whodecideswar.com",
       "result": "opens"
@@ -239,8 +248,8 @@
       "result": "opens"
     },
     {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
@@ -272,6 +281,11 @@
       "designer": "Aaron Potts",
       "website": "(none)",
       "result": "listed website did NOT open; no website (looked recently) — using a search link"
+    },
+    {
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
+      "result": "opens"
     },
     {
       "designer": "Ye (Kanye West)",
@@ -324,13 +338,13 @@
       "result": "opens"
     },
     {
-      "designer": "Simone I. Smith",
-      "website": "https://simoneismith.com",
+      "designer": "Elisa Johnson",
+      "website": "https://elisajohnson.co",
       "result": "opens"
     },
     {
-      "designer": "Elisa Johnson",
-      "website": "https://elisajohnson.co",
+      "designer": "Christopher John Rogers",
+      "website": "https://www.christopherjohnrogers.com",
       "result": "opens"
     },
     {
@@ -344,34 +358,36 @@
       "result": "opens"
     },
     {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
+      "designer": "Coree Moreno",
+      "website": "https://www.a-frameagency.com/artists/us/hair/coree-moreno",
       "result": "opens"
-    },
-    {
-      "designer": "Jason Rembert",
-      "website": "(none)",
-      "result": "no official website found — using a search link"
-    },
-    {
-      "designer": "Russell Simmons",
-      "website": "https://www.phatfarm.com",
-      "result": "using website found earlier"
     }
   ],
-  "rechecked": [],
+  "rechecked": [
+    {
+      "designer": "Jason Rembert",
+      "headline": "The Snowclog Makes a Comeback",
+      "removed_because": "article text does not name this designer or brand"
+    }
+  ],
   "photos": [
     {
-      "person": "Dynasty & Soull Ogun",
+      "person": "Jason Rembert",
       "photo": "(none found)",
       "from": "",
       "how": ""
     },
     {
-      "person": "Tremaine Emory",
-      "photo": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
-      "from": "https://denimtears.com",
-      "how": "their website"
+      "person": "Jason Rembert",
+      "photo": "(none found)",
+      "from": "",
+      "how": ""
+    },
+    {
+      "person": "Dynasty & Soull Ogun",
+      "photo": "(none found)",
+      "from": "",
+      "how": ""
     }
   ]
 }

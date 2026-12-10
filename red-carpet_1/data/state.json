@@ -86,10 +86,35 @@
     "office magazine|the snowclog makes a comeback": "2026-12-08",
     "the source|joey bada stars in true religion x phat farms new campaign as two hiphop fashion icons join forces": "2026-12-08",
     "complex|simone i smith": "2026-12-08",
-    "justfreshkicks|virgil abloh photo book kiss  cry releases february 2027": "2026-12-08"
+    "justfreshkicks|virgil abloh photo book kiss  cry releases february 2027": "2026-12-08",
+    "the cool hour|telfar spring 2027 gives classic tailoring a downtown twist": "2026-12-10",
+    "the source|timberland and denim tears announce firstever collaboration celebrating nyc culture": "2026-12-10",
+    "yahoo|virgil ablohs impressive crystal takeaway cup is back": "2026-12-10",
+    "cosmopolitan|zendaya just debuted a neomullet haircut and her hairstylist tells us how he created it exclusive": "2026-12-10"
   },
   "next": 0,
   "carousel": [
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Liberian heritage",
+      "designer": "Telfar Clemens",
+      "brand": "Telfar",
+      "website": "https://telfar.net",
+      "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+      "instagram": "",
+      "categories": [
+        "bags",
+        "streetwear"
+      ],
+      "image": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+      "photo_source": "",
+      "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
+      "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
+      "source": "The Cool Hour",
+      "published": "2026-12-09T11:30:00+00:00"
+    },
     {
       "kind": "article",
       "group": "designers",
@@ -104,52 +129,33 @@
         "denim",
         "streetwear"
       ],
-      "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
+      "image": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
       "photo_source": "",
-      "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
-      "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
-      "source": "MR Magazine",
-      "published": "2026-12-08T12:29:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Martinican heritage",
-      "designer": "Jason Rembert",
-      "brand": "Aliétte",
-      "website": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
-      "details": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
-      "instagram": "",
-      "categories": [
-        "dresses"
-      ],
-      "image": "http://www.bing.com/th?id=ONUT.Vysa8Pm3FfruYfsZpCwb4A&pid=News",
-      "photo_source": "",
-      "headline": "The Snowclog Makes a Comeback",
-      "url": "https://officemagazine.net/snowclog-makes-comeback",
-      "source": "Office Magazine",
-      "published": "2026-12-07T12:08:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Black American",
-      "designer": "Russell Simmons",
-      "brand": "Phat Farm",
-      "website": "https://www.phatfarm.com",
-      "details": "https://www.bing.com/search?q=Phat+Farm+Russell+Simmons+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear"
-      ],
-      "image": "https://thesource.com/wp-content/uploads/2026/12/LOOK_02_0542-scaled.jpg",
-      "photo_source": "",
-      "headline": "Joey Bada$$ Stars in True Religion x Phat Farm’s New Campaign as Two Hip-Hop Fashion Icons Join Forces",
-      "url": "https://thesource.com/2026/12/08/joey-bada-stars-in-true-religion-x-phat-farms-new-campaign-as-two-hip-hop-fashion-icons-join-forces/",
+      "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
+      "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
       "source": "The Source",
-      "published": "2026-12-08T13:33:00+00:00"
+      "published": "2026-12-09T09:41:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Ghanaian heritage",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "website": "https://www.off---white.com",
+      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear",
+        "couture"
+      ],
+      "image": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
+      "photo_source": "",
+      "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
+      "source": "Yahoo",
+      "published": "2026-12-09T12:13:00+00:00"
     },
     {
       "kind": "article",
@@ -298,7 +304,7 @@
   "cats": {
     "dresses": [
       {
-        "kind": "article",
+        "kind": "profile",
         "group": "designers",
         "role": "designer",
         "origin": "Martinican heritage",
@@ -310,12 +316,12 @@
         "categories": [
           "dresses"
         ],
-        "image": "http://www.bing.com/th?id=ONUT.Vysa8Pm3FfruYfsZpCwb4A&pid=News",
+        "image": "",
         "photo_source": "",
-        "headline": "The Snowclog Makes a Comeback",
-        "url": "https://officemagazine.net/snowclog-makes-comeback",
-        "source": "Office Magazine",
-        "published": "2026-12-07T12:08:00+00:00"
+        "headline": "",
+        "url": "",
+        "source": "",
+        "published": ""
       },
       {
         "kind": "article",
@@ -522,12 +528,12 @@
           "denim",
           "streetwear"
         ],
-        "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
+        "image": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
         "photo_source": "",
-        "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
-        "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
-        "source": "MR Magazine",
-        "published": "2026-12-08T12:29:00+00:00"
+        "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
+        "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
+        "source": "The Source",
+        "published": "2026-12-09T09:41:00+00:00"
       },
       {
         "kind": "article",
@@ -619,6 +625,27 @@
         "kind": "article",
         "group": "designers",
         "role": "designer",
+        "origin": "Liberian heritage",
+        "designer": "Telfar Clemens",
+        "brand": "Telfar",
+        "website": "https://telfar.net",
+        "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+        "instagram": "",
+        "categories": [
+          "bags",
+          "streetwear"
+        ],
+        "image": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+        "photo_source": "",
+        "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
+        "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
+        "source": "The Cool Hour",
+        "published": "2026-12-09T11:30:00+00:00"
+      },
+      {
+        "kind": "article",
+        "group": "designers",
+        "role": "designer",
         "origin": "Black American",
         "designer": "Tremaine Emory",
         "brand": "Denim Tears",
@@ -629,32 +656,12 @@
           "denim",
           "streetwear"
         ],
-        "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
+        "image": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
         "photo_source": "",
-        "headline": "Denim Tears x Timberland Celebrate New York With First Collab",
-        "url": "https://mr-mag.com/denim-tears-x-timberland-celebrate-new-york-with-first-collab/",
-        "source": "MR Magazine",
-        "published": "2026-12-08T12:29:00+00:00"
-      },
-      {
-        "kind": "article",
-        "group": "designers",
-        "role": "designer",
-        "origin": "Black American",
-        "designer": "Russell Simmons",
-        "brand": "Phat Farm",
-        "website": "https://www.phatfarm.com",
-        "details": "https://www.bing.com/search?q=Phat+Farm+Russell+Simmons+designer",
-        "instagram": "",
-        "categories": [
-          "streetwear"
-        ],
-        "image": "https://thesource.com/wp-content/uploads/2026/12/LOOK_02_0542-scaled.jpg",
-        "photo_source": "",
-        "headline": "Joey Bada$$ Stars in True Religion x Phat Farm’s New Campaign as Two Hip-Hop Fashion Icons Join Forces",
-        "url": "https://thesource.com/2026/12/08/joey-bada-stars-in-true-religion-x-phat-farms-new-campaign-as-two-hip-hop-fashion-icons-join-forces/",
+        "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
+        "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
         "source": "The Source",
-        "published": "2026-12-08T13:33:00+00:00"
+        "published": "2026-12-09T09:41:00+00:00"
       },
       {
         "kind": "article",
@@ -690,12 +697,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
+        "image": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
         "photo_source": "",
-        "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
-        "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
-        "source": "justfreshkicks",
-        "published": "2026-12-08T11:52:00+00:00"
+        "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
+        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
+        "source": "Yahoo",
+        "published": "2026-12-09T12:13:00+00:00"
       },
       {
         "kind": "profile",
@@ -1016,7 +1023,7 @@
     ],
     "bags": [
       {
-        "kind": "profile",
+        "kind": "article",
         "group": "designers",
         "role": "designer",
         "origin": "Liberian heritage",
@@ -1029,12 +1036,12 @@
           "bags",
           "streetwear"
         ],
-        "image": "https://www.bellanaijastyle.com/wp-content/uploads/2019/09/bellanaija-style-SS20-PARIS-FASHION-WEEK-Telfar_8__dan0116.jpg",
-        "photo_source": "https://www.bellanaija.com/2019/09/telfar-clemens-unveils-his-ss20-collection-at-paris-fashion-week-2019/",
-        "headline": "",
-        "url": "",
-        "source": "",
-        "published": ""
+        "image": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+        "photo_source": "",
+        "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
+        "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
+        "source": "The Cool Hour",
+        "published": "2026-12-09T11:30:00+00:00"
       },
       {
         "kind": "profile",
@@ -1256,12 +1263,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
+        "image": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
         "photo_source": "",
-        "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
-        "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
-        "source": "justfreshkicks",
-        "published": "2026-12-08T11:52:00+00:00"
+        "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
+        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
+        "source": "Yahoo",
+        "published": "2026-12-09T12:13:00+00:00"
       },
       {
         "kind": "profile",
@@ -1564,7 +1571,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-08",
+      "photo_date": "2026-12-10",
       "instagram": ""
     },
     "Simone I. Smith": {
@@ -1652,7 +1659,10 @@
     "Jason Rembert": {
       "site": "",
       "looked": "2026-12-08",
-      "instagram": ""
+      "instagram": "",
+      "photo": "",
+      "photo_source": "",
+      "photo_date": "2026-12-10"
     }
   },
   "groups": {
@@ -1663,19 +1673,19 @@
           "kind": "article",
           "group": "hair",
           "role": "hair stylist",
-          "origin": "United Kingdom",
-          "designer": "Vernon François",
-          "brand": "Vernon François Haircare",
-          "website": "https://www.vernonfrancois.com",
-          "details": "https://www.bing.com/search?q=Vernon+Fran%C3%A7ois+hair+stylist",
+          "origin": "",
+          "designer": "Coree Moreno",
+          "brand": "The Hair Prophet",
+          "website": "https://www.a-frameagency.com/artists/us/hair/coree-moreno",
+          "details": "https://www.bing.com/search?q=Coree+Moreno+hair+stylist",
           "instagram": "",
           "categories": [],
-          "image": "https://cdn.shopify.com/s/files/1/1479/8778/t/7/assets/vernon-francois-profile.jpg",
+          "image": "https://hips.hearstapps.com/hmg-prod/images/74a968c7-89bf-4c31-ab81-75464700cf4f.jpeg?crop=1xw:0.749862107005xh;center,top&resize=1200:*",
           "photo_source": "",
-          "headline": "Vernon Francois Demonstrates 7 Simple Styles for Textured, Curly, and Wavy Hair",
-          "url": "https://www.cosmopolitan.com/videos/wavy-hair-easy-ways-continues-tutorial/",
+          "headline": "Zendaya Just Debuted a “Neo-Mullet” Haircut, and Her Hairstylist Tells Us How He Created It (Exclusive)",
+          "url": "https://www.cosmopolitan.com/style-beauty/beauty/a74655944/zendaya-dune-hairstyle/",
           "source": "Cosmopolitan",
-          "published": "2026-12-07T09:37:00+00:00"
+          "published": "2026-12-09T13:35:00+00:00"
         },
         {
           "kind": "profile",
