@@ -90,7 +90,13 @@
     "the cool hour|telfar spring 2027 gives classic tailoring a downtown twist": "2026-12-10",
     "the source|timberland and denim tears announce firstever collaboration celebrating nyc culture": "2026-12-10",
     "yahoo|virgil ablohs impressive crystal takeaway cup is back": "2026-12-10",
-    "cosmopolitan|zendaya just debuted a neomullet haircut and her hairstylist tells us how he created it exclusive": "2026-12-10"
+    "cosmopolitan|zendaya just debuted a neomullet haircut and her hairstylist tells us how he created it exclusive": "2026-12-10",
+    "hellobeautiful|keisha lance bottoms wears green sergio hudson on the view": "2026-12-11",
+    "allhiphop|exclusive fear of god sues la retailer over thousands of alleged knockoffs seized by customs": "2026-12-11",
+    "new wave magazine|timberland x denim tears a new york uniform reworked": "2026-12-11",
+    "kicksundercost.com|independent yeezy ys01 slides heading to jd sports": "2026-12-11",
+    "mr magazine|virgil abloh the codes comes to nyc": "2026-12-11",
+    "yahoo|tems lagos premiere glam courtesy of danessa myricks beauty": "2026-12-11"
   },
   "next": 0,
   "carousel": [
@@ -98,22 +104,43 @@
       "kind": "article",
       "group": "designers",
       "role": "designer",
-      "origin": "Liberian heritage",
-      "designer": "Telfar Clemens",
-      "brand": "Telfar",
-      "website": "https://telfar.net",
-      "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+      "origin": "Black American",
+      "designer": "Sergio Hudson",
+      "brand": "Sergio Hudson",
+      "website": "https://www.sergiohudson.com",
+      "details": "https://www.bing.com/search?q=Sergio+Hudson+Sergio+Hudson+designer",
       "instagram": "",
       "categories": [
-        "bags",
-        "streetwear"
+        "suiting",
+        "dresses"
       ],
-      "image": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+      "image": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/12/17969151889458.jpg?quality=80&strip=all&w=1024&crop=0,0,100,677px",
       "photo_source": "",
-      "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
-      "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
-      "source": "The Cool Hour",
-      "published": "2026-12-09T11:30:00+00:00"
+      "headline": "Keisha Lance Bottoms Wears Green Sergio Hudson On The View",
+      "url": "https://hellobeautiful.com/4609792/keisha-lance-bottoms-sergio-hudson/",
+      "source": "HelloBeautiful",
+      "published": "2026-12-10T07:10:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Jerry Lorenzo",
+      "brand": "Fear of God",
+      "website": "https://fearofgod.com",
+      "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear",
+        "comfort"
+      ],
+      "image": "https://allhiphop.com/wp-content/uploads/2026/12/Jerry-Lorenzo-50876946-1200x675.jpg",
+      "photo_source": "",
+      "headline": "EXCLUSIVE: Fear Of God Sues L.A. Retailer Over Thousands Of Alleged Knockoffs Seized By Customs",
+      "url": "https://allhiphop.com/news/fear-of-god-pavini-counterfeit-lawsuit/",
+      "source": "AllHipHop",
+      "published": "2026-12-10T02:30:00+00:00"
     },
     {
       "kind": "article",
@@ -129,12 +156,32 @@
         "denim",
         "streetwear"
       ],
-      "image": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
+      "image": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
       "photo_source": "",
-      "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
-      "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
-      "source": "The Source",
-      "published": "2026-12-09T09:41:00+00:00"
+      "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
+      "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
+      "source": "New Wave Magazine",
+      "published": "2026-12-10T15:21:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Ye (Kanye West)",
+      "brand": "Yeezy",
+      "website": "https://yeezy.com",
+      "details": "https://www.bing.com/search?q=Yeezy+Ye+%28Kanye+West%29+designer",
+      "instagram": "",
+      "categories": [
+        "comfort"
+      ],
+      "image": "https://kicksundercost.com/_next/image?url=https%3A%2F%2Fkicksundercost.com%2Fimages%2Fnews%2F7d240c88786a34d6cfb06f68f66c4a4707bfa522.jpg&w=1200&q=80",
+      "photo_source": "",
+      "headline": "Independent YEEZY YS-01 Slides Heading to JD Sports",
+      "url": "https://kicksundercost.com/news/independent-yeezy-ys-01-slides-jd-sports",
+      "source": "kicksundercost.com",
+      "published": "2026-12-10T13:45:00+00:00"
     },
     {
       "kind": "article",
@@ -150,53 +197,12 @@
         "streetwear",
         "couture"
       ],
-      "image": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
+      "image": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
       "photo_source": "",
-      "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
-      "source": "Yahoo",
-      "published": "2026-12-09T12:13:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "",
-      "designer": "Simone I. Smith",
-      "brand": "Simone I. Smith",
-      "website": "https://simoneismith.com",
-      "details": "https://www.bing.com/search?q=Simone+I.+Smith+Simone+I.+Smith+designer",
-      "instagram": "",
-      "categories": [
-        "jewelry"
-      ],
-      "image": "https://images.complex.com/complex/image/upload/c_crop,h_1914,w_2938,x_0,y_0/g_auto:aoi_1175_766_588_383/sanity-new/zy5oqsd4qs9d6txw08xg",
-      "photo_source": "",
-      "headline": "Simone I. Smith",
-      "url": "https://www.complex.com/tag/simone-i-smith",
-      "source": "Complex",
-      "published": "2026-12-07T20:32:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://justfreshkicks.com/wp-content/uploads/2026/12/virgil-abloh-photo-book-kiss-and-cry-in-hand-1068x756.webp",
-      "photo_source": "",
-      "headline": "Virgil Abloh Photo Book KISS & CRY Releases February 2027",
-      "url": "https://justfreshkicks.com/virgil-abloh-photo-book-kiss-and-cry/",
-      "source": "justfreshkicks",
-      "published": "2026-12-08T11:52:00+00:00"
+      "headline": "Virgil Abloh: The Codes Comes to NYC",
+      "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
+      "source": "MR Magazine",
+      "published": "2026-12-10T12:36:00+00:00"
     },
     {
       "kind": "article",
@@ -304,24 +310,25 @@
   "cats": {
     "dresses": [
       {
-        "kind": "profile",
+        "kind": "article",
         "group": "designers",
         "role": "designer",
-        "origin": "Martinican heritage",
-        "designer": "Jason Rembert",
-        "brand": "Aliétte",
-        "website": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
-        "details": "https://www.bing.com/search?q=Ali%C3%A9tte+Jason+Rembert+designer",
+        "origin": "Black American",
+        "designer": "Sergio Hudson",
+        "brand": "Sergio Hudson",
+        "website": "https://www.sergiohudson.com",
+        "details": "https://www.bing.com/search?q=Sergio+Hudson+Sergio+Hudson+designer",
         "instagram": "",
         "categories": [
+          "suiting",
           "dresses"
         ],
-        "image": "",
+        "image": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/12/17969151889458.jpg?quality=80&strip=all&w=1024&crop=0,0,100,677px",
         "photo_source": "",
-        "headline": "",
-        "url": "",
-        "source": "",
-        "published": ""
+        "headline": "Keisha Lance Bottoms Wears Green Sergio Hudson On The View",
+        "url": "https://hellobeautiful.com/4609792/keisha-lance-bottoms-sergio-hudson/",
+        "source": "HelloBeautiful",
+        "published": "2026-12-10T07:10:00+00:00"
       },
       {
         "kind": "article",
@@ -421,12 +428,12 @@
           "suiting",
           "dresses"
         ],
-        "image": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/11/17954832328653-e1795524302727.jpg?strip=all&quality=90",
+        "image": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/12/17969151889458.jpg?quality=80&strip=all&w=1024&crop=0,0,100,677px",
         "photo_source": "",
-        "headline": "Sergio Hudson x Fashion Trust Dinner: Looks We Loved",
-        "url": "https://hellobeautiful.com/4608880/brandy-sergio-hudson-fashion-trust/",
+        "headline": "Keisha Lance Bottoms Wears Green Sergio Hudson On The View",
+        "url": "https://hellobeautiful.com/4609792/keisha-lance-bottoms-sergio-hudson/",
         "source": "HelloBeautiful",
-        "published": "2026-11-24T05:17:00+00:00"
+        "published": "2026-12-10T07:10:00+00:00"
       },
       {
         "kind": "article",
@@ -477,7 +484,7 @@
         "origin": "Haitian heritage",
         "designer": "Kerby Jean-Raymond",
         "brand": "Pyer Moss",
-        "website": "https://pyermoss.com",
+        "website": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
         "details": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
         "instagram": "",
         "categories": [
@@ -528,12 +535,12 @@
           "denim",
           "streetwear"
         ],
-        "image": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
+        "image": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
         "photo_source": "",
-        "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
-        "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
-        "source": "The Source",
-        "published": "2026-12-09T09:41:00+00:00"
+        "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
+        "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
+        "source": "New Wave Magazine",
+        "published": "2026-12-10T15:21:00+00:00"
       },
       {
         "kind": "article",
@@ -625,22 +632,22 @@
         "kind": "article",
         "group": "designers",
         "role": "designer",
-        "origin": "Liberian heritage",
-        "designer": "Telfar Clemens",
-        "brand": "Telfar",
-        "website": "https://telfar.net",
-        "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+        "origin": "Black American",
+        "designer": "Jerry Lorenzo",
+        "brand": "Fear of God",
+        "website": "https://fearofgod.com",
+        "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
         "instagram": "",
         "categories": [
-          "bags",
-          "streetwear"
+          "streetwear",
+          "comfort"
         ],
-        "image": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+        "image": "https://allhiphop.com/wp-content/uploads/2026/12/Jerry-Lorenzo-50876946-1200x675.jpg",
         "photo_source": "",
-        "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
-        "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
-        "source": "The Cool Hour",
-        "published": "2026-12-09T11:30:00+00:00"
+        "headline": "EXCLUSIVE: Fear Of God Sues L.A. Retailer Over Thousands Of Alleged Knockoffs Seized By Customs",
+        "url": "https://allhiphop.com/news/fear-of-god-pavini-counterfeit-lawsuit/",
+        "source": "AllHipHop",
+        "published": "2026-12-10T02:30:00+00:00"
       },
       {
         "kind": "article",
@@ -656,12 +663,12 @@
           "denim",
           "streetwear"
         ],
-        "image": "https://thesource.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.37.50-PM.jpg",
+        "image": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
         "photo_source": "",
-        "headline": "Timberland And Denim Tears Announce First-Ever Collaboration Celebrating NYC Culture",
-        "url": "https://thesource.com/2026/12/09/timberland-and-denim-tears-announce-first-ever-collaboration-celebrating-nyc-culture/",
-        "source": "The Source",
-        "published": "2026-12-09T09:41:00+00:00"
+        "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
+        "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
+        "source": "New Wave Magazine",
+        "published": "2026-12-10T15:21:00+00:00"
       },
       {
         "kind": "article",
@@ -697,12 +704,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
+        "image": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
         "photo_source": "",
-        "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
-        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
-        "source": "Yahoo",
-        "published": "2026-12-09T12:13:00+00:00"
+        "headline": "Virgil Abloh: The Codes Comes to NYC",
+        "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
+        "source": "MR Magazine",
+        "published": "2026-12-10T12:36:00+00:00"
       },
       {
         "kind": "profile",
@@ -846,12 +853,12 @@
           "streetwear",
           "comfort"
         ],
-        "image": "https://s.yimg.com/lo/mysterio/api/033c0f6675188923c52e33943b9a74ff6ff80ff1e22265cfdc540617766e69eb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F3d9ffde305781b3c5dc069e0c5b8eb62.jpg",
+        "image": "https://allhiphop.com/wp-content/uploads/2026/12/Jerry-Lorenzo-50876946-1200x675.jpg",
         "photo_source": "",
-        "headline": "Zendaya Takes on Jimmy Kimmel Show in Slinky Fear of God Dress & Coat",
-        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-takes-jimmy-kimmel-show-085234461.html",
-        "source": "Yahoo",
-        "published": "2026-12-02T00:52:00+00:00"
+        "headline": "EXCLUSIVE: Fear Of God Sues L.A. Retailer Over Thousands Of Alleged Knockoffs Seized By Customs",
+        "url": "https://allhiphop.com/news/fear-of-god-pavini-counterfeit-lawsuit/",
+        "source": "AllHipHop",
+        "published": "2026-12-10T02:30:00+00:00"
       },
       {
         "kind": "profile",
@@ -930,12 +937,12 @@
         "categories": [
           "comfort"
         ],
-        "image": "https://cassette.sphdigital.com.sg/image/straitstimes/a571db799fa096e2e916989a9d4a4159b3e347dbeac4f89b8d9bc6a6a89613b0",
+        "image": "https://kicksundercost.com/_next/image?url=https%3A%2F%2Fkicksundercost.com%2Fimages%2Fnews%2F7d240c88786a34d6cfb06f68f66c4a4707bfa522.jpg&w=1200&q=80",
         "photo_source": "",
-        "headline": "Ye’s Yeezy returns with LA runway show and JD Sports partnership",
-        "url": "https://www.straitstimes.com/life/style/yes-yeezy-returns-with-la-runway-show-and-jd-sports-partnership",
-        "source": "The Straits Times",
-        "published": "2026-11-20T12:20:00+00:00"
+        "headline": "Independent YEEZY YS-01 Slides Heading to JD Sports",
+        "url": "https://kicksundercost.com/news/independent-yeezy-ys-01-slides-jd-sports",
+        "source": "kicksundercost.com",
+        "published": "2026-12-10T13:45:00+00:00"
       }
     ],
     "swim": [
@@ -1263,12 +1270,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://s.yimg.com/lo/mysterio/api/bc7eef3026745d1dc3e64c7fd71d1738204931e2d708fc465c93dccce4106e24/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F4655ad95db4ad74aa56ece415b380ff2.jpg",
+        "image": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
         "photo_source": "",
-        "headline": "Virgil Abloh’s Impressive Crystal Takeaway Cup Is Back",
-        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-impressive-crystal-takeaway-201337560.html",
-        "source": "Yahoo",
-        "published": "2026-12-09T12:13:00+00:00"
+        "headline": "Virgil Abloh: The Codes Comes to NYC",
+        "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
+        "source": "MR Magazine",
+        "published": "2026-12-10T12:36:00+00:00"
       },
       {
         "kind": "profile",
@@ -1444,10 +1451,8 @@
       "instagram": ""
     },
     "Kerby Jean-Raymond": {
-      "photo": "https://checktherunway.com/wp-content/uploads/2025/08/Kirby-Jean-Raymond-Pyer-Moss-Check-The-Runway-5-e1756242362303.jpg",
-      "photo_source": "https://checktherunway.com/2025/08/flashback-friday-kerby-jean-raymond-fashion-with-a-conscience/",
-      "photo_date": "2026-11-14",
-      "instagram": ""
+      "site": "",
+      "looked": "2026-12-11"
     },
     "Dapper Dan": {
       "photo": "https://iconiccollection.com/wp-content/uploads/sites/13779/2021/01/Dapper-Dan_Brookfield_DSC05794-2_LOWRES-scaled.jpg",
@@ -1571,7 +1576,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-10",
+      "photo_date": "2026-12-11",
       "instagram": ""
     },
     "Simone I. Smith": {
@@ -1660,9 +1665,12 @@
       "site": "",
       "looked": "2026-12-08",
       "instagram": "",
-      "photo": "",
-      "photo_source": "",
-      "photo_date": "2026-12-10"
+      "photo": "https://c8.alamy.com/comp/2NTMHBW/century-city-ca-usa-27022023-jason-rembert-arrives-at-the-25th-annual-costume-designers-guild-awards-held-at-fairmont-century-plaza-on-february-27-2023-in-century-city-ca-usa-photo-by-jc-oliverasipa-usa-2NTMHBW.jpg",
+      "photo_source": "https://www.alamy.com/century-city-ca-usa-27022023-jason-rembert-arrives-at-the-25th-annual-costume-designers-guild-awards-held-at-fairmont-century-plaza-on-february-27-2023-in-century-city-ca-usa-photo-by-jc-oliverasipa-usa-image531515485.html",
+      "photo_date": "2026-12-11"
+    },
+    "Danessa Myricks": {
+      "instagram": ""
     }
   },
   "groups": {
@@ -1751,18 +1759,18 @@
           "group": "makeup",
           "role": "makeup artist",
           "origin": "",
-          "designer": "Sir John",
-          "brand": "Celebrity makeup artist (Beyoncé)",
-          "website": "https://models.com/people/sir-john",
-          "details": "https://www.bing.com/search?q=Sir+John+makeup+artist",
+          "designer": "Danessa Myricks",
+          "brand": "Danessa Myricks Beauty",
+          "website": "https://danessamyricksbeauty.com",
+          "details": "https://www.bing.com/search?q=Danessa+Myricks+makeup+artist",
           "instagram": "",
           "categories": [],
-          "image": "https://www.istitutomarangoni.com/marangoni/entities/magazinearticle/T_SIR-JOHN-ANNOUNCEMENT_KEY-VISUAL_SIR-JOHN-x-LRP_FULL.jpg",
+          "image": "https://s.yimg.com/lo/mysterio/api/eca9ed34e3a332eacab8cf1faa8898f52c15e553a116ddf95d72ecd9d709eada/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F10675f85259c47c3579966e9801345cd.jpg",
           "photo_source": "",
-          "headline": "Cameron-James Wilson and Sir John Create Shudu Gram's Digital Makeup Look",
-          "url": "https://www.cosmopolitan.com/videos/the-making-digital-influencer-love-interview/",
-          "source": "Cosmopolitan",
-          "published": "2026-12-07T09:37:00+00:00"
+          "headline": "Tems’ Lagos Premiere Glam Courtesy of Danessa Myricks Beauty",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/tems-lagos-premiere-glam-courtesy-234516875.html",
+          "source": "Yahoo",
+          "published": "2026-12-10T15:46:00+00:00"
         },
         {
           "kind": "article",
