@@ -1,124 +1,78 @@
 {
-  "date": "2026-12-11",
-  "summary": "6 posted, 1 rejected, 0 earlier cards removed",
+  "date": "2026-12-12",
+  "summary": "3 posted, 1 rejected, 0 earlier cards removed",
   "articles": [
-    {
-      "gallery": "designers",
-      "designer": "Sergio Hudson",
-      "brand": "Sergio Hudson",
-      "headline": "Keisha Lance Bottoms Wears Green Sergio Hudson On The View",
-      "source": "HelloBeautiful",
-      "url": "https://hellobeautiful.com/4609792/keisha-lance-bottoms-sergio-hudson/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/12/17969151889458.jpg?quality=80&strip=all&w=1024&crop=0,0,100,677px",
-      "photo_note": "article's main photo; photo checked (1024x677)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Jerry Lorenzo",
-      "brand": "Fear of God",
-      "headline": "EXCLUSIVE: Fear Of God Sues L.A. Retailer Over Thousands Of Alleged Knockoffs Seized By Customs",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/fear-of-god-pavini-counterfeit-lawsuit/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://allhiphop.com/wp-content/uploads/2026/12/Jerry-Lorenzo-50876946-1200x675.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
-      "rejected_photos": []
-    },
     {
       "gallery": "designers",
       "designer": "Tremaine Emory",
       "brand": "Denim Tears",
-      "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
-      "source": "New Wave Magazine",
-      "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
+      "headline": "Timberland’s Classic Streetwear Boot Gets an Unexpected Heritage Makeover",
+      "source": "Gear Patrol",
+      "url": "https://www.gearpatrol.com/footwear/timberland-denim-tears-field-boot/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
-      "photo_note": "article's main photo; photo checked (728x410)",
+      "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-16x9-Lead-1.webp",
+      "photo_note": "file name names the designer; photo checked (2400x1350)",
       "rejected_photos": [
         {
-          "photo": "https://www.newwavemagazine.com/single-post/quality_auto/a0ce48_c315a6e2f4554c0996a933981f33b232~mv2.jpg",
-          "reason": "photo did not load (error 404)"
+          "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-1x1-Edited-3.webp",
+          "reason": "looks like a logo, icon or placeholder"
         },
         {
-          "photo": "https://static.wixstatic.com/media/a0ce48_de336db5233143c4a6f88cba453568e5~mv2.png/v1/fill/w_46,h_46,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/a0ce48_de336db5233143c4a6f88cba453568e5~mv2.png",
-          "reason": "too small (46x46)"
-        },
-        {
-          "photo": "https://static.wixstatic.com/media/a0ce48_f7484c29ba54498e93e36f51732a1020~mv2.jpg/v1/fill/w_131,h_164,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/a0ce48_f7484c29ba54498e93e36f51732a1020~mv2.jpg",
-          "reason": "too small (131x164)"
-        },
-        {
-          "photo": "https://static.wixstatic.com/media/a0ce48_01c87fab8d6e46ba88e68443b1dc7f27~mv2.png/v1/fill/w_46,h_46,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/a0ce48_01c87fab8d6e46ba88e68443b1dc7f27~mv2.png",
-          "reason": "too small (46x46)"
-        },
-        {
-          "photo": "https://static.wixstatic.com/media/a0ce48_7c78f138021b43f893a78091edcb2577~mv2.jpg/v1/fill/w_131,h_164,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/a0ce48_7c78f138021b43f893a78091edcb2577~mv2.jpg",
-          "reason": "too small (131x164)"
+          "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-1x1-11.webp",
+          "reason": "looks like a logo, icon or placeholder"
         }
       ]
     },
     {
       "gallery": "designers",
-      "designer": "Ye (Kanye West)",
-      "brand": "Yeezy",
-      "headline": "Independent YEEZY YS-01 Slides Heading to JD Sports",
-      "source": "kicksundercost.com",
-      "url": "https://kicksundercost.com/news/independent-yeezy-ys-01-slides-jd-sports",
+      "designer": "Kimora Lee Simmons",
+      "brand": "Baby Phat",
+      "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
+      "source": "Tuko News",
+      "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://kicksundercost.com/_next/image?url=https%3A%2F%2Fkicksundercost.com%2Fimages%2Fnews%2F7d240c88786a34d6cfb06f68f66c4a4707bfa522.jpg&w=1200&q=80",
-      "photo_note": "captioned with the designer's name; photo checked (1024x640)",
+      "photo": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
+      "photo_note": "captioned with the designer's name; photo checked (720x405)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Virgil Abloh: The Codes Comes to NYC",
-      "source": "MR Magazine",
-      "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
+      "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+      "source": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
-      "photo_note": "article's main photo; photo checked (1200x960)",
+      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
+      "photo_note": "alt text names the designer; photo checked (1125x750)",
       "rejected_photos": []
     },
     {
-      "gallery": "makeup",
-      "designer": "Sam Fine",
-      "brand": "Fine Beauty",
-      "headline": "Inside Sam Fine's approach to celebrity makeup and an evolving beauty industry",
-      "source": "Fashionista on MSN",
-      "url": "https://www.msn.com/en-us/news/other/inside-sam-fine-s-approach-to-celebrity-makeup-and-an-evolving-beauty-industry/ar-AA2jgFMA",
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "Savage x Fenty files plans at Houston Premium Outlets",
+      "source": "Community Impact",
+      "url": "https://communityimpact.com/cypress/business/savage-x-fenty-files-plans-at-houston-premium-outlets/",
       "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
+      "reason": "no designer talk near the name (likely a different person)",
       "photo": "",
       "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "makeup",
-      "designer": "Danessa Myricks",
-      "brand": "Danessa Myricks Beauty",
-      "headline": "Tems’ Lagos Premiere Glam Courtesy of Danessa Myricks Beauty",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/tems-lagos-premiere-glam-courtesy-234516875.html",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/eca9ed34e3a332eacab8cf1faa8898f52c15e553a116ddf95d72ecd9d709eada/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F10675f85259c47c3579966e9801345cd.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x1501)",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Telfar Clemens",
-      "website": "https://telfar.net",
+      "designer": "Sergio Hudson",
+      "website": "https://www.sergiohudson.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Jerry Lorenzo",
+      "website": "https://fearofgod.com",
       "result": "opens"
     },
     {
@@ -127,13 +81,13 @@
       "result": "opens"
     },
     {
-      "designer": "Virgil Abloh",
-      "website": "https://www.off---white.com",
+      "designer": "Ye (Kanye West)",
+      "website": "https://yeezy.com",
       "result": "opens"
     },
     {
-      "designer": "Simone I. Smith",
-      "website": "https://simoneismith.com",
+      "designer": "Virgil Abloh",
+      "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
@@ -182,8 +136,8 @@
       "result": "opens"
     },
     {
-      "designer": "Sir John",
-      "website": "https://models.com/people/sir-john",
+      "designer": "Danessa Myricks",
+      "website": "https://danessamyricksbeauty.com",
       "result": "opens"
     },
     {
@@ -192,14 +146,14 @@
       "result": "opens"
     },
     {
-      "designer": "Ashunta Sheriff",
-      "website": "https://ashuntabeauty.com",
+      "designer": "Sir John",
+      "website": "https://models.com/people/sir-john",
       "result": "opens"
     },
     {
-      "designer": "Jason Rembert",
-      "website": "(none)",
-      "result": "no website (looked recently) — using a search link"
+      "designer": "Ashunta Sheriff",
+      "website": "https://ashuntabeauty.com",
+      "result": "opens"
     },
     {
       "designer": "Kenya Freeman",
@@ -217,14 +171,9 @@
       "result": "opens"
     },
     {
-      "designer": "Sergio Hudson",
-      "website": "https://www.sergiohudson.com",
-      "result": "opens"
-    },
-    {
       "designer": "Kerby Jean-Raymond",
-      "website": "(none)",
-      "result": "listed website did NOT open; no official website found — using a search link"
+      "website": "https://pyermoss.com",
+      "result": "opens"
     },
     {
       "designer": "Dapper Dan",
@@ -277,11 +226,6 @@
       "result": "using website found earlier"
     },
     {
-      "designer": "Jerry Lorenzo",
-      "website": "https://fearofgod.com",
-      "result": "opens"
-    },
-    {
       "designer": "Aaron Potts",
       "website": "(none)",
       "result": "listed website did NOT open; no website (looked recently) — using a search link"
@@ -292,11 +236,6 @@
       "result": "opens"
     },
     {
-      "designer": "Ye (Kanye West)",
-      "website": "https://yeezy.com",
-      "result": "opens"
-    },
-    {
       "designer": "Brittany Kozerski",
       "website": "https://jadeswim.com",
       "result": "opens"
@@ -304,6 +243,11 @@
     {
       "designer": "Shiara Robinson",
       "website": "https://www.lasette.shop",
+      "result": "opens"
+    },
+    {
+      "designer": "Telfar Clemens",
+      "website": "https://telfar.net",
       "result": "opens"
     },
     {
@@ -337,6 +281,11 @@
       "result": "opens"
     },
     {
+      "designer": "Simone I. Smith",
+      "website": "https://simoneismith.com",
+      "result": "opens"
+    },
+    {
       "designer": "Elisa Johnson",
       "website": "https://elisajohnson.co",
       "result": "opens"
@@ -355,21 +304,10 @@
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
       "result": "opens"
-    },
-    {
-      "designer": "Danessa Myricks",
-      "website": "https://danessamyricksbeauty.com",
-      "result": "opens"
     }
   ],
   "rechecked": [],
   "photos": [
-    {
-      "person": "Jason Rembert",
-      "photo": "https://c8.alamy.com/comp/2NTMHBW/century-city-ca-usa-27022023-jason-rembert-arrives-at-the-25th-annual-costume-designers-guild-awards-held-at-fairmont-century-plaza-on-february-27-2023-in-century-city-ca-usa-photo-by-jc-oliverasipa-usa-2NTMHBW.jpg",
-      "from": "https://www.alamy.com/century-city-ca-usa-27022023-jason-rembert-arrives-at-the-25th-annual-costume-designers-guild-awards-held-at-fairmont-century-plaza-on-february-27-2023-in-century-city-ca-usa-photo-by-jc-oliverasipa-usa-image531515485.html",
-      "how": "image search"
-    },
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",

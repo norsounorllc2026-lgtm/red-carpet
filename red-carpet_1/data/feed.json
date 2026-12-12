@@ -1,48 +1,6 @@
 {
-  "updated": "2026-12-11T04:36:31.464367+00:00",
+  "updated": "2026-12-12T04:26:03.189819+00:00",
   "carousel": [
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Black American",
-      "designer": "Sergio Hudson",
-      "brand": "Sergio Hudson",
-      "website": "https://www.sergiohudson.com",
-      "details": "https://www.bing.com/search?q=Sergio+Hudson+Sergio+Hudson+designer",
-      "instagram": "",
-      "categories": [
-        "suiting",
-        "dresses"
-      ],
-      "image": "https://hellobeautiful.com/wp-content/uploads/sites/50/2026/12/17969151889458.jpg?quality=80&strip=all&w=1024&crop=0,0,100,677px",
-      "photo_source": "",
-      "headline": "Keisha Lance Bottoms Wears Green Sergio Hudson On The View",
-      "url": "https://hellobeautiful.com/4609792/keisha-lance-bottoms-sergio-hudson/",
-      "source": "HelloBeautiful",
-      "published": "2026-12-10T07:10:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Black American",
-      "designer": "Jerry Lorenzo",
-      "brand": "Fear of God",
-      "website": "https://fearofgod.com",
-      "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "comfort"
-      ],
-      "image": "https://allhiphop.com/wp-content/uploads/2026/12/Jerry-Lorenzo-50876946-1200x675.jpg",
-      "photo_source": "",
-      "headline": "EXCLUSIVE: Fear Of God Sues L.A. Retailer Over Thousands Of Alleged Knockoffs Seized By Customs",
-      "url": "https://allhiphop.com/news/fear-of-god-pavini-counterfeit-lawsuit/",
-      "source": "AllHipHop",
-      "published": "2026-12-10T02:30:00+00:00"
-    },
     {
       "kind": "article",
       "group": "designers",
@@ -57,12 +15,55 @@
         "denim",
         "streetwear"
       ],
-      "image": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
+      "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-16x9-Lead-1.webp",
       "photo_source": "",
-      "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
-      "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
-      "source": "New Wave Magazine",
-      "published": "2026-12-10T15:21:00+00:00"
+      "headline": "Timberland’s Classic Streetwear Boot Gets an Unexpected Heritage Makeover",
+      "url": "https://www.gearpatrol.com/footwear/timberland-denim-tears-field-boot/",
+      "source": "Gear Patrol",
+      "published": "2026-12-11T11:16:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Kimora Lee Simmons",
+      "brand": "Baby Phat",
+      "website": "https://babyphat.com",
+      "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
+      "instagram": "https://www.instagram.com/kimoraleesimmons/",
+      "categories": [
+        "streetwear",
+        "denim",
+        "comfort"
+      ],
+      "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
+      "photo_source": "",
+      "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
+      "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
+      "source": "Tuko News",
+      "published": "2026-12-11T06:18:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Ghanaian heritage",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "website": "https://www.off---white.com",
+      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear",
+        "couture"
+      ],
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
+      "photo_source": "",
+      "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+      "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+      "source": "Hypebeast",
+      "published": "2026-12-11T13:51:00+00:00"
     },
     {
       "kind": "article",
@@ -392,7 +393,7 @@
           "origin": "Haitian heritage",
           "designer": "Kerby Jean-Raymond",
           "brand": "Pyer Moss",
-          "website": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
+          "website": "https://pyermoss.com",
           "details": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
           "instagram": "",
           "categories": [
@@ -438,21 +439,22 @@
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
-          "designer": "Tremaine Emory",
-          "brand": "Denim Tears",
-          "website": "https://denimtears.com",
-          "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
-          "instagram": "",
+          "designer": "Kimora Lee Simmons",
+          "brand": "Baby Phat",
+          "website": "https://babyphat.com",
+          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
+          "instagram": "https://www.instagram.com/kimoraleesimmons/",
           "categories": [
+            "streetwear",
             "denim",
-            "streetwear"
+            "comfort"
           ],
-          "image": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
+          "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
           "photo_source": "",
-          "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
-          "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
-          "source": "New Wave Magazine",
-          "published": "2026-12-10T15:21:00+00:00"
+          "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
+          "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
+          "source": "Tuko News",
+          "published": "2026-12-11T06:18:00+00:00"
         },
         {
           "kind": "article",
@@ -549,21 +551,22 @@
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
-          "designer": "Jerry Lorenzo",
-          "brand": "Fear of God",
-          "website": "https://fearofgod.com",
-          "details": "https://www.bing.com/search?q=Fear+of+God+Jerry+Lorenzo+designer",
-          "instagram": "",
+          "designer": "Kimora Lee Simmons",
+          "brand": "Baby Phat",
+          "website": "https://babyphat.com",
+          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
+          "instagram": "https://www.instagram.com/kimoraleesimmons/",
           "categories": [
             "streetwear",
+            "denim",
             "comfort"
           ],
-          "image": "https://allhiphop.com/wp-content/uploads/2026/12/Jerry-Lorenzo-50876946-1200x675.jpg",
+          "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
           "photo_source": "",
-          "headline": "EXCLUSIVE: Fear Of God Sues L.A. Retailer Over Thousands Of Alleged Knockoffs Seized By Customs",
-          "url": "https://allhiphop.com/news/fear-of-god-pavini-counterfeit-lawsuit/",
-          "source": "AllHipHop",
-          "published": "2026-12-10T02:30:00+00:00"
+          "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
+          "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
+          "source": "Tuko News",
+          "published": "2026-12-11T06:18:00+00:00"
         },
         {
           "kind": "article",
@@ -579,12 +582,12 @@
             "denim",
             "streetwear"
           ],
-          "image": "https://static.wixstatic.com/media/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg/v1/fill/w_728,h_410,al_c/a0ce48_fe7611ae6ed3434bb98248c2f4aafc2a~mv2.jpg",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-16x9-Lead-1.webp",
           "photo_source": "",
-          "headline": "Timberland x Denim Tears: A New York Uniform, Reworked",
-          "url": "https://www.newwavemagazine.com/single-post/timberland-x-denim-tears-a-new-york-uniform-reworked",
-          "source": "New Wave Magazine",
-          "published": "2026-12-10T15:21:00+00:00"
+          "headline": "Timberland’s Classic Streetwear Boot Gets an Unexpected Heritage Makeover",
+          "url": "https://www.gearpatrol.com/footwear/timberland-denim-tears-field-boot/",
+          "source": "Gear Patrol",
+          "published": "2026-12-11T11:16:00+00:00"
         },
         {
           "kind": "article",
@@ -620,12 +623,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
           "photo_source": "",
-          "headline": "Virgil Abloh: The Codes Comes to NYC",
-          "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
-          "source": "MR Magazine",
-          "published": "2026-12-10T12:36:00+00:00"
+          "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+          "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+          "source": "Hypebeast",
+          "published": "2026-12-11T13:51:00+00:00"
         },
         {
           "kind": "profile",
@@ -841,12 +844,12 @@
             "denim",
             "comfort"
           ],
-          "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796344688.webp",
+          "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
           "photo_source": "",
-          "headline": "The Y2K Glam: Feminine Energy Meets Streetwear — The",
-          "url": "https://www.europesays.com/3419515/",
-          "source": "europesays",
-          "published": "2026-12-03T16:00:00+00:00"
+          "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
+          "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
+          "source": "Tuko News",
+          "published": "2026-12-11T06:18:00+00:00"
         },
         {
           "kind": "article",
@@ -1210,12 +1213,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
           "photo_source": "",
-          "headline": "Virgil Abloh: The Codes Comes to NYC",
-          "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
-          "source": "MR Magazine",
-          "published": "2026-12-10T12:36:00+00:00"
+          "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+          "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+          "source": "Hypebeast",
+          "published": "2026-12-11T13:51:00+00:00"
         },
         {
           "kind": "profile",
