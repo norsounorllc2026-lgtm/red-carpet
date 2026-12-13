@@ -99,7 +99,9 @@
     "yahoo|tems lagos premiere glam courtesy of danessa myricks beauty": "2026-12-11",
     "gear patrol|timberlands classic streetwear boot gets an unexpected heritage makeover": "2026-12-12",
     "tuko news|is kimora lee simmons biracial a look at her african american and japanese roots": "2026-12-12",
-    "hypebeast|dior stages fall 2027 in dublin  virgil abloh nyc exhibition opens in this weeks top fashion news": "2026-12-12"
+    "hypebeast|dior stages fall 2027 in dublin  virgil abloh nyc exhibition opens in this weeks top fashion news": "2026-12-12",
+    "yahoo|virgil ablohs great wall of sneakers hits nyc could be worth 40 million": "2026-12-13",
+    "hoodline|savage x fenty eyes cypress outlets expanding its houston footprint": "2026-12-13"
   },
   "next": 0,
   "carousel": [
@@ -107,44 +109,42 @@
       "kind": "article",
       "group": "designers",
       "role": "designer",
-      "origin": "Black American",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "website": "https://denimtears.com",
-      "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+      "origin": "Ghanaian heritage",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "website": "https://www.off---white.com",
+      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
       "instagram": "",
       "categories": [
-        "denim",
-        "streetwear"
+        "streetwear",
+        "couture"
       ],
-      "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-16x9-Lead-1.webp",
+      "image": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
       "photo_source": "",
-      "headline": "Timberland’s Classic Streetwear Boot Gets an Unexpected Heritage Makeover",
-      "url": "https://www.gearpatrol.com/footwear/timberland-denim-tears-field-boot/",
-      "source": "Gear Patrol",
-      "published": "2026-12-11T11:16:00+00:00"
+      "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
+      "source": "Yahoo",
+      "published": "2026-12-12T10:42:00+00:00"
     },
     {
       "kind": "article",
       "group": "designers",
       "role": "designer",
-      "origin": "Black American",
-      "designer": "Kimora Lee Simmons",
-      "brand": "Baby Phat",
-      "website": "https://babyphat.com",
-      "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-      "instagram": "https://www.instagram.com/kimoraleesimmons/",
+      "origin": "Born in Barbados",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "website": "https://www.rihannanow.com",
+      "details": "https://www.bing.com/search?q=Savage+X+Fenty+Rihanna+designer",
+      "instagram": "",
       "categories": [
-        "streetwear",
-        "denim",
-        "comfort"
+        "swim"
       ],
-      "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
+      "image": "https://img.hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint.webp?max-h=442&w=760&fit=crop&crop=faces,center",
       "photo_source": "",
-      "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
-      "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
-      "source": "Tuko News",
-      "published": "2026-12-11T06:18:00+00:00"
+      "headline": "Savage X Fenty Eyes Cypress Outlets, Expanding Its Houston Footprint",
+      "url": "https://hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint/",
+      "source": "Hoodline",
+      "published": "2026-12-12T10:08:00+00:00"
     },
     {
       "kind": "article",
@@ -710,12 +710,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
+        "image": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
         "photo_source": "",
-        "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
-        "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
-        "source": "Hypebeast",
-        "published": "2026-12-11T13:51:00+00:00"
+        "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
+        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
+        "source": "Yahoo",
+        "published": "2026-12-12T10:42:00+00:00"
       },
       {
         "kind": "profile",
@@ -1026,12 +1026,12 @@
         "categories": [
           "swim"
         ],
-        "image": "https://rihanna.store/cdn/shop/files/TalkThatTalkHoodie_ShareImage.png?v=1795023615",
+        "image": "https://img.hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint.webp?max-h=442&w=760&fit=crop&crop=faces,center",
         "photo_source": "",
-        "headline": "Women React to Rihanna's Bold and Playful Savage x Fenty Lingerie",
-        "url": "https://www.cosmopolitan.com/videos/women-try-wildest-savage-like-demo/",
-        "source": "Cosmopolitan",
-        "published": "2026-12-07T09:37:00+00:00"
+        "headline": "Savage X Fenty Eyes Cypress Outlets, Expanding Its Houston Footprint",
+        "url": "https://hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint/",
+        "source": "Hoodline",
+        "published": "2026-12-12T10:08:00+00:00"
       }
     ],
     "bags": [
@@ -1276,12 +1276,12 @@
           "streetwear",
           "couture"
         ],
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
+        "image": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
         "photo_source": "",
-        "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
-        "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
-        "source": "Hypebeast",
-        "published": "2026-12-11T13:51:00+00:00"
+        "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
+        "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
+        "source": "Yahoo",
+        "published": "2026-12-12T10:42:00+00:00"
       },
       {
         "kind": "profile",
@@ -1583,7 +1583,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-12",
+      "photo_date": "2026-12-13",
       "instagram": ""
     },
     "Simone I. Smith": {

@@ -1,64 +1,55 @@
 {
-  "date": "2026-12-12",
-  "summary": "3 posted, 1 rejected, 0 earlier cards removed",
+  "date": "2026-12-13",
+  "summary": "2 posted, 2 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Tremaine Emory",
-      "brand": "Denim Tears",
-      "headline": "Timberland’s Classic Streetwear Boot Gets an Unexpected Heritage Makeover",
-      "source": "Gear Patrol",
-      "url": "https://www.gearpatrol.com/footwear/timberland-denim-tears-field-boot/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-16x9-Lead-1.webp",
-      "photo_note": "file name names the designer; photo checked (2400x1350)",
-      "rejected_photos": [
-        {
-          "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-1x1-Edited-3.webp",
-          "reason": "looks like a logo, icon or placeholder"
-        },
-        {
-          "photo": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-1x1-11.webp",
-          "reason": "looks like a logo, icon or placeholder"
-        }
-      ]
-    },
-    {
-      "gallery": "designers",
-      "designer": "Kimora Lee Simmons",
-      "brand": "Baby Phat",
-      "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
-      "source": "Tuko News",
-      "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
-      "photo_note": "captioned with the designer's name; photo checked (720x405)",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Gigi Hadid Joins High-Profile Opening of Virgil Abloh Retrospective at The Shed",
+      "source": "AceShowbiz",
+      "url": "https://www.aceshowbiz.com/news/view/00263972.html",
+      "result": "rejected",
+      "reason": "link returned error 403",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
-      "source": "Hypebeast",
-      "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+      "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
-      "photo_note": "alt text names the designer; photo checked (1125x750)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x800)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Rihanna",
       "brand": "Savage X Fenty",
-      "headline": "Savage x Fenty files plans at Houston Premium Outlets",
-      "source": "Community Impact",
-      "url": "https://communityimpact.com/cypress/business/savage-x-fenty-files-plans-at-houston-premium-outlets/",
+      "headline": "Savage X Fenty Eyes Cypress Outlets, Expanding Its Houston Footprint",
+      "source": "Hoodline",
+      "url": "https://hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://img.hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint.webp?max-h=442&w=760&fit=crop&crop=faces,center",
+      "photo_note": "alt text names the designer; photo checked (760x442)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "makeup",
+      "designer": "Sam Fine",
+      "brand": "Fine Beauty",
+      "headline": "ICYMI: 'Zombie cells' are longevity skin care's latest frontier, Dr. Deepak Dugar on cosmetic treatments & Sam Fine's approach to celebrity makeup",
+      "source": "Fashionista on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/icymi-zombie-cells-are-longevity-skin-care-s-latest-frontier-dr-deepak-dugar-on-cosmetic-treatments-sam-fine-s-approach-to-celebrity-makeup/ar-AA2jpZnH",
       "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
+      "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -66,28 +57,23 @@
   ],
   "websites": [
     {
-      "designer": "Sergio Hudson",
-      "website": "https://www.sergiohudson.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Jerry Lorenzo",
-      "website": "https://fearofgod.com",
-      "result": "opens"
-    },
-    {
       "designer": "Tremaine Emory",
       "website": "https://denimtears.com",
       "result": "opens"
     },
     {
-      "designer": "Ye (Kanye West)",
-      "website": "https://yeezy.com",
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
       "result": "opens"
     },
     {
       "designer": "Virgil Abloh",
       "website": "https://www.off---white.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Ye (Kanye West)",
+      "website": "https://yeezy.com",
       "result": "opens"
     },
     {
@@ -153,6 +139,11 @@
     {
       "designer": "Ashunta Sheriff",
       "website": "https://ashuntabeauty.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Sergio Hudson",
+      "website": "https://www.sergiohudson.com",
       "result": "opens"
     },
     {
@@ -226,14 +217,14 @@
       "result": "using website found earlier"
     },
     {
+      "designer": "Jerry Lorenzo",
+      "website": "https://fearofgod.com",
+      "result": "opens"
+    },
+    {
       "designer": "Aaron Potts",
       "website": "(none)",
       "result": "listed website did NOT open; no website (looked recently) — using a search link"
-    },
-    {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
-      "result": "opens"
     },
     {
       "designer": "Brittany Kozerski",
