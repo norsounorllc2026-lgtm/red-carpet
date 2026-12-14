@@ -1,16 +1,29 @@
 {
-  "date": "2026-12-13",
-  "summary": "2 posted, 2 rejected, 0 earlier cards removed",
+  "date": "2026-12-14",
+  "summary": "2 posted, 3 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Gigi Hadid Joins High-Profile Opening of Virgil Abloh Retrospective at The Shed",
-      "source": "AceShowbiz",
-      "url": "https://www.aceshowbiz.com/news/view/00263972.html",
+      "designer": "Dapper Dan",
+      "brand": "Dapper Dan of Harlem",
+      "headline": "The Post’s 225 icons: Dapper Dan’s swagger paved the way for NYC’s hip-hop fashion scene",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dapper-dan-attends-apple-kicks-150624213.jpg?quality=75&strip=all&w=2048",
+      "photo_note": "captioned with the designer's name; photo checked (2048x3072)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Simone I. Smith",
+      "brand": "Simone I. Smith",
+      "headline": "LL COOL J’s Wife Says She ‘Went Off’ After Watching the “Doin’ It” Video",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ll-cool-j-wife-says-201158495.html",
       "result": "rejected",
-      "reason": "link returned error 403",
+      "reason": "no designer talk near the name (likely a different person)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -19,67 +32,57 @@
       "gallery": "designers",
       "designer": "Virgil Abloh",
       "brand": "Off-White",
-      "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x800)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Savage X Fenty Eyes Cypress Outlets, Expanding Its Houston Footprint",
-      "source": "Hoodline",
-      "url": "https://hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://img.hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint.webp?max-h=442&w=760&fit=crop&crop=faces,center",
-      "photo_note": "alt text names the designer; photo checked (760x442)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "makeup",
-      "designer": "Sam Fine",
-      "brand": "Fine Beauty",
-      "headline": "ICYMI: 'Zombie cells' are longevity skin care's latest frontier, Dr. Deepak Dugar on cosmetic treatments & Sam Fine's approach to celebrity makeup",
-      "source": "Fashionista on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/icymi-zombie-cells-are-longevity-skin-care-s-latest-frontier-dr-deepak-dugar-on-cosmetic-treatments-sam-fine-s-approach-to-celebrity-makeup/ar-AA2jpZnH",
+      "headline": "Virgil Abloh's Nike off campus NYC event & The Ten collection",
+      "source": "YouTube on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/virgil-abloh-s-nike-off-campus-nyc-event-the-ten-collection/vi-AA2jsEfc",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh breaks down his iconic OFF-WHITE x Nike collection",
+      "source": "YouTube on MSN",
+      "url": "https://www.msn.com/en-us/news/other/virgil-abloh-breaks-down-his-iconic-off-white-x-nike-collection/vi-AA2jrzCV",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
+      "rejected_photos": []
     }
   ],
   "websites": [
-    {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
-      "result": "opens"
-    },
     {
       "designer": "Virgil Abloh",
       "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
-      "designer": "Ye (Kanye West)",
-      "website": "https://yeezy.com",
-      "result": "opens"
-    },
-    {
       "designer": "Rihanna",
       "website": "https://www.rihannanow.com",
       "result": "listed website did NOT open; using website found earlier"
+    },
+    {
+      "designer": "Ye (Kanye West)",
+      "website": "https://yeezy.com",
+      "result": "opens"
     },
     {
       "designer": "Brandon Blackwood",
@@ -172,6 +175,11 @@
       "result": "opens"
     },
     {
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
+      "result": "opens"
+    },
+    {
       "designer": "Ev Bravado & Téla D'Amore",
       "website": "https://whodecideswar.com",
       "result": "opens"
@@ -189,6 +197,11 @@
     {
       "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
       "website": "https://fubu.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
       "result": "opens"
     },
     {

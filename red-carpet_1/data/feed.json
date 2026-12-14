@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-13T03:06:27.526786+00:00",
+  "updated": "2026-12-14T02:38:11.035579+00:00",
   "carousel": [
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Dapper Dan",
+      "brand": "Dapper Dan of Harlem",
+      "website": "https://dapperdanofharlem.com",
+      "details": "https://www.bing.com/search?q=Dapper+Dan+of+Harlem+Dapper+Dan+designer",
+      "instagram": "",
+      "categories": [
+        "couture",
+        "suiting"
+      ],
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dapper-dan-attends-apple-kicks-150624213.jpg?quality=75&strip=all&w=2048",
+      "photo_source": "",
+      "headline": "The Post’s 225 icons: Dapper Dan’s swagger paved the way for NYC’s hip-hop fashion scene",
+      "url": "https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/",
+      "source": "New York Post",
+      "published": "2026-12-13T03:52:00+00:00"
+    },
     {
       "kind": "article",
       "group": "designers",
@@ -15,32 +36,12 @@
         "streetwear",
         "couture"
       ],
-      "image": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
+      "image": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
       "photo_source": "",
-      "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
-      "source": "Yahoo",
-      "published": "2026-12-12T10:42:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Born in Barbados",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "website": "https://www.rihannanow.com",
-      "details": "https://www.bing.com/search?q=Savage+X+Fenty+Rihanna+designer",
-      "instagram": "",
-      "categories": [
-        "swim"
-      ],
-      "image": "https://img.hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint.webp?max-h=442&w=760&fit=crop&crop=faces,center",
-      "photo_source": "",
-      "headline": "Savage X Fenty Eyes Cypress Outlets, Expanding Its Houston Footprint",
-      "url": "https://hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint/",
-      "source": "Hoodline",
-      "published": "2026-12-12T10:08:00+00:00"
+      "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
+      "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
+      "source": "AllHipHop",
+      "published": "2026-12-13T01:30:00+00:00"
     },
     {
       "kind": "article",
@@ -406,7 +407,7 @@
           "published": ""
         },
         {
-          "kind": "profile",
+          "kind": "article",
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
@@ -419,12 +420,12 @@
             "couture",
             "suiting"
           ],
-          "image": "https://images.squarespace-cdn.com/content/v1/5ccae8a6af46838ceee6e296/1753881659369-T390FJ71OMUL5I5DZYRW/original5.webp",
-          "photo_source": "https://www.dancepolicy.com/stream/how-dapper-dan-brought-luxury-streetwear-to-hip-hop",
-          "headline": "",
-          "url": "",
-          "source": "",
-          "published": ""
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dapper-dan-attends-apple-kicks-150624213.jpg?quality=75&strip=all&w=2048",
+          "photo_source": "",
+          "headline": "The Post’s 225 icons: Dapper Dan’s swagger paved the way for NYC’s hip-hop fashion scene",
+          "url": "https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/",
+          "source": "New York Post",
+          "published": "2026-12-13T03:52:00+00:00"
         }
       ]
     },
@@ -621,12 +622,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
+          "image": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
           "photo_source": "",
-          "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
-          "source": "Yahoo",
-          "published": "2026-12-12T10:42:00+00:00"
+          "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
+          "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
+          "source": "AllHipHop",
+          "published": "2026-12-13T01:30:00+00:00"
         },
         {
           "kind": "profile",
@@ -1211,15 +1212,15 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://s.yimg.com/lo/mysterio/api/3c89a3156c3a0f8ea06084b04499896ab78d6c8adfa374df12af5e69b43ea766/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2F357a026c63482c36d264f1344c22f49a.jpg",
+          "image": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
           "photo_source": "",
-          "headline": "Virgil Abloh’s ‘great wall of sneakers’ hits NYC, could be worth $40 million",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-abloh-great-wall-sneakers-184354214.html",
-          "source": "Yahoo",
-          "published": "2026-12-12T10:42:00+00:00"
+          "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
+          "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
+          "source": "AllHipHop",
+          "published": "2026-12-13T01:30:00+00:00"
         },
         {
-          "kind": "profile",
+          "kind": "article",
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
@@ -1232,12 +1233,12 @@
             "couture",
             "suiting"
           ],
-          "image": "https://iconiccollection.com/wp-content/uploads/sites/13779/2021/01/Dapper-Dan_Brookfield_DSC05794-2_LOWRES-scaled.jpg",
-          "photo_source": "https://iconiccollection.com/how-dapper-dan-and-gucci-put-a-spotlight-on-harlem-style/",
-          "headline": "",
-          "url": "",
-          "source": "",
-          "published": ""
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dapper-dan-attends-apple-kicks-150624213.jpg?quality=75&strip=all&w=2048",
+          "photo_source": "",
+          "headline": "The Post’s 225 icons: Dapper Dan’s swagger paved the way for NYC’s hip-hop fashion scene",
+          "url": "https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/",
+          "source": "New York Post",
+          "published": "2026-12-13T03:52:00+00:00"
         },
         {
           "kind": "profile",
