@@ -1,88 +1,215 @@
 {
-  "date": "2026-12-14",
-  "summary": "2 posted, 3 rejected, 0 earlier cards removed",
+  "date": "2026-12-15",
+  "summary": "5 posted, 0 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Dapper Dan",
-      "brand": "Dapper Dan of Harlem",
-      "headline": "The Post’s 225 icons: Dapper Dan’s swagger paved the way for NYC’s hip-hop fashion scene",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "headline": "Timberland Releases $250 Boots Featuring Cotton Wreaths Symbolising America's History of Slavery",
+      "source": "fashiontimes",
+      "url": "https://www.fashiontimes.co.uk/timberland-denim-tears-cotton-wreath-boots-1769672",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dapper-dan-attends-apple-kicks-150624213.jpg?quality=75&strip=all&w=2048",
-      "photo_note": "captioned with the designer's name; photo checked (2048x3072)",
+      "photo": "https://d.fashiontimes.co.uk/en/full/1788164/timberland-cotton-wreath-boots.png?w=900&f=966a587ef7f05cd934c95bb1548ee867",
+      "photo_note": "captioned with the designer's name; photo checked (900x600)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Simone I. Smith",
-      "brand": "Simone I. Smith",
-      "headline": "LL COOL J’s Wife Says She ‘Went Off’ After Watching the “Doin’ It” Video",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ll-cool-j-wife-says-201158495.html",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Virgil Abloh's Nike off campus NYC event & The Ten collection",
-      "source": "YouTube on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/virgil-abloh-s-nike-off-campus-nyc-event-the-ten-collection/vi-AA2jsEfc",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Virgil Abloh breaks down his iconic OFF-WHITE x Nike collection",
-      "source": "YouTube on MSN",
-      "url": "https://www.msn.com/en-us/news/other/virgil-abloh-breaks-down-his-iconic-off-white-x-nike-collection/vi-AA2jrzCV",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
+      "designer": "Ye (Kanye West)",
+      "brand": "Yeezy",
+      "headline": "JD Sports Unleashes Four New YEEZY YS-01 Slide Colorways on Dec. 15",
+      "source": "houseofheat",
+      "url": "https://houseofheat.co/yeezy/yeezy-ys-01-jd-sports-exclusive-december-15-drop",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
+      "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/fea6457053f802aba7f6db89986719a9194560de-2000x1250.png?rect=0,100,2000,1050&w=1200&h=630",
+      "photo_note": "article's main photo; photo checked (1200x630)",
+      "rejected_photos": [
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/0e55e15641cacd30996a36997891132a786e7fc1-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-22.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/89ac19359b57e23e154b9ca1223c9f931274d0dc-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-16.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/11b76ea9b13f4fbf52e96ddf7a294edece418990-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-10.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/561c15fb38a26c0ef75b2f9f08101a85d9f88819-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-4.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/9845842265b762ff38f89d84cf6115e402a1ff52-2000x1250.jpg/addias-yeezy-slide-slate-grey-id2350.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/b34aaad38b8ee87d2b2f6bb2f3f760162361f0f8-2000x1250.jpg/addias-yeezy-slide-resin-fz5904.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/ecb0ce2fe1cf35d7f99c89b9b787347edbfe0014-2000x1250.jpg/addias-yeezy-slide-flax-fz5896.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/29031d6792875f2d4531e56b562db7449fa85679-2000x1250.jpg/addias-yeezy-slide-salt-id5480.jpg.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/fea6457053f802aba7f6db89986719a9194560de-2000x1250.png/yeezy-ys-01-jd-sports-exclusive-december-15-drop-0.png?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/d4fe47994da8465707f9e140d3c7a30ad84f40b0-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-24.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/4f4a13ae8c20bb02998a5961b16abeaec062fe71-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-18.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/b3515c27702e6788f8b7aa4f650bfd562b4d1cc1-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-12.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/8d7167ee1b6d6c5ab9e80a297615c8ec3d80fba0-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-6.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/982e33c9e5fecdbfba194a5273c932fd4ebeb257-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-23.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/3e221b0cca213212ee91b323ad30d3e7547d4882-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-17.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/e5cb6e843fa89e7916e91ee38fb2fb867f1c9e92-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-11.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/ecf07b5a7991d47ed767c3e0ed9f1a3e38980edf-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-5.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/d0b9a0a3feea234880d9aa527eda707815c1ecae-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-20.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/5634c4e59f6301a894a3d040cc9889a71b31dd96-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-14.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/ddb891bcedc6b7982756b1bf153f0375415ff439-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-8.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/3d7f571f94a6d657d5658396914ac0dd3541bd87-2400x1500.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-2.jpg?w=320&h=200&auto=format",
+          "reason": "too small (320x200)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/9040e8e3592a2c1ac0e92f4b679033ce60d77f37-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-19.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/b3d647fd9be73bac24427e63a10da47c33851406-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-13.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/f8b8d88bfd5098f61796a46c51f73db00e3770ca-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-7.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/1d5abae418ffab9951d9d8353cd054b57e2db318-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/b3cb578f17357d37d081e2559696f704e0c9f4e7-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-21.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/a7e6735757c67d721f96e756b42a144f2e70e6bb-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-15.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/4992e50289b3353513fc123a312a090ee555ea00-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-9.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        },
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/cbc276e46e8863a7ca8790869e7062d82b56b60e-2400x2400.jpg/yeezy-ys-01-jd-sports-exclusive-december-15-details-3.jpg?w=320&h=320&auto=format",
+          "reason": "too small (320x320)"
+        }
+      ]
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh’s Traffic Orange turntable goes on display in New York",
+      "source": "mixmag",
+      "url": "https://mixmag.asia/read/virgil-abloh-traffic-orange-turntable-mcintosh-debut-new-york-exhibition-news",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://mixmag.asia/assets/uploads/images/_columns2/mcintosh-virgil-abloh-turntable.jpg",
+      "photo_note": "alt text names the designer; photo checked (660x440)",
       "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Aurora James",
+      "brand": "Brother Vellies",
+      "headline": "'Project Runway Canada' Season 2: Zendaya's stylist Law Roach intimidated fashion icon Jeanne Beker at first",
+      "source": "Yahoo News Canada",
+      "url": "https://ca.news.yahoo.com/project-runway-canada-season-2-zendayas-stylist-law-roach-intimidated-fashion-icon-jeanne-beker-at-first-215914349.html",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://s.yimg.com/lo/mysterio/api/d5aacc8fb1fb45a98dc8623709dbc75d5a3e48e60a5598d02c72efb7607913ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fproject-runway-canada-season-2-jeanne-beker-spencer-badu_5019.png",
+      "photo_note": "article's main photo; photo checked (1200x750)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "Rihanna’s Savage X Fenty Eyes $325K Expansion with Second Houston-Area Store",
+      "source": "Complex",
+      "url": "https://www.complex.com/style/a/bernadette-giacomazzo/savage-x-fenty-houston-warehouse-rihanna",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/msxcpo6zxhv6qfzagb39",
+      "photo_note": "article's main photo; photo checked (1200x628)",
+      "rejected_photos": [
+        {
+          "photo": "https://www.complex.com/style/a/bernadette-giacomazzo/w_2048/sanity-new/msxcpo6zxhv6qfzagb39",
+          "reason": "photo did not load (error 404)"
+        }
+      ]
     }
   ],
   "websites": [
+    {
+      "designer": "Dapper Dan",
+      "website": "https://dapperdanofharlem.com",
+      "result": "opens"
+    },
     {
       "designer": "Virgil Abloh",
       "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
-      "designer": "Rihanna",
-      "website": "https://www.rihannanow.com",
-      "result": "listed website did NOT open; using website found earlier"
-    },
-    {
       "designer": "Ye (Kanye West)",
       "website": "https://yeezy.com",
       "result": "opens"
+    },
+    {
+      "designer": "Rihanna",
+      "website": "https://www.rihannanow.com",
+      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Brandon Blackwood",
@@ -170,11 +297,6 @@
       "result": "opens"
     },
     {
-      "designer": "Dapper Dan",
-      "website": "https://dapperdanofharlem.com",
-      "result": "opens"
-    },
-    {
       "designer": "Kimora Lee Simmons",
       "website": "https://babyphat.com",
       "result": "opens"
@@ -237,7 +359,7 @@
     {
       "designer": "Aaron Potts",
       "website": "(none)",
-      "result": "listed website did NOT open; no website (looked recently) — using a search link"
+      "result": "listed website did NOT open; no official website found — using a search link"
     },
     {
       "designer": "Brittany Kozerski",
@@ -267,7 +389,7 @@
     {
       "designer": "Isaac Moore",
       "website": "(none)",
-      "result": "listed website did NOT open; no website (looked recently) — using a search link"
+      "result": "listed website did NOT open; no official website found — using a search link"
     },
     {
       "designer": "Matthew Harris",
@@ -307,6 +429,11 @@
     {
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Aurora James",
+      "website": "https://brothervellies.com",
       "result": "opens"
     }
   ],

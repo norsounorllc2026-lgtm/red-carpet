@@ -1,68 +1,26 @@
 {
-  "updated": "2026-12-14T02:38:11.035579+00:00",
+  "updated": "2026-12-15T08:51:47.964431+00:00",
   "carousel": [
     {
       "kind": "article",
       "group": "designers",
       "role": "designer",
       "origin": "Black American",
-      "designer": "Dapper Dan",
-      "brand": "Dapper Dan of Harlem",
-      "website": "https://dapperdanofharlem.com",
-      "details": "https://www.bing.com/search?q=Dapper+Dan+of+Harlem+Dapper+Dan+designer",
+      "designer": "Tremaine Emory",
+      "brand": "Denim Tears",
+      "website": "https://denimtears.com",
+      "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
       "instagram": "",
       "categories": [
-        "couture",
-        "suiting"
+        "denim",
+        "streetwear"
       ],
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dapper-dan-attends-apple-kicks-150624213.jpg?quality=75&strip=all&w=2048",
+      "image": "https://d.fashiontimes.co.uk/en/full/1788164/timberland-cotton-wreath-boots.png?w=900&f=966a587ef7f05cd934c95bb1548ee867",
       "photo_source": "",
-      "headline": "The Post’s 225 icons: Dapper Dan’s swagger paved the way for NYC’s hip-hop fashion scene",
-      "url": "https://nypost.com/2026/12/13/us-news/the-posts-225-icons-dapper-dans-swagger-paved-the-way-for-nycs-hip-hop-fashion-scene/",
-      "source": "New York Post",
-      "published": "2026-12-13T03:52:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
-      "photo_source": "",
-      "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
-      "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
-      "source": "AllHipHop",
-      "published": "2026-12-13T01:30:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F10%2Fvirgil-abloh-the-codes-retrospective-exhibition-officially-opens-in-new-york-inside-look-000.jpg?fit=max&cbr=1&q=90&w=1125&h=750",
-      "photo_source": "",
-      "headline": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
-      "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
-      "source": "Hypebeast",
-      "published": "2026-12-11T13:51:00+00:00"
+      "headline": "Timberland Releases $250 Boots Featuring Cotton Wreaths Symbolising America's History of Slavery",
+      "url": "https://www.fashiontimes.co.uk/timberland-denim-tears-cotton-wreath-boots-1769672",
+      "source": "fashiontimes",
+      "published": "2026-12-14T02:53:00+00:00"
     },
     {
       "kind": "article",
@@ -77,12 +35,12 @@
       "categories": [
         "comfort"
       ],
-      "image": "https://kicksundercost.com/_next/image?url=https%3A%2F%2Fkicksundercost.com%2Fimages%2Fnews%2F7d240c88786a34d6cfb06f68f66c4a4707bfa522.jpg&w=1200&q=80",
+      "image": "https://cdn.sanity.io/images/pu5wtzfc/production/fea6457053f802aba7f6db89986719a9194560de-2000x1250.png?rect=0,100,2000,1050&w=1200&h=630",
       "photo_source": "",
-      "headline": "Independent YEEZY YS-01 Slides Heading to JD Sports",
-      "url": "https://kicksundercost.com/news/independent-yeezy-ys-01-slides-jd-sports",
-      "source": "kicksundercost.com",
-      "published": "2026-12-10T13:45:00+00:00"
+      "headline": "JD Sports Unleashes Four New YEEZY YS-01 Slide Colorways on Dec. 15",
+      "url": "https://houseofheat.co/yeezy/yeezy-ys-01-jd-sports-exclusive-december-15-drop",
+      "source": "houseofheat",
+      "published": "2026-12-14T16:00:00+00:00"
     },
     {
       "kind": "article",
@@ -98,12 +56,52 @@
         "streetwear",
         "couture"
       ],
-      "image": "https://assets.mr-mag.com/2026/12/Virgil.jpeg",
+      "image": "https://mixmag.asia/assets/uploads/images/_columns2/mcintosh-virgil-abloh-turntable.jpg",
       "photo_source": "",
-      "headline": "Virgil Abloh: The Codes Comes to NYC",
-      "url": "https://mr-mag.com/virgil-abloh-the-codes-comes-to-nycs-shed/",
-      "source": "MR Magazine",
-      "published": "2026-12-10T12:36:00+00:00"
+      "headline": "Virgil Abloh’s Traffic Orange turntable goes on display in New York",
+      "url": "https://mixmag.asia/read/virgil-abloh-traffic-orange-turntable-mcintosh-debut-new-york-exhibition-news",
+      "source": "mixmag",
+      "published": "2026-12-14T16:00:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Born in Canada",
+      "designer": "Aurora James",
+      "brand": "Brother Vellies",
+      "website": "https://brothervellies.com",
+      "details": "https://www.bing.com/search?q=Brother+Vellies+Aurora+James+designer",
+      "instagram": "",
+      "categories": [
+        "bags"
+      ],
+      "image": "https://s.yimg.com/lo/mysterio/api/d5aacc8fb1fb45a98dc8623709dbc75d5a3e48e60a5598d02c72efb7607913ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fproject-runway-canada-season-2-jeanne-beker-spencer-badu_5019.png",
+      "photo_source": "",
+      "headline": "'Project Runway Canada' Season 2: Zendaya's stylist Law Roach intimidated fashion icon Jeanne Beker at first",
+      "url": "https://ca.news.yahoo.com/project-runway-canada-season-2-zendayas-stylist-law-roach-intimidated-fashion-icon-jeanne-beker-at-first-215914349.html",
+      "source": "Yahoo News Canada",
+      "published": "2026-12-14T13:59:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Born in Barbados",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "website": "https://www.rihannanow.com",
+      "details": "https://www.bing.com/search?q=Savage+X+Fenty+Rihanna+designer",
+      "instagram": "",
+      "categories": [
+        "swim"
+      ],
+      "image": "https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/msxcpo6zxhv6qfzagb39",
+      "photo_source": "",
+      "headline": "Rihanna’s Savage X Fenty Eyes $325K Expansion with Second Houston-Area Store",
+      "url": "https://www.complex.com/style/a/bernadette-giacomazzo/savage-x-fenty-houston-warehouse-rihanna",
+      "source": "Complex",
+      "published": "2026-12-14T15:03:00+00:00"
     },
     {
       "kind": "article",
@@ -438,22 +436,21 @@
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
-          "designer": "Kimora Lee Simmons",
-          "brand": "Baby Phat",
-          "website": "https://babyphat.com",
-          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-          "instagram": "https://www.instagram.com/kimoraleesimmons/",
+          "designer": "Tremaine Emory",
+          "brand": "Denim Tears",
+          "website": "https://denimtears.com",
+          "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+          "instagram": "",
           "categories": [
-            "streetwear",
             "denim",
-            "comfort"
+            "streetwear"
           ],
-          "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
+          "image": "https://d.fashiontimes.co.uk/en/full/1788164/timberland-cotton-wreath-boots.png?w=900&f=966a587ef7f05cd934c95bb1548ee867",
           "photo_source": "",
-          "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
-          "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
-          "source": "Tuko News",
-          "published": "2026-12-11T06:18:00+00:00"
+          "headline": "Timberland Releases $250 Boots Featuring Cotton Wreaths Symbolising America's History of Slavery",
+          "url": "https://www.fashiontimes.co.uk/timberland-denim-tears-cotton-wreath-boots-1769672",
+          "source": "fashiontimes",
+          "published": "2026-12-14T02:53:00+00:00"
         },
         {
           "kind": "article",
@@ -581,12 +578,12 @@
             "denim",
             "streetwear"
           ],
-          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Timberland-x-Denim-Tears-Field-Boot-16x9-Lead-1.webp",
+          "image": "https://d.fashiontimes.co.uk/en/full/1788164/timberland-cotton-wreath-boots.png?w=900&f=966a587ef7f05cd934c95bb1548ee867",
           "photo_source": "",
-          "headline": "Timberland’s Classic Streetwear Boot Gets an Unexpected Heritage Makeover",
-          "url": "https://www.gearpatrol.com/footwear/timberland-denim-tears-field-boot/",
-          "source": "Gear Patrol",
-          "published": "2026-12-11T11:16:00+00:00"
+          "headline": "Timberland Releases $250 Boots Featuring Cotton Wreaths Symbolising America's History of Slavery",
+          "url": "https://www.fashiontimes.co.uk/timberland-denim-tears-cotton-wreath-boots-1769672",
+          "source": "fashiontimes",
+          "published": "2026-12-14T02:53:00+00:00"
         },
         {
           "kind": "article",
@@ -622,12 +619,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
+          "image": "https://mixmag.asia/assets/uploads/images/_columns2/mcintosh-virgil-abloh-turntable.jpg",
           "photo_source": "",
-          "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
-          "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
-          "source": "AllHipHop",
-          "published": "2026-12-13T01:30:00+00:00"
+          "headline": "Virgil Abloh’s Traffic Orange turntable goes on display in New York",
+          "url": "https://mixmag.asia/read/virgil-abloh-traffic-orange-turntable-mcintosh-debut-new-york-exhibition-news",
+          "source": "mixmag",
+          "published": "2026-12-14T16:00:00+00:00"
         },
         {
           "kind": "profile",
@@ -863,12 +860,12 @@
           "categories": [
             "comfort"
           ],
-          "image": "https://kicksundercost.com/_next/image?url=https%3A%2F%2Fkicksundercost.com%2Fimages%2Fnews%2F7d240c88786a34d6cfb06f68f66c4a4707bfa522.jpg&w=1200&q=80",
+          "image": "https://cdn.sanity.io/images/pu5wtzfc/production/fea6457053f802aba7f6db89986719a9194560de-2000x1250.png?rect=0,100,2000,1050&w=1200&h=630",
           "photo_source": "",
-          "headline": "Independent YEEZY YS-01 Slides Heading to JD Sports",
-          "url": "https://kicksundercost.com/news/independent-yeezy-ys-01-slides-jd-sports",
-          "source": "kicksundercost.com",
-          "published": "2026-12-10T13:45:00+00:00"
+          "headline": "JD Sports Unleashes Four New YEEZY YS-01 Slide Colorways on Dec. 15",
+          "url": "https://houseofheat.co/yeezy/yeezy-ys-01-jd-sports-exclusive-december-15-drop",
+          "source": "houseofheat",
+          "published": "2026-12-14T16:00:00+00:00"
         }
       ]
     },
@@ -950,12 +947,12 @@
           "categories": [
             "swim"
           ],
-          "image": "https://img.hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint.webp?max-h=442&w=760&fit=crop&crop=faces,center",
+          "image": "https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/msxcpo6zxhv6qfzagb39",
           "photo_source": "",
-          "headline": "Savage X Fenty Eyes Cypress Outlets, Expanding Its Houston Footprint",
-          "url": "https://hoodline.com/2026/12/savage-x-fenty-eyes-cypress-outlets-expanding-its-houston-footprint/",
-          "source": "Hoodline",
-          "published": "2026-12-12T10:08:00+00:00"
+          "headline": "Rihanna’s Savage X Fenty Eyes $325K Expansion with Second Houston-Area Store",
+          "url": "https://www.complex.com/style/a/bernadette-giacomazzo/savage-x-fenty-houston-warehouse-rihanna",
+          "source": "Complex",
+          "published": "2026-12-14T15:03:00+00:00"
         }
       ]
     },
@@ -967,22 +964,21 @@
           "kind": "article",
           "group": "designers",
           "role": "designer",
-          "origin": "Liberian heritage",
-          "designer": "Telfar Clemens",
-          "brand": "Telfar",
-          "website": "https://telfar.net",
-          "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+          "origin": "Born in Canada",
+          "designer": "Aurora James",
+          "brand": "Brother Vellies",
+          "website": "https://brothervellies.com",
+          "details": "https://www.bing.com/search?q=Brother+Vellies+Aurora+James+designer",
           "instagram": "",
           "categories": [
-            "bags",
-            "streetwear"
+            "bags"
           ],
-          "image": "https://media.thecoolhour.com/wp-content/uploads/2026/11/24231842/telfar-spring-2027-gives-classic-tailoring-a-downtown-twist.webp",
+          "image": "https://s.yimg.com/lo/mysterio/api/d5aacc8fb1fb45a98dc8623709dbc75d5a3e48e60a5598d02c72efb7607913ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fproject-runway-canada-season-2-jeanne-beker-spencer-badu_5019.png",
           "photo_source": "",
-          "headline": "Telfar Spring 2027 Gives Classic Tailoring a Downtown Twist",
-          "url": "https://www.thecoolhour.com/telfar-spring-2027-brooklyn-runway-collection/",
-          "source": "The Cool Hour",
-          "published": "2026-12-09T11:30:00+00:00"
+          "headline": "'Project Runway Canada' Season 2: Zendaya's stylist Law Roach intimidated fashion icon Jeanne Beker at first",
+          "url": "https://ca.news.yahoo.com/project-runway-canada-season-2-zendayas-stylist-law-roach-intimidated-fashion-icon-jeanne-beker-at-first-215914349.html",
+          "source": "Yahoo News Canada",
+          "published": "2026-12-14T13:59:00+00:00"
         },
         {
           "kind": "profile",
@@ -1212,12 +1208,12 @@
             "streetwear",
             "couture"
           ],
-          "image": "https://allhiphop.com/wp-content/uploads/2026/12/Virgil-Abloh-2019-CFDA-Brooklyn-INSTAR-1200x675.jpg",
+          "image": "https://mixmag.asia/assets/uploads/images/_columns2/mcintosh-virgil-abloh-turntable.jpg",
           "photo_source": "",
-          "headline": "Virgil Abloh’s Archive Team Starts Work On A Multivolume Catalog",
-          "url": "https://allhiphop.com/news/virgil-abloh-archive-multivolume-catalog/",
-          "source": "AllHipHop",
-          "published": "2026-12-13T01:30:00+00:00"
+          "headline": "Virgil Abloh’s Traffic Orange turntable goes on display in New York",
+          "url": "https://mixmag.asia/read/virgil-abloh-traffic-orange-turntable-mcintosh-debut-new-york-exhibition-news",
+          "source": "mixmag",
+          "published": "2026-12-14T16:00:00+00:00"
         },
         {
           "kind": "article",
