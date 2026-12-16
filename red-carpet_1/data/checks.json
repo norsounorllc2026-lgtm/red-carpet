@@ -1,26 +1,113 @@
 {
   "date": "2026-12-16",
-  "summary": "1 posted, 0 rejected, 0 earlier cards removed",
+  "summary": "3 posted, 4 rejected, 0 earlier cards removed",
   "articles": [
+    {
+      "gallery": "designers",
+      "designer": "Telfar Clemens",
+      "brand": "Telfar",
+      "headline": "Telfar Clemens",
+      "source": "Hypebeast",
+      "url": "https://hypebeast.com/hb100/2021/telfar-clemens",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
+      "photo_note": "article's main photo; photo checked (800x451)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Kerby Jean-Raymond",
+      "brand": "Pyer Moss",
+      "headline": "Kerby Jean-Raymond",
+      "source": "Hypebeast",
+      "url": "https://hypebeast.com/hb100/2021/kerby-jean-raymond",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
+      "photo_note": "no usable article photo; used a photo of them from pyermoss.com",
+      "rejected_photos": [
+        {
+          "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
+          "reason": "already showing in the carousel"
+        },
+        {
+          "photo": "http://www.bing.com/th?id=ONUT.wj49Gryhh5tZt5wI7zJ8sA&pid=News",
+          "reason": "too small (700x394)"
+        }
+      ]
+    },
+    {
+      "gallery": "designers",
+      "designer": "Kimora Lee Simmons",
+      "brand": "Baby Phat",
+      "headline": "How Kimora Lee Simmons built Baby Phat and brought it back in 2019",
+      "source": "understitch, on MSN",
+      "url": "https://www.msn.com/en-us/entertainment/celebrities/how-kimora-lee-simmons-built-baby-phat-and-brought-it-back-in-2019/vi-AA2jHvxL",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Russell Simmons",
+      "brand": "Phat Farm",
+      "headline": "How Kimora Lee Simmons built Baby Phat and brought it back in 2019",
+      "source": "understitch, on MSN",
+      "url": "https://www.msn.com/en-us/entertainment/celebrities/how-kimora-lee-simmons-built-baby-phat-and-brought-it-back-in-2019/vi-AA2jHvxL",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Tyler, the Creator",
+      "brand": "Golf Wang / Golf le Fleur",
+      "headline": "Tyler, The Creator 主理品牌 GOLF WANG 正式进军中国大陆市场",
+      "source": "Hypebeast",
+      "url": "https://hypebeast.cn/2026/12/tyler-the-creator-golf-wang-enter-chinese-market",
+      "result": "rejected",
+      "reason": "article is not in English (language: zh-cn)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
     {
       "gallery": "designers",
       "designer": "Rihanna",
       "brand": "Savage X Fenty",
-      "headline": "Rihanna's Savage X Fenty Plans $325K Houston Expansion",
-      "source": "Hip-Hop Wired",
-      "url": "https://hiphopwired.com/3070821/rihanna-savage-x-fenty-houston-expansion/",
+      "headline": "Rihanna’s Savage X Fenty Files Plans For Second Houston-Area Store",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/rihannas-savage-x-fenty-files-plans-for-second-houston-area-store/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17973479060151.jpg?quality=80&strip=all&w=1024&crop=0,0,100,683px",
-      "photo_note": "article's main photo; photo checked (1024x683)",
+      "photo": "https://allhiphop.com/wp-content/uploads/2024/10/Rihanna-1.png",
+      "photo_note": "article's main photo; photo checked (1200x800)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "makeup",
+      "designer": "Pat McGrath",
+      "brand": "Pat McGrath Labs",
+      "headline": "Is actor Tamara Smart the most beautiful girl in the world? Makeup icon Pat McGrath thinks so",
+      "source": "The Root on MSN",
+      "url": "https://www.msn.com/en-us/entertainment/celebrities/is-actor-tamara-smart-the-most-beautiful-girl-in-the-world-makeup-icon-pat-mcgrath-thinks-so/ar-AA2jHHCQ",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
-      "result": "opens"
+      "designer": "Rihanna",
+      "website": "https://www.rihannanow.com",
+      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Ye (Kanye West)",
@@ -36,11 +123,6 @@
       "designer": "Aurora James",
       "website": "https://brothervellies.com",
       "result": "opens"
-    },
-    {
-      "designer": "Rihanna",
-      "website": "https://www.rihannanow.com",
-      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Brandon Blackwood",
@@ -130,6 +212,11 @@
     {
       "designer": "Dapper Dan",
       "website": "https://dapperdanofharlem.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
       "result": "opens"
     },
     {
@@ -256,6 +343,11 @@
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
       "result": "opens"
+    },
+    {
+      "designer": "Telfar Clemens",
+      "website": "https://telfar.net",
+      "result": "opens"
     }
   ],
   "rechecked": [],
@@ -265,6 +357,12 @@
       "photo": "(none found)",
       "from": "",
       "how": ""
+    },
+    {
+      "person": "Kerby Jean-Raymond",
+      "photo": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
+      "from": "https://pyermoss.com",
+      "how": "their website"
     }
   ]
 }

@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-16T05:10:54.009744+00:00",
+  "updated": "2026-12-16T20:26:44.571199+00:00",
   "carousel": [
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Liberian heritage",
+      "designer": "Telfar Clemens",
+      "brand": "Telfar",
+      "website": "https://telfar.net",
+      "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+      "instagram": "",
+      "categories": [
+        "bags",
+        "streetwear"
+      ],
+      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
+      "photo_source": "",
+      "headline": "Telfar Clemens",
+      "url": "https://hypebeast.com/hb100/2021/telfar-clemens",
+      "source": "Hypebeast",
+      "published": "2026-12-16T03:10:00+00:00"
+    },
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Haitian heritage",
+      "designer": "Kerby Jean-Raymond",
+      "brand": "Pyer Moss",
+      "website": "https://pyermoss.com",
+      "details": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
+      "instagram": "",
+      "categories": [
+        "suiting",
+        "couture"
+      ],
+      "image": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
+      "photo_source": "",
+      "headline": "Kerby Jean-Raymond",
+      "url": "https://hypebeast.com/hb100/2021/kerby-jean-raymond",
+      "source": "Hypebeast",
+      "published": "2026-12-16T03:10:00+00:00"
+    },
     {
       "kind": "article",
       "group": "designers",
@@ -14,53 +56,12 @@
       "categories": [
         "swim"
       ],
-      "image": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17973479060151.jpg?quality=80&strip=all&w=1024&crop=0,0,100,683px",
+      "image": "https://allhiphop.com/wp-content/uploads/2024/10/Rihanna-1.png",
       "photo_source": "",
-      "headline": "Rihanna's Savage X Fenty Plans $325K Houston Expansion",
-      "url": "https://hiphopwired.com/3070821/rihanna-savage-x-fenty-houston-expansion/",
-      "source": "Hip-Hop Wired",
-      "published": "2026-12-15T07:46:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Black American",
-      "designer": "Ye (Kanye West)",
-      "brand": "Yeezy",
-      "website": "https://yeezy.com",
-      "details": "https://www.bing.com/search?q=Yeezy+Ye+%28Kanye+West%29+designer",
-      "instagram": "",
-      "categories": [
-        "comfort"
-      ],
-      "image": "https://cdn.sanity.io/images/pu5wtzfc/production/fea6457053f802aba7f6db89986719a9194560de-2000x1250.png?rect=0,100,2000,1050&w=1200&h=630",
-      "photo_source": "",
-      "headline": "JD Sports Unleashes Four New YEEZY YS-01 Slide Colorways on Dec. 15",
-      "url": "https://houseofheat.co/yeezy/yeezy-ys-01-jd-sports-exclusive-december-15-drop",
-      "source": "houseofheat",
-      "published": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://mixmag.asia/assets/uploads/images/_columns2/mcintosh-virgil-abloh-turntable.jpg",
-      "photo_source": "",
-      "headline": "Virgil Abloh’s Traffic Orange turntable goes on display in New York",
-      "url": "https://mixmag.asia/read/virgil-abloh-traffic-orange-turntable-mcintosh-debut-new-york-exhibition-news",
-      "source": "mixmag",
-      "published": "2026-12-14T16:00:00+00:00"
+      "headline": "Rihanna’s Savage X Fenty Files Plans For Second Houston-Area Store",
+      "url": "https://allhiphop.com/news/rihannas-savage-x-fenty-files-plans-for-second-houston-area-store/",
+      "source": "AllHipHop",
+      "published": "2026-12-16T00:00:00+00:00"
     },
     {
       "kind": "article",
@@ -383,7 +384,7 @@
           "published": ""
         },
         {
-          "kind": "profile",
+          "kind": "article",
           "group": "designers",
           "role": "designer",
           "origin": "Haitian heritage",
@@ -397,11 +398,11 @@
             "couture"
           ],
           "image": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
-          "photo_source": "https://pyermoss.com",
-          "headline": "",
-          "url": "",
-          "source": "",
-          "published": ""
+          "photo_source": "",
+          "headline": "Kerby Jean-Raymond",
+          "url": "https://hypebeast.com/hb100/2021/kerby-jean-raymond",
+          "source": "Hypebeast",
+          "published": "2026-12-16T03:10:00+00:00"
         },
         {
           "kind": "article",
@@ -545,23 +546,22 @@
           "kind": "article",
           "group": "designers",
           "role": "designer",
-          "origin": "Black American",
-          "designer": "Kimora Lee Simmons",
-          "brand": "Baby Phat",
-          "website": "https://babyphat.com",
-          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-          "instagram": "https://www.instagram.com/kimoraleesimmons/",
+          "origin": "Liberian heritage",
+          "designer": "Telfar Clemens",
+          "brand": "Telfar",
+          "website": "https://telfar.net",
+          "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
+          "instagram": "",
           "categories": [
-            "streetwear",
-            "denim",
-            "comfort"
+            "bags",
+            "streetwear"
           ],
-          "image": "https://cdn.tuko.co.ke/images/720/6564f2dc8b0eae79.jpeg?v=1",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
           "photo_source": "",
-          "headline": "Is Kimora Lee Simmons biracial? A look at her African American and Japanese roots",
-          "url": "https://www.tuko.co.ke/facts-lifehacks/celebrity-biographies/649560-is-kimora-lee-simmons-biracial-a-african-american-japanese-roots/",
-          "source": "Tuko News",
-          "published": "2026-12-11T06:18:00+00:00"
+          "headline": "Telfar Clemens",
+          "url": "https://hypebeast.com/hb100/2021/telfar-clemens",
+          "source": "Hypebeast",
+          "published": "2026-12-16T03:10:00+00:00"
         },
         {
           "kind": "article",
@@ -946,12 +946,12 @@
           "categories": [
             "swim"
           ],
-          "image": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/17973479060151.jpg?quality=80&strip=all&w=1024&crop=0,0,100,683px",
+          "image": "https://allhiphop.com/wp-content/uploads/2024/10/Rihanna-1.png",
           "photo_source": "",
-          "headline": "Rihanna's Savage X Fenty Plans $325K Houston Expansion",
-          "url": "https://hiphopwired.com/3070821/rihanna-savage-x-fenty-houston-expansion/",
-          "source": "Hip-Hop Wired",
-          "published": "2026-12-15T07:46:00+00:00"
+          "headline": "Rihanna’s Savage X Fenty Files Plans For Second Houston-Area Store",
+          "url": "https://allhiphop.com/news/rihannas-savage-x-fenty-files-plans-for-second-houston-area-store/",
+          "source": "AllHipHop",
+          "published": "2026-12-16T00:00:00+00:00"
         }
       ]
     },
@@ -963,21 +963,22 @@
           "kind": "article",
           "group": "designers",
           "role": "designer",
-          "origin": "Born in Canada",
-          "designer": "Aurora James",
-          "brand": "Brother Vellies",
-          "website": "https://brothervellies.com",
-          "details": "https://www.bing.com/search?q=Brother+Vellies+Aurora+James+designer",
+          "origin": "Liberian heritage",
+          "designer": "Telfar Clemens",
+          "brand": "Telfar",
+          "website": "https://telfar.net",
+          "details": "https://www.bing.com/search?q=Telfar+Telfar+Clemens+designer",
           "instagram": "",
           "categories": [
-            "bags"
+            "bags",
+            "streetwear"
           ],
-          "image": "https://s.yimg.com/lo/mysterio/api/d5aacc8fb1fb45a98dc8623709dbc75d5a3e48e60a5598d02c72efb7607913ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fproject-runway-canada-season-2-jeanne-beker-spencer-badu_5019.png",
+          "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
           "photo_source": "",
-          "headline": "'Project Runway Canada' Season 2: Zendaya's stylist Law Roach intimidated fashion icon Jeanne Beker at first",
-          "url": "https://ca.news.yahoo.com/project-runway-canada-season-2-zendayas-stylist-law-roach-intimidated-fashion-icon-jeanne-beker-at-first-215914349.html",
-          "source": "Yahoo News Canada",
-          "published": "2026-12-14T13:59:00+00:00"
+          "headline": "Telfar Clemens",
+          "url": "https://hypebeast.com/hb100/2021/telfar-clemens",
+          "source": "Hypebeast",
+          "published": "2026-12-16T03:10:00+00:00"
         },
         {
           "kind": "profile",
@@ -1176,22 +1177,22 @@
           "kind": "article",
           "group": "designers",
           "role": "designer",
-          "origin": "Black American",
-          "designer": "Christopher John Rogers",
-          "brand": "Christopher John Rogers",
-          "website": "https://www.christopherjohnrogers.com",
-          "details": "https://www.bing.com/search?q=Christopher+John+Rogers+Christopher+John+Rogers+designer",
+          "origin": "Haitian heritage",
+          "designer": "Kerby Jean-Raymond",
+          "brand": "Pyer Moss",
+          "website": "https://pyermoss.com",
+          "details": "https://www.bing.com/search?q=Pyer+Moss+Kerby+Jean-Raymond+designer",
           "instagram": "",
           "categories": [
-            "dresses",
+            "suiting",
             "couture"
           ],
-          "image": "https://wwd.com/wp-content/uploads/2025/02/Christopher-John-Rogers-A-Kaleidoscope-of-Color-in-Fashion23-2.jpg",
+          "image": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
           "photo_source": "",
-          "headline": "Black Business: Christopher John Rogers – Luxury Fashion Brand",
-          "url": "https://texasmetronews.com/black-business-christopher-john-rogers-luxury-fashion-brand/",
-          "source": "Texas Metro News",
-          "published": "2026-12-01T03:21:00+00:00"
+          "headline": "Kerby Jean-Raymond",
+          "url": "https://hypebeast.com/hb100/2021/kerby-jean-raymond",
+          "source": "Hypebeast",
+          "published": "2026-12-16T03:10:00+00:00"
         },
         {
           "kind": "article",
