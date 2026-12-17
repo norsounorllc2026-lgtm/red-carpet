@@ -1,41 +1,45 @@
 {
-  "date": "2026-12-16",
-  "summary": "3 posted, 4 rejected, 0 earlier cards removed",
+  "date": "2026-12-17",
+  "summary": "3 posted, 6 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Telfar Clemens",
-      "brand": "Telfar",
-      "headline": "Telfar Clemens",
-      "source": "Hypebeast",
-      "url": "https://hypebeast.com/hb100/2021/telfar-clemens",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
-      "photo_note": "article's main photo; photo checked (800x451)",
+      "designer": "Dapper Dan",
+      "brand": "Dapper Dan of Harlem",
+      "headline": "LL COOL J Leads BET Documentary ‘Blessed’ Exploring the Stories Behind Success",
+      "source": "The Source",
+      "url": "https://thesource.com/2026/12/17/ll-cool-j-bet-blessed-documentary/",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Kerby Jean-Raymond",
-      "brand": "Pyer Moss",
-      "headline": "Kerby Jean-Raymond",
-      "source": "Hypebeast",
-      "url": "https://hypebeast.com/hb100/2021/kerby-jean-raymond",
+      "designer": "Dapper Dan",
+      "brand": "Dapper Dan of Harlem",
+      "headline": "LL COOL J’s Documentary Blessed Gets New BET Premiere Date",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/bet-ll-cool-j-blessed-premiere/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
-      "photo_note": "no usable article photo; used a photo of them from pyermoss.com",
-      "rejected_photos": [
-        {
-          "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2021%2F12%2Fhb100-2021-tw.jpg?cbr=1&q=90",
-          "reason": "already showing in the carousel"
-        },
-        {
-          "photo": "http://www.bing.com/th?id=ONUT.wj49Gryhh5tZt5wI7zJ8sA&pid=News",
-          "reason": "too small (700x394)"
-        }
-      ]
+      "photo": "https://allhiphop.com/wp-content/uploads/2023/04/LL-Cool-J.png",
+      "photo_note": "article's main photo; photo checked (1200x800)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Pharrell Williams",
+      "brand": "Billionaire Boys Club / ICECREAM",
+      "headline": "Billionaire Boys Club Gets Its Game On for Pre-Spring 2027",
+      "source": "PAUSE Online",
+      "url": "https://pausemag.co.uk/2026/12/billionaire-boys-club-gets-its-game-on-for-pre-spring-2027/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://pausemag.co.uk/wp-content/uploads/2026/12/637.-07_05_26_Billionaire_Boys_Club_Mainline_PS27_Look_01_0071.jpg",
+      "photo_note": "file name names the designer; photo checked (960x1200)",
+      "rejected_photos": []
     },
     {
       "gallery": "designers",
@@ -43,7 +47,7 @@
       "brand": "Baby Phat",
       "headline": "How Kimora Lee Simmons built Baby Phat and brought it back in 2019",
       "source": "understitch, on MSN",
-      "url": "https://www.msn.com/en-us/entertainment/celebrities/how-kimora-lee-simmons-built-baby-phat-and-brought-it-back-in-2019/vi-AA2jHvxL",
+      "url": "https://www.msn.com/en-us/news/other/how-kimora-lee-simmons-built-baby-phat-and-brought-it-back-in-2019/vi-AA2jHvxL",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
@@ -65,11 +69,11 @@
     },
     {
       "gallery": "designers",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "headline": "Tyler, The Creator 主理品牌 GOLF WANG 正式进军中国大陆市场",
-      "source": "Hypebeast",
-      "url": "https://hypebeast.cn/2026/12/tyler-the-creator-golf-wang-enter-chinese-market",
+      "designer": "Joe Robinson",
+      "brand": "Joe Freshgoods",
+      "headline": "三双新配色！Joe Freshgoods x New Balance 990v3 即将登场！",
+      "source": "腾讯网",
+      "url": "https://news.qq.com/rain/a/20261217A08E1Y00",
       "result": "rejected",
       "reason": "article is not in English (language: zh-cn)",
       "photo": "",
@@ -78,26 +82,39 @@
     },
     {
       "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Rihanna’s Savage X Fenty Files Plans For Second Houston-Area Store",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/rihannas-savage-x-fenty-files-plans-for-second-houston-area-store/",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Retrospective honours late fashion trailblazer Virgil Abloh",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/life/style/retrospective-honours-late-fashion-trailblazer-virgil-abloh",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://allhiphop.com/wp-content/uploads/2024/10/Rihanna-1.png",
-      "photo_note": "article's main photo; photo checked (1200x800)",
+      "photo": "https://cassette.sphdigital.com.sg/image/straitstimes/6d9472e5b59de51dd95521a419c3a3da958e013457979783636e3925126f549d",
+      "photo_note": "captioned with the designer's name; photo checked (1140x760)",
       "rejected_photos": []
     },
     {
-      "gallery": "makeup",
-      "designer": "Pat McGrath",
-      "brand": "Pat McGrath Labs",
-      "headline": "Is actor Tamara Smart the most beautiful girl in the world? Makeup icon Pat McGrath thinks so",
-      "source": "The Root on MSN",
-      "url": "https://www.msn.com/en-us/entertainment/celebrities/is-actor-tamara-smart-the-most-beautiful-girl-in-the-world-makeup-icon-pat-mcgrath-thinks-so/ar-AA2jHHCQ",
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "Rihanna's Savage X Fenty grew fast, but its membership drew complaints",
+      "source": "understitch, on MSN",
+      "url": "https://www.msn.com/en-us/news/other/rihannas-savage-x-fenty-grew-fast-but-its-membership-drew-complaints/vi-AA2jMVZh",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Rihanna",
+      "brand": "Savage X Fenty",
+      "headline": "Rihanna Couldn’t Be More Winter-Ready in Fitted Savage x Fenty Jumpsuit",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/rihanna-couldn-t-more-winter-102327232.html",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -105,19 +122,19 @@
   ],
   "websites": [
     {
+      "designer": "Telfar Clemens",
+      "website": "https://telfar.net",
+      "result": "opens"
+    },
+    {
+      "designer": "Kerby Jean-Raymond",
+      "website": "https://pyermoss.com",
+      "result": "opens"
+    },
+    {
       "designer": "Rihanna",
       "website": "https://www.rihannanow.com",
       "result": "listed website did NOT open; using website found earlier"
-    },
-    {
-      "designer": "Ye (Kanye West)",
-      "website": "https://yeezy.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Virgil Abloh",
-      "website": "https://www.off---white.com",
-      "result": "opens"
     },
     {
       "designer": "Aurora James",
@@ -205,11 +222,6 @@
       "result": "opens"
     },
     {
-      "designer": "Kerby Jean-Raymond",
-      "website": "https://pyermoss.com",
-      "result": "opens"
-    },
-    {
       "designer": "Dapper Dan",
       "website": "https://dapperdanofharlem.com",
       "result": "opens"
@@ -240,13 +252,13 @@
       "result": "opens"
     },
     {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
+      "designer": "Virgil Abloh",
+      "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
@@ -278,6 +290,16 @@
       "designer": "Aaron Potts",
       "website": "(none)",
       "result": "listed website did NOT open; no website (looked recently) — using a search link"
+    },
+    {
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Ye (Kanye West)",
+      "website": "https://yeezy.com",
+      "result": "opens"
     },
     {
       "designer": "Brittany Kozerski",
@@ -330,11 +352,6 @@
       "result": "opens"
     },
     {
-      "designer": "Christopher John Rogers",
-      "website": "https://www.christopherjohnrogers.com",
-      "result": "opens"
-    },
-    {
       "designer": "Stephen Burrows",
       "website": "https://stephenburrows.com",
       "result": "opens"
@@ -345,8 +362,8 @@
       "result": "opens"
     },
     {
-      "designer": "Telfar Clemens",
-      "website": "https://telfar.net",
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
       "result": "opens"
     }
   ],
@@ -357,12 +374,6 @@
       "photo": "(none found)",
       "from": "",
       "how": ""
-    },
-    {
-      "person": "Kerby Jean-Raymond",
-      "photo": "https://www.pyermoss.com/cdn/shop/files/hp_2023_msg_v3_61ec1848-c303-4c30-b458-18dcbf617d69_2048x2048.png?v=1672845897",
-      "from": "https://pyermoss.com",
-      "how": "their website"
     }
   ]
 }
