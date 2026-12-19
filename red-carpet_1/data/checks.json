@@ -1,40 +1,14 @@
 {
-  "date": "2026-12-18",
-  "summary": "2 posted, 6 rejected, 0 earlier cards removed",
+  "date": "2026-12-19",
+  "summary": "1 posted, 2 rejected, 1 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "LaQuan Smith",
-      "brand": "LaQuan Smith",
-      "headline": "Anya Taylor-Joy’s Sheer LaQuan Smith Top Packs a Lacy Surprise Underneath",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-sheer-laquan-082133516.html",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/5868fe21590bd9eebbc7d97217aa5e58b883488e6927c80fe72ed6582055df83/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2Fc7561a4f141357ce5aa680fb56473bac.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Dapper Dan",
-      "brand": "Dapper Dan of Harlem",
-      "headline": "Former Disneyland Dapper Dan Has to Refile Ageism Lawsuit in Different County",
-      "source": "WDW News Today",
-      "url": "https://wdwnt.com/2026/12/former-disneyland-dapper-dan-has-to-refile-ageism-lawsuit-in-different-county/",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Dapper Dan",
-      "brand": "Dapper Dan of Harlem",
-      "headline": "LL Cool J guida Blessed, il documentario BET con Rapsody e Dapper Dan",
+      "designer": "Karl Kani",
+      "brand": "Karl Kani",
+      "headline": "Karl Kani, il memoir sullo streetwear che 2Pac non si limitò a indossare",
       "source": "rapologia",
-      "url": "https://www.rapologia.it/ll-cool-j-blessed-documentario-bet/",
+      "url": "https://www.rapologia.it/karl-kani-a-life-by-design-memoir-2pac/",
       "result": "rejected",
       "reason": "article is not in English (language: it-it)",
       "photo": "",
@@ -43,74 +17,26 @@
     },
     {
       "gallery": "designers",
-      "designer": "Dapper Dan",
-      "brand": "Dapper Dan of Harlem",
-      "headline": "Former Disneyland Dapper Dan sues Disney for age discrimination",
-      "source": "Pirates & Princesses on MSN",
-      "url": "https://www.msn.com/en-us/entertainment/general/former-disneyland-dapper-dan-sues-disney-for-age-discrimination/ar-AA2jNBi8",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Dapper Dan",
-      "brand": "Dapper Dan of Harlem",
-      "headline": "LL COOL J Leads BET Documentary ‘Blessed’ Exploring the Stories Behind Success",
-      "source": "The Source",
-      "url": "https://thesource.com/2026/12/17/ll-cool-j-bet-blessed-documentary/",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Don C",
-      "brand": "Just Don",
-      "headline": "“Just Don't Do It”: Draymond Green Reveals Why Ja Morant Took Offense to Nikola Jokic Grabbing His Head",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/just-dont-draymond-green-reveals-013640311.html",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "headline": "Intel Dispatch Friday December 18, 2026",
-      "source": "Jing Daily",
-      "url": "https://jingdaily.com/intels/2026-12/18",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh's 23 Greatest Designs of All Time, Ranked",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/virgil-ablohs-23-greatest-designs-143006071.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://golfwang.com/cdn/shop/files/web--banner.jpg?v=1778875793&width=1920",
-      "photo_note": "no usable article photo; used a photo of them from golfwang.com",
-      "rejected_photos": [
-        {
-          "photo": "https://jingdaily.com/og.png",
-          "reason": "publisher's generic share picture"
-        },
-        {
-          "photo": "http://www.bing.com/th?id=ONUT.iF9FYl35HLUE5p1Rh70ObA&pid=News",
-          "reason": "too small (700x367)"
-        }
-      ]
+      "photo": "https://s.yimg.com/lo/mysterio/api/dbaf2427c5c9721c6b7fe37d864b0b02eae52f900f3dd50c7ae260936371ab97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fe16b30f8a990c140d7ea86fe46579807.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
+      "rejected_photos": []
     },
     {
-      "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Rihanna's Savage X Fenty grew fast, but its membership drew complaints",
-      "source": "understitch, on MSN",
-      "url": "https://www.msn.com/en-us/news/other/rihannas-savage-x-fenty-grew-fast-but-its-membership-drew-complaints/vi-AA2jMVZh",
+      "gallery": "makeup",
+      "designer": "Jackie Aina",
+      "brand": "FORVR Mood",
+      "headline": "Jackie Aina Teaches Us How To Layer Her Fragrances",
+      "source": "HelloBeautiful",
+      "url": "https://hellobeautiful.com/4610578/tamron-hall-jackie-aina-melanin-beauty-awards/",
       "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
+      "reason": "no makeup artist talk near the name (likely a different person)",
       "photo": "",
       "photo_note": "",
       "rejected_photos": []
@@ -118,13 +44,13 @@
   ],
   "websites": [
     {
-      "designer": "Dapper Dan",
-      "website": "https://dapperdanofharlem.com",
+      "designer": "LaQuan Smith",
+      "website": "https://www.laquansmith.com",
       "result": "opens"
     },
     {
-      "designer": "Pharrell Williams",
-      "website": "https://www.bbcicecream.com",
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
@@ -213,11 +139,6 @@
       "result": "opens"
     },
     {
-      "designer": "LaQuan Smith",
-      "website": "https://www.laquansmith.com",
-      "result": "opens"
-    },
-    {
       "designer": "Felisha Noel",
       "website": "https://fenoel.com",
       "result": "opens"
@@ -225,6 +146,11 @@
     {
       "designer": "Kerby Jean-Raymond",
       "website": "https://pyermoss.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Dapper Dan",
+      "website": "https://dapperdanofharlem.com",
       "result": "opens"
     },
     {
@@ -253,8 +179,8 @@
       "result": "opens"
     },
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
       "result": "opens"
     },
     {
@@ -363,19 +289,19 @@
       "result": "opens"
     }
   ],
-  "rechecked": [],
+  "rechecked": [
+    {
+      "designer": "Tyler, the Creator",
+      "headline": "Intel Dispatch Friday December 18, 2026",
+      "removed_because": "article text does not name this designer or brand"
+    }
+  ],
   "photos": [
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",
       "from": "",
       "how": ""
-    },
-    {
-      "person": "Tyler, the Creator",
-      "photo": "https://golfwang.com/cdn/shop/files/web--banner.jpg?v=1778875793&width=1920",
-      "from": "https://golfwang.com",
-      "how": "their website"
     }
   ]
 }
