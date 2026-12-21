@@ -1,40 +1,53 @@
 {
-  "date": "2026-12-20",
-  "summary": "2 posted, 1 rejected, 0 earlier cards removed",
+  "date": "2026-12-21",
+  "summary": "1 posted, 3 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Virgil Abloh Archive x Fragment Merch Lands at V.A. Tokyo",
-      "source": "kicksundercost.com",
-      "url": "https://kicksundercost.com/news/virgil-abloh-archive-fragment-va-tokyo-apparel-capsule",
+      "designer": "Sergio Hudson",
+      "brand": "Sergio Hudson",
+      "headline": "Nicole Scherzinger Dazzles in Liquid Keyhole Cutout Dress for First Holiday Season Post-Split",
+      "source": "Yahoo News UK",
+      "url": "https://uk.news.yahoo.com/nicole-scherzinger-dazzles-liquid-keyhole-190939614.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://kicksundercost.com/_next/image?url=https%3A%2F%2Fkicksundercost.com%2Fimages%2Fnews%2F685c88d84c8406bed6800a82a162ff07f24ea840.jpg&w=1200&q=80",
-      "photo_note": "captioned with the designer's name; photo checked (800x534)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/ea0699275868b7c460d3d54530c776232b761c1eb47a7afaff47ffdf53f43490/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F0c4312c516a06d7a36920b7870405bce.jpg",
+      "photo_note": "article's main photo; photo checked (1200x900)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Rihanna",
-      "brand": "Savage X Fenty",
-      "headline": "Savage X Fenty Plans Store At Houston Premium Outlets",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savage-x-fenty-plans-store-230325481.html",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/cb51760509a6693ed92337b2d9edbd42048a16c17a4edad11823d86760c667ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Ff59535e4ece141adfd9fde05137c4418.jpg",
-      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
+      "designer": "Ye (Kanye West)",
+      "brand": "Yeezy",
+      "headline": "Adidas Yeezy Calabasas vs. Reebok Workout: Is the hype worth it?",
+      "source": "YouTube on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/adidas-yeezy-calabasas-vs-reebok-workout-is-the-hype-worth-it/vi-AA2k0aWy",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "hair",
+      "designer": "Monaè Everett",
+      "brand": "Monae Life Academy",
+      "headline": "From a cold curl to the Flat Iron Chaser, a celebrity hairstylist shares her tips for the holidays",
+      "source": "WBAL-TV on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/from-a-cold-curl-to-the-flat-iron-chaser-a-celebrity-hairstylist-shares-her-tips-for-the-holidays/ar-AA2k0AbR",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     },
     {
       "gallery": "makeup",
-      "designer": "Jackie Aina",
-      "brand": "FORVR Mood",
-      "headline": "Recreating Jackie Aina's neon eyeliner look",
-      "source": "Health on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/recreating-jackie-aina-s-neon-eyeliner-look/vi-AA2jWi55",
+      "designer": "Danessa Myricks",
+      "brand": "Danessa Myricks Beauty",
+      "headline": "Danessa Myricks on her earliest beauty memory",
+      "source": "Byrdie on MSN",
+      "url": "https://www.msn.com/en-us/entertainment/general/danessa-myricks-on-her-earliest-beauty-memory/vi-AA2k2N2E",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
@@ -49,19 +62,14 @@
       "result": "opens"
     },
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
-      "result": "opens"
+      "designer": "Rihanna",
+      "website": "https://www.rihannanow.com",
+      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Aurora James",
       "website": "https://brothervellies.com",
       "result": "opens"
-    },
-    {
-      "designer": "Rihanna",
-      "website": "https://www.rihannanow.com",
-      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Brandon Blackwood",
@@ -181,6 +189,11 @@
     {
       "designer": "Pharrell Williams",
       "website": "https://www.bbcicecream.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
