@@ -1,14 +1,40 @@
 {
-  "date": "2026-12-22",
-  "summary": "1 posted, 1 rejected, 0 earlier cards removed",
+  "date": "2026-12-23",
+  "summary": "2 posted, 3 rejected, 0 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Don C",
-      "brand": "Just Don",
-      "headline": "Colm Tóibín Will Reveal the Best Brunch Spot in Dublin—Just Don’t Bother Him There",
-      "source": "Vogue",
-      "url": "https://www.vogue.com/article/colm-toibin-best-spots-in-dublin",
+      "designer": "Kimora Lee Simmons",
+      "brand": "Baby Phat",
+      "headline": "Kimora Lee Simmons honors promise to Kim Porter as Diddy's twin daughters turn 20",
+      "source": "Complex on MSN",
+      "url": "https://www.msn.com/en-us/news/other/kimora-lee-simmons-honors-promise-to-kim-porter-as-diddy-s-twin-daughters-turn-20/ar-AA2kdo3g",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Ye (Kanye West)",
+      "brand": "Yeezy",
+      "headline": "YEEZY’s Towering AB-01 Boot Drops on Christmas Day",
+      "source": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/yeezy-ab-01-black-boot-christmas-release-date",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fyeezy-ab-01-black-boot-christmas-release-date-001.jpg?q=90&w=800&cbr=1&fit=max",
+      "photo_note": "alt text names the designer; photo checked (800x533)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Virgil Abloh Desert Sand AF1s Sell for $3,000 on StockX",
+      "source": "resellcalendar",
+      "url": "https://resellcalendar.com/news/news/virgil-abloh-archive-af1-desert-sand-vaa-reseller/",
       "result": "rejected",
       "reason": "no designer talk near the name (likely a different person)",
       "photo": "",
@@ -16,16 +42,29 @@
       "rejected_photos": []
     },
     {
-      "gallery": "makeup",
-      "designer": "Pat McGrath",
-      "brand": "Pat McGrath Labs",
-      "headline": "For art’s sake: beauty’s new collectables",
-      "source": "TimesLIVE",
-      "url": "https://www.timeslive.co.za/lifestyle/2026-12-22-the-beauty-products-worth-coveting-now/",
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "A style guide to code switching: Virgil Abloh’s archive at The Shed",
+      "source": "Gay City News",
+      "url": "https://gaycitynews.com/guide-code-switching-virgil-abloh-archive-the-shed/",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://www.timeslive.co.za/resizer/v2/7TIKM3IBOVARRKVDLGZSMLFTVE.jpg?smart=true&auth=f3d2b765813d364a537553161827b521aa47ad97ae0e5a4cec8b494b319927e1&width=1200&height=630",
-      "photo_note": "article's main photo; photo checked (1200x630)",
+      "photo": "https://gaycitynews.com/wp-content/uploads/2026/12/IMG_5749-rotated-e1797970273355.jpeg?quality=51&w=700",
+      "photo_note": "captioned with the designer's name; photo checked (700x541)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "makeup",
+      "designer": "Jackie Aina",
+      "brand": "FORVR Mood",
+      "headline": "The mindset behind Jackie Aina’s success journey",
+      "source": "Caitlyn Kumi on MSN",
+      "url": "https://www.msn.com/en-us/news/other/the-mindset-behind-jackie-aina-s-success-journey/vi-AA1XmqFt",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     }
   ],
@@ -88,11 +127,6 @@
     {
       "designer": "Kiyah Wright",
       "website": "https://www.kiyahwright.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Danessa Myricks",
-      "website": "https://danessamyricksbeauty.com",
       "result": "opens"
     },
     {
