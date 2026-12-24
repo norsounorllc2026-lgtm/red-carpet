@@ -124,7 +124,8 @@
     "yahoo news uk|nicole scherzinger dazzles in liquid keyhole cutout dress for first holiday season postsplit": "2026-12-21",
     "timeslive|for arts sake beautys new collectables": "2026-12-22",
     "hypebeast|yeezys towering ab01 boot drops on christmas day": "2026-12-23",
-    "gay city news|a style guide to code switching virgil ablohs archive at the shed": "2026-12-23"
+    "gay city news|a style guide to code switching virgil ablohs archive at the shed": "2026-12-23",
+    "yahoo news singapore|even after 20 years as a beauty editor i was still getting blush wrongheres what i learned": "2026-12-24"
   },
   "next": 0,
   "carousel": [
@@ -410,8 +411,8 @@
           "suiting",
           "dresses"
         ],
-        "image": "https://i1.wp.com/fashionstyledetroit.com/wp-content/uploads/2014/02/IN-THE-WORLD-OF-AFRICAN-AMERICAN-FASHIOn_Meet-Designer-KIMBERLY-GOLDSON.png?fit=2240%2C1260&ssl=1",
-        "photo_source": "https://fashionstyledetroit.com/in-the-world-of-african-american-fashion-meet-designer-kimberly-goldson/",
+        "image": "https://kimberlygoldson.com/assets/images/card.jpg?v=69bff141",
+        "photo_source": "https://kimberlygoldson.com",
         "headline": "",
         "url": "",
         "source": "",
@@ -1417,9 +1418,9 @@
       "instagram": ""
     },
     "Kimberly Goldson": {
-      "photo": "https://i.pinimg.com/736x/df/2d/42/df2d4207a72a849749078cc638cd9ec7.jpg",
-      "photo_source": "https://www.pinterest.com/pin/episode-32-kimberly-goldson--700591285766896592/",
-      "photo_date": "2026-11-14",
+      "photo": "https://kimberlygoldson.com/assets/images/card.jpg?v=69bff141",
+      "photo_source": "https://kimberlygoldson.com",
+      "photo_date": "2026-12-24",
       "instagram": ""
     },
     "Ursula Stephen": {
@@ -1605,7 +1606,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-23",
+      "photo_date": "2026-12-24",
       "instagram": ""
     },
     "Simone I. Smith": {
@@ -1800,12 +1801,12 @@
           "details": "https://www.bing.com/search?q=Pat+McGrath+makeup+artist",
           "instagram": "",
           "categories": [],
-          "image": "https://www.timeslive.co.za/resizer/v2/7TIKM3IBOVARRKVDLGZSMLFTVE.jpg?smart=true&auth=f3d2b765813d364a537553161827b521aa47ad97ae0e5a4cec8b494b319927e1&width=1200&height=630",
+          "image": "https://s.yimg.com/lo/mysterio/api/424c2b1e3fa93b74491d91cb40ff30ac4699329f576e234c5568f705561f6ba6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freal_simple_700%2F963a552baf4359510ac51a9f9c2e61a1.jpg",
           "photo_source": "",
-          "headline": "For art’s sake: beauty’s new collectables",
-          "url": "https://www.timeslive.co.za/lifestyle/2026-12-22-the-beauty-products-worth-coveting-now/",
-          "source": "TimesLIVE",
-          "published": "2026-12-22T00:47:00+00:00"
+          "headline": "Even After 20 Years as a Beauty Editor, I Was Still Getting Blush Wrong—Here’s What I Learned",
+          "url": "https://sg.news.yahoo.com/even-20-years-beauty-editor-192800888.html",
+          "source": "Yahoo News Singapore",
+          "published": "2026-12-23T11:28:00+00:00"
         },
         {
           "kind": "article",
