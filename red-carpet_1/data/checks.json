@@ -1,57 +1,18 @@
 {
-  "date": "2026-12-24",
-  "summary": "1 posted, 3 rejected, 1 earlier cards removed",
+  "date": "2026-12-25",
+  "summary": "0 posted, 1 rejected, 0 earlier cards removed",
   "articles": [
     {
-      "gallery": "designers",
-      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
-      "brand": "FUBU",
-      "headline": "Daymond John has a blunt message for anyone thinking about quitting their job to start a business",
-      "source": "FinanceBuzz on MSN",
-      "url": "https://www.msn.com/en-us/money/general/daymond-john-has-a-blunt-message-for-anyone-thinking-about-quitting-their-job-to-start-a-business/ar-AA2kdoYB",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Kimora Lee Simmons",
-      "brand": "Baby Phat",
-      "headline": "From Bratz to Baby Phat: The Christmas gifts every millennial wanted",
-      "source": "Baller Alert on MSN",
-      "url": "https://www.msn.com/en-us/news/other/from-bratz-to-baby-phat-the-christmas-gifts-every-millennial-wanted/ar-AA2khzyQ",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Tyler, the Creator",
-      "brand": "Golf Wang / Golf le Fleur",
-      "headline": "Tyler, The Creator e la NFL: il football secondo Golf Wang",
-      "source": "rapologia",
-      "url": "https://www.rapologia.it/golf-wang-nfl-tyler-the-creator-2026/",
-      "result": "rejected",
-      "reason": "article is not in English (language: it-it)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
       "gallery": "makeup",
-      "designer": "Pat McGrath",
-      "brand": "Pat McGrath Labs",
-      "headline": "Even After 20 Years as a Beauty Editor, I Was Still Getting Blush Wrong—Here’s What I Learned",
-      "source": "Yahoo News Singapore",
-      "url": "https://sg.news.yahoo.com/even-20-years-beauty-editor-192800888.html",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://s.yimg.com/lo/mysterio/api/424c2b1e3fa93b74491d91cb40ff30ac4699329f576e234c5568f705561f6ba6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freal_simple_700%2F963a552baf4359510ac51a9f9c2e61a1.jpg",
-      "photo_note": "article's main photo; photo checked (1200x800)",
+      "designer": "Sir John",
+      "brand": "Celebrity makeup artist (Beyoncé)",
+      "headline": "How to achieve a bold Beyonce-approved cat-eye eyeliner look",
+      "source": "Glam on MSN",
+      "url": "https://www.msn.com/en-us/lifestyle/other/how-to-achieve-a-bold-beyonce-approved-cat-eye-eyeliner-look/ar-AA2kiMRd",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
       "rejected_photos": []
     }
   ],
@@ -297,20 +258,8 @@
       "result": "opens"
     }
   ],
-  "rechecked": [
-    {
-      "designer": "Kimberly Goldson",
-      "headline": "",
-      "removed_because": "photo photo did not load (error 400)"
-    }
-  ],
+  "rechecked": [],
   "photos": [
-    {
-      "person": "Kimberly Goldson",
-      "photo": "https://kimberlygoldson.com/assets/images/card.jpg?v=69bff141",
-      "from": "https://kimberlygoldson.com",
-      "how": "their website"
-    },
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",
