@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "summary": "0 posted, 1 rejected, 0 earlier cards removed",
   "articles": [
     {
-      "gallery": "makeup",
-      "designer": "Sir John",
-      "brand": "Celebrity makeup artist (Beyoncé)",
-      "headline": "How to achieve a bold Beyonce-approved cat-eye eyeliner look",
-      "source": "Glam on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/how-to-achieve-a-bold-beyonce-approved-cat-eye-eyeliner-look/ar-AA2kiMRd",
+      "gallery": "hair",
+      "designer": "Lacy Redway",
+      "brand": "Celebrity hair stylist (Tessa Thompson, Tyla)",
+      "headline": "Lacy Redway creates liquid waves for Christian Siriano SS26",
+      "source": "Byrdie on MSN",
+      "url": "https://www.msn.com/en-us/news/other/lacy-redway-creates-liquid-waves-for-christian-siriano-ss26/vi-AA2kkZce",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
@@ -19,8 +19,8 @@
   "websites": [
     {
       "designer": "Ye (Kanye West)",
-      "website": "https://yeezy.com",
-      "result": "opens"
+      "website": "https://tour.yeezy.com",
+      "result": "listed website did NOT open; FOUND AUTOMATICALLY — add it to the designer list"
     },
     {
       "designer": "Virgil Abloh",

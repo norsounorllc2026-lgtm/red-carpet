@@ -136,7 +136,7 @@
       "origin": "Black American",
       "designer": "Ye (Kanye West)",
       "brand": "Yeezy",
-      "website": "https://yeezy.com",
+      "website": "https://tour.yeezy.com",
       "details": "https://www.bing.com/search?q=Yeezy+Ye+%28Kanye+West%29+designer",
       "instagram": "",
       "categories": [
@@ -957,7 +957,7 @@
         "origin": "Black American",
         "designer": "Ye (Kanye West)",
         "brand": "Yeezy",
-        "website": "https://yeezy.com",
+        "website": "https://tour.yeezy.com",
         "details": "https://www.bing.com/search?q=Yeezy+Ye+%28Kanye+West%29+designer",
         "instagram": "",
         "categories": [
@@ -1549,9 +1549,8 @@
       "instagram": "https://www.instagram.com/kimoraleesimmons/"
     },
     "Ye (Kanye West)": {
-      "photo": "https://yeezy.com/link-preview-white-corner-fade.png",
-      "photo_source": "https://yeezy.com",
-      "photo_date": "2026-11-14",
+      "site": "https://tour.yeezy.com",
+      "looked": "2026-12-26",
       "instagram": ""
     },
     "Brittany Kozerski": {
@@ -1606,7 +1605,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-25",
+      "photo_date": "2026-12-26",
       "instagram": ""
     },
     "Simone I. Smith": {
