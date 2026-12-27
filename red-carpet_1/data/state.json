@@ -125,10 +125,33 @@
     "timeslive|for arts sake beautys new collectables": "2026-12-22",
     "hypebeast|yeezys towering ab01 boot drops on christmas day": "2026-12-23",
     "gay city news|a style guide to code switching virgil ablohs archive at the shed": "2026-12-23",
-    "yahoo news singapore|even after 20 years as a beauty editor i was still getting blush wrongheres what i learned": "2026-12-24"
+    "yahoo news singapore|even after 20 years as a beauty editor i was still getting blush wrongheres what i learned": "2026-12-24",
+    "allhiphop|dame dash recalls rocawears 40 million debt and the price of borrowing": "2026-12-27",
+    "fashiontimes|kanye west releases 140 fauxleather yeezy jacket days after peta criticises him and bianca censori over leather outfits": "2026-12-27"
   },
   "next": 0,
   "carousel": [
+    {
+      "kind": "article",
+      "group": "designers",
+      "role": "designer",
+      "origin": "Black American",
+      "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
+      "brand": "Rocawear",
+      "website": "https://rocawear.com",
+      "details": "https://www.bing.com/search?q=Rocawear+Shawn+Carter+%28Jay-Z%29%2C+Damon+Dash+%26+Kareem+Burke+designer",
+      "instagram": "",
+      "categories": [
+        "streetwear",
+        "denim"
+      ],
+      "image": "https://allhiphop.com/wp-content/uploads/2025/03/Damon-Dash-1.jpg",
+      "photo_source": "",
+      "headline": "Dame Dash Recalls Rocawear’s $40 Million Debt And The Price Of Borrowing",
+      "url": "https://allhiphop.com/news/dame-dash-rocawear-40-million-debt-borrowing/",
+      "source": "AllHipHop",
+      "published": "2026-12-26T10:00:00+00:00"
+    },
     {
       "kind": "article",
       "group": "designers",
@@ -142,33 +165,12 @@
       "categories": [
         "comfort"
       ],
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fyeezy-ab-01-black-boot-christmas-release-date-001.jpg?q=90&w=800&cbr=1&fit=max",
+      "image": "https://d.fashiontimes.co.uk/en/full/1789036/kanye-west.png?w=942&f=d7155d0f66dc4100e5540616438f0cfc",
       "photo_source": "",
-      "headline": "YEEZY’s Towering AB-01 Boot Drops on Christmas Day",
-      "url": "https://hypebeast.com/2026/12/yeezy-ab-01-black-boot-christmas-release-date",
-      "source": "Hypebeast",
-      "published": "2026-12-22T15:10:00+00:00"
-    },
-    {
-      "kind": "article",
-      "group": "designers",
-      "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
-      "instagram": "",
-      "categories": [
-        "streetwear",
-        "couture"
-      ],
-      "image": "https://gaycitynews.com/wp-content/uploads/2026/12/IMG_5749-rotated-e1797970273355.jpeg?quality=51&w=700",
-      "photo_source": "",
-      "headline": "A style guide to code switching: Virgil Abloh’s archive at The Shed",
-      "url": "https://gaycitynews.com/guide-code-switching-virgil-abloh-archive-the-shed/",
-      "source": "Gay City News",
-      "published": "2026-12-22T12:13:00+00:00"
+      "headline": "Kanye West Releases $140 Faux-Leather YEEZY Jacket Days After PETA Criticises Him and Bianca Censori Over Leather Outfits",
+      "url": "https://www.fashiontimes.co.uk/kanye-west-yeezy-140-faux-leather-jacket-peta-criticism-1770466",
+      "source": "fashiontimes",
+      "published": "2026-12-27T06:00:00+00:00"
     },
     {
       "kind": "article",
@@ -553,21 +555,21 @@
         "group": "designers",
         "role": "designer",
         "origin": "Black American",
-        "designer": "Tremaine Emory",
-        "brand": "Denim Tears",
-        "website": "https://denimtears.com",
-        "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+        "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
+        "brand": "Rocawear",
+        "website": "https://rocawear.com",
+        "details": "https://www.bing.com/search?q=Rocawear+Shawn+Carter+%28Jay-Z%29%2C+Damon+Dash+%26+Kareem+Burke+designer",
         "instagram": "",
         "categories": [
-          "denim",
-          "streetwear"
+          "streetwear",
+          "denim"
         ],
-        "image": "https://d.fashiontimes.co.uk/en/full/1788164/timberland-cotton-wreath-boots.png?w=900&f=966a587ef7f05cd934c95bb1548ee867",
+        "image": "https://allhiphop.com/wp-content/uploads/2025/03/Damon-Dash-1.jpg",
         "photo_source": "",
-        "headline": "Timberland Releases $250 Boots Featuring Cotton Wreaths Symbolising America's History of Slavery",
-        "url": "https://www.fashiontimes.co.uk/timberland-denim-tears-cotton-wreath-boots-1769672",
-        "source": "fashiontimes",
-        "published": "2026-12-14T02:53:00+00:00"
+        "headline": "Dame Dash Recalls Rocawear’s $40 Million Debt And The Price Of Borrowing",
+        "url": "https://allhiphop.com/news/dame-dash-rocawear-40-million-debt-borrowing/",
+        "source": "AllHipHop",
+        "published": "2026-12-26T10:00:00+00:00"
       },
       {
         "kind": "article",
@@ -660,20 +662,21 @@
         "group": "designers",
         "role": "designer",
         "origin": "Black American",
-        "designer": "Pharrell Williams",
-        "brand": "Billionaire Boys Club / ICECREAM",
-        "website": "https://www.bbcicecream.com",
-        "details": "https://www.bing.com/search?q=Billionaire+Boys+Club+%2F+ICECREAM+Pharrell+Williams+designer",
+        "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
+        "brand": "Rocawear",
+        "website": "https://rocawear.com",
+        "details": "https://www.bing.com/search?q=Rocawear+Shawn+Carter+%28Jay-Z%29%2C+Damon+Dash+%26+Kareem+Burke+designer",
         "instagram": "",
         "categories": [
-          "streetwear"
+          "streetwear",
+          "denim"
         ],
-        "image": "https://pausemag.co.uk/wp-content/uploads/2026/12/637.-07_05_26_Billionaire_Boys_Club_Mainline_PS27_Look_01_0071.jpg",
+        "image": "https://allhiphop.com/wp-content/uploads/2025/03/Damon-Dash-1.jpg",
         "photo_source": "",
-        "headline": "Billionaire Boys Club Gets Its Game On for Pre-Spring 2027",
-        "url": "https://pausemag.co.uk/2026/12/billionaire-boys-club-gets-its-game-on-for-pre-spring-2027/",
-        "source": "PAUSE Online",
-        "published": "2026-12-17T02:41:00+00:00"
+        "headline": "Dame Dash Recalls Rocawear’s $40 Million Debt And The Price Of Borrowing",
+        "url": "https://allhiphop.com/news/dame-dash-rocawear-40-million-debt-borrowing/",
+        "source": "AllHipHop",
+        "published": "2026-12-26T10:00:00+00:00"
       },
       {
         "kind": "article",
@@ -963,12 +966,12 @@
         "categories": [
           "comfort"
         ],
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fyeezy-ab-01-black-boot-christmas-release-date-001.jpg?q=90&w=800&cbr=1&fit=max",
+        "image": "https://d.fashiontimes.co.uk/en/full/1789036/kanye-west.png?w=942&f=d7155d0f66dc4100e5540616438f0cfc",
         "photo_source": "",
-        "headline": "YEEZY’s Towering AB-01 Boot Drops on Christmas Day",
-        "url": "https://hypebeast.com/2026/12/yeezy-ab-01-black-boot-christmas-release-date",
-        "source": "Hypebeast",
-        "published": "2026-12-22T15:10:00+00:00"
+        "headline": "Kanye West Releases $140 Faux-Leather YEEZY Jacket Days After PETA Criticises Him and Bianca Censori Over Leather Outfits",
+        "url": "https://www.fashiontimes.co.uk/kanye-west-yeezy-140-faux-leather-jacket-peta-criticism-1770466",
+        "source": "fashiontimes",
+        "published": "2026-12-27T06:00:00+00:00"
       }
     ],
     "swim": [
@@ -1605,7 +1608,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-26",
+      "photo_date": "2026-12-27",
       "instagram": ""
     },
     "Simone I. Smith": {
@@ -1705,6 +1708,9 @@
       "instagram": ""
     },
     "Aurora James": {
+      "instagram": ""
+    },
+    "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke": {
       "instagram": ""
     }
   },

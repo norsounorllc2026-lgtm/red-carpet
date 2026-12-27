@@ -1,14 +1,40 @@
 {
-  "date": "2026-12-26",
-  "summary": "0 posted, 1 rejected, 0 earlier cards removed",
+  "date": "2026-12-27",
+  "summary": "2 posted, 1 rejected, 0 earlier cards removed",
   "articles": [
     {
-      "gallery": "hair",
-      "designer": "Lacy Redway",
-      "brand": "Celebrity hair stylist (Tessa Thompson, Tyla)",
-      "headline": "Lacy Redway creates liquid waves for Christian Siriano SS26",
+      "gallery": "designers",
+      "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
+      "brand": "Rocawear",
+      "headline": "Dame Dash Recalls Rocawear’s $40 Million Debt And The Price Of Borrowing",
+      "source": "AllHipHop",
+      "url": "https://allhiphop.com/news/dame-dash-rocawear-40-million-debt-borrowing/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://allhiphop.com/wp-content/uploads/2025/03/Damon-Dash-1.jpg",
+      "photo_note": "article's main photo; photo checked (1200x800)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Ye (Kanye West)",
+      "brand": "Yeezy",
+      "headline": "Kanye West Releases $140 Faux-Leather YEEZY Jacket Days After PETA Criticises Him and Bianca Censori Over Leather Outfits",
+      "source": "fashiontimes",
+      "url": "https://www.fashiontimes.co.uk/kanye-west-yeezy-140-faux-leather-jacket-peta-criticism-1770466",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://d.fashiontimes.co.uk/en/full/1789036/kanye-west.png?w=942&f=d7155d0f66dc4100e5540616438f0cfc",
+      "photo_note": "captioned with the designer's name; photo checked (942x628)",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Virgil Abloh",
+      "brand": "Off-White",
+      "headline": "Usher accepts Virgil Abloh award with empowering speech",
       "source": "Byrdie on MSN",
-      "url": "https://www.msn.com/en-us/news/other/lacy-redway-creates-liquid-waves-for-christian-siriano-ss26/vi-AA2kkZce",
+      "url": "https://www.msn.com/en-us/video/other/usher-accepts-virgil-abloh-award-with-empowering-speech/vi-AA2kobHp",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
@@ -20,7 +46,7 @@
     {
       "designer": "Ye (Kanye West)",
       "website": "https://tour.yeezy.com",
-      "result": "listed website did NOT open; FOUND AUTOMATICALLY — add it to the designer list"
+      "result": "listed website did NOT open; using website found earlier"
     },
     {
       "designer": "Virgil Abloh",
@@ -255,6 +281,11 @@
     {
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
+      "website": "https://rocawear.com",
       "result": "opens"
     }
   ],
