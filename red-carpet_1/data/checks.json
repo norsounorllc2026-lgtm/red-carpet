@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-27",
-  "summary": "2 posted, 1 rejected, 0 earlier cards removed",
+  "date": "2026-12-28",
+  "summary": "1 posted, 2 rejected, 1 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
-      "brand": "Rocawear",
-      "headline": "Dame Dash Recalls Rocawear’s $40 Million Debt And The Price Of Borrowing",
-      "source": "AllHipHop",
-      "url": "https://allhiphop.com/news/dame-dash-rocawear-40-million-debt-borrowing/",
+      "designer": "Letesha Renee",
+      "brand": "Eugene Taylor",
+      "headline": "Bobby Eugene Taylor",
+      "source": "The Daily Courier",
+      "url": "https://www.thedigitalcourier.com/archives/bobby-eugene-taylor/article_e168dc8d-44db-5ebb-95e7-05debb436400.html",
+      "result": "rejected",
+      "reason": "no designer talk near the name (likely a different person)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
+    {
+      "gallery": "designers",
+      "designer": "Kimora Lee Simmons",
+      "brand": "Baby Phat",
+      "headline": "Kimora Lee Simmons Celebrates Diddy’s Twin Daughters Turning 20",
+      "source": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/kimora-lee-simmons-celebrates-diddy-153333906.html",
       "result": "posted",
       "reason": "article verified",
-      "photo": "https://allhiphop.com/wp-content/uploads/2025/03/Damon-Dash-1.jpg",
-      "photo_note": "article's main photo; photo checked (1200x800)",
+      "photo": "https://s.yimg.com/lo/mysterio/api/18df47bddbbdb1dace33b1fdb591d49a4b5e1c228f4d179124e0920a05907fed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F828963a14a671c0eb4de9aa3733168cd.jpg",
+      "photo_note": "captioned with the designer's name; photo checked (1200x675)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Ye (Kanye West)",
       "brand": "Yeezy",
-      "headline": "Kanye West Releases $140 Faux-Leather YEEZY Jacket Days After PETA Criticises Him and Bianca Censori Over Leather Outfits",
-      "source": "fashiontimes",
-      "url": "https://www.fashiontimes.co.uk/kanye-west-yeezy-140-faux-leather-jacket-peta-criticism-1770466",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://d.fashiontimes.co.uk/en/full/1789036/kanye-west.png?w=942&f=d7155d0f66dc4100e5540616438f0cfc",
-      "photo_note": "captioned with the designer's name; photo checked (942x628)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Usher accepts Virgil Abloh award with empowering speech",
-      "source": "Byrdie on MSN",
-      "url": "https://www.msn.com/en-us/video/other/usher-accepts-virgil-abloh-award-with-empowering-speech/vi-AA2kobHp",
+      "headline": "Yeezy streetwear era",
+      "source": "Godsway Williams on MSN",
+      "url": "https://www.msn.com/en-us/news/other/yeezy-streetwear-era/vi-AA22Z159",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
@@ -44,9 +44,14 @@
   ],
   "websites": [
     {
+      "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
+      "website": "https://rocawear.com",
+      "result": "opens"
+    },
+    {
       "designer": "Ye (Kanye West)",
-      "website": "https://tour.yeezy.com",
-      "result": "listed website did NOT open; using website found earlier"
+      "website": "https://yeezy.com",
+      "result": "opens"
     },
     {
       "designer": "Virgil Abloh",
@@ -149,11 +154,6 @@
       "result": "opens"
     },
     {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
-      "result": "opens"
-    },
-    {
       "designer": "Ev Bravado & Téla D'Amore",
       "website": "https://whodecideswar.com",
       "result": "opens"
@@ -174,8 +174,8 @@
       "result": "opens"
     },
     {
-      "designer": "Pharrell Williams",
-      "website": "https://www.bbcicecream.com",
+      "designer": "Tremaine Emory",
+      "website": "https://denimtears.com",
       "result": "opens"
     },
     {
@@ -282,14 +282,15 @@
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
       "result": "opens"
-    },
-    {
-      "designer": "Shawn Carter (Jay-Z), Damon Dash & Kareem Burke",
-      "website": "https://rocawear.com",
-      "result": "opens"
     }
   ],
-  "rechecked": [],
+  "rechecked": [
+    {
+      "designer": "Tremaine Emory",
+      "headline": "Timberland Releases $250 Boots Featuring Cotton Wreaths Symbolising America's History of Slavery",
+      "removed_because": "photo photo did not load (ReadTimeout)"
+    }
+  ],
   "photos": [
     {
       "person": "Dynasty & Soull Ogun",
