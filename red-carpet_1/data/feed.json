@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:40:44.837421+00:00",
+  "updated": "2026-12-29T19:02:19.417956+00:00",
   "carousel": [
     {
       "kind": "article",
@@ -44,7 +44,7 @@
       "published": "2026-12-27T06:00:00+00:00"
     },
     {
-      "kind": "article",
+      "kind": "profile",
       "group": "designers",
       "role": "designer",
       "origin": "Ghanaian heritage",
@@ -57,12 +57,12 @@
         "streetwear",
         "couture"
       ],
-      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/6d9472e5b59de51dd95521a419c3a3da958e013457979783636e3925126f549d",
-      "photo_source": "",
-      "headline": "Retrospective honours late fashion trailblazer Virgil Abloh",
-      "url": "https://www.straitstimes.com/life/style/retrospective-honours-late-fashion-trailblazer-virgil-abloh",
-      "source": "The Straits Times",
-      "published": "2026-12-17T04:25:00+00:00"
+      "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
+      "photo_source": "https://www.off---white.com",
+      "headline": "",
+      "url": "",
+      "source": "",
+      "published": ""
     },
     {
       "kind": "article",
@@ -1077,7 +1077,7 @@
           "origin": "",
           "designer": "Matthew Harris",
           "brand": "Mateo New York",
-          "website": "https://mateonewyork.com",
+          "website": "https://www.bing.com/search?q=Mateo+New+York+Matthew+Harris+designer",
           "details": "https://www.bing.com/search?q=Mateo+New+York+Matthew+Harris+designer",
           "instagram": "",
           "categories": [

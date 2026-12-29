@@ -175,7 +175,7 @@
       "published": "2026-12-27T06:00:00+00:00"
     },
     {
-      "kind": "article",
+      "kind": "profile",
       "group": "designers",
       "role": "designer",
       "origin": "Ghanaian heritage",
@@ -188,12 +188,12 @@
         "streetwear",
         "couture"
       ],
-      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/6d9472e5b59de51dd95521a419c3a3da958e013457979783636e3925126f549d",
-      "photo_source": "",
-      "headline": "Retrospective honours late fashion trailblazer Virgil Abloh",
-      "url": "https://www.straitstimes.com/life/style/retrospective-honours-late-fashion-trailblazer-virgil-abloh",
-      "source": "The Straits Times",
-      "published": "2026-12-17T04:25:00+00:00"
+      "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
+      "photo_source": "https://www.off---white.com",
+      "headline": "",
+      "url": "",
+      "source": "",
+      "published": ""
     },
     {
       "kind": "article",
@@ -1173,7 +1173,7 @@
         "origin": "",
         "designer": "Matthew Harris",
         "brand": "Mateo New York",
-        "website": "https://mateonewyork.com",
+        "website": "https://www.bing.com/search?q=Mateo+New+York+Matthew+Harris+designer",
         "details": "https://www.bing.com/search?q=Mateo+New+York+Matthew+Harris+designer",
         "instagram": "",
         "categories": [
@@ -1598,10 +1598,8 @@
       "instagram": ""
     },
     "Matthew Harris": {
-      "photo": "https://mateonewyork.com/cdn/shop/collections/Untitled-1_b8b6e664-4c63-4da1-8db3-27bc06a0924e.webp?v=1775981915&width=400",
-      "photo_source": "https://mateonewyork.com",
-      "photo_date": "2026-11-14",
-      "instagram": ""
+      "site": "",
+      "looked": "2026-12-29"
     },
     "Johnny Nelson": {
       "photo": "https://johnnynelson.nyc/cdn/shop/products/malcolmxring_720x.jpg?v=1598943445",
@@ -1612,7 +1610,7 @@
     "Dynasty & Soull Ogun": {
       "photo": "",
       "photo_source": "",
-      "photo_date": "2026-12-28",
+      "photo_date": "2026-12-29",
       "instagram": ""
     },
     "Simone I. Smith": {
