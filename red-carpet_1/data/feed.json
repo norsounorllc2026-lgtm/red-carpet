@@ -1,27 +1,25 @@
 {
-  "updated": "2026-12-29T19:02:19.417956+00:00",
+  "updated": "2026-12-30T23:16:12.861574+00:00",
   "carousel": [
     {
       "kind": "article",
       "group": "designers",
       "role": "designer",
       "origin": "Black American",
-      "designer": "Kimora Lee Simmons",
-      "brand": "Baby Phat",
-      "website": "https://babyphat.com",
-      "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-      "instagram": "https://www.instagram.com/kimoraleesimmons/",
+      "designer": "Pharrell Williams",
+      "brand": "Billionaire Boys Club / ICECREAM",
+      "website": "https://www.bbcicecream.com",
+      "details": "https://www.bing.com/search?q=Billionaire+Boys+Club+%2F+ICECREAM+Pharrell+Williams+designer",
+      "instagram": "",
       "categories": [
-        "streetwear",
-        "denim",
-        "comfort"
+        "streetwear"
       ],
-      "image": "https://s.yimg.com/lo/mysterio/api/18df47bddbbdb1dace33b1fdb591d49a4b5e1c228f4d179124e0920a05907fed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F828963a14a671c0eb4de9aa3733168cd.jpg",
+      "image": "https://img.hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week.webp?max-h=442&w=760&fit=crop&crop=faces,center",
       "photo_source": "",
-      "headline": "Kimora Lee Simmons Celebrates Diddy’s Twin Daughters Turning 20",
-      "url": "https://www.yahoo.com/entertainment/celebrity/articles/kimora-lee-simmons-celebrates-diddy-153333906.html",
-      "source": "Yahoo",
-      "published": "2026-12-28T07:33:00+00:00"
+      "headline": "Pharrell's Billionaire Boys Club Shutters NYC, Miami Flagships Within a Week",
+      "url": "https://hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week/",
+      "source": "Hoodline",
+      "published": "2026-12-30T13:07:00+00:00"
     },
     {
       "kind": "article",
@@ -36,33 +34,32 @@
       "categories": [
         "comfort"
       ],
-      "image": "https://d.fashiontimes.co.uk/en/full/1789036/kanye-west.png?w=942&f=d7155d0f66dc4100e5540616438f0cfc",
+      "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/size/w1304/format/webp/2026/12/kanye-west-former-hidden-hills-estate-the-agency-1.webp",
       "photo_source": "",
-      "headline": "Kanye West Releases $140 Faux-Leather YEEZY Jacket Days After PETA Criticises Him and Bianca Censori Over Leather Outfits",
-      "url": "https://www.fashiontimes.co.uk/kanye-west-yeezy-140-faux-leather-jacket-peta-criticism-1770466",
-      "source": "fashiontimes",
-      "published": "2026-12-27T06:00:00+00:00"
+      "headline": "Rapper Kanye West, Yeezy firms ordered to pay $438,558 over uncleared Hurricane sample",
+      "url": "https://www.billionaires.africa/2026/12/30/rapper-kanye-west-yeezy-firms-ordered-to-pay-438-558-over-uncleared-hurricane-sample/",
+      "source": "billionaires",
+      "published": "2026-12-30T05:43:00+00:00"
     },
     {
-      "kind": "profile",
+      "kind": "article",
       "group": "designers",
       "role": "designer",
-      "origin": "Ghanaian heritage",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "website": "https://www.off---white.com",
-      "details": "https://www.bing.com/search?q=Off-White+Virgil+Abloh+designer",
+      "origin": "",
+      "designer": "Joe Robinson",
+      "brand": "Joe Freshgoods",
+      "website": "https://joefreshgoods.com",
+      "details": "https://www.bing.com/search?q=Joe+Freshgoods+Joe+Robinson+designer",
       "instagram": "",
       "categories": [
-        "streetwear",
-        "couture"
+        "streetwear"
       ],
-      "image": "https://assets.contentsvc.com/offwhite/sha256/f1d2819036cc8932ac55e637567fb47df29e4277da6cc19ee89bfffee0c08c93/GIFT_SNEAKERS.jpg?w=1920&h=1800&fm=avif",
-      "photo_source": "https://www.off---white.com",
-      "headline": "",
-      "url": "",
-      "source": "",
-      "published": ""
+      "image": "https://cdn.sanity.io/images/pu5wtzfc/production/0670dc1d040eac591f4cc1763b3ef5164ef5595f-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630",
+      "photo_source": "",
+      "headline": "A Look Back at New Balance’s 2026 Collaborations",
+      "url": "https://houseofheat.co/new-balance/every-new-balance-collab-released-2026",
+      "source": "houseofheat",
+      "published": "2026-12-29T16:00:00+00:00"
     },
     {
       "kind": "article",
@@ -234,7 +231,7 @@
           "published": "2026-12-21T11:10:00+00:00"
         },
         {
-          "kind": "article",
+          "kind": "profile",
           "group": "designers",
           "role": "designer",
           "origin": "",
@@ -246,12 +243,12 @@
           "categories": [
             "dresses"
           ],
-          "image": "https://i0.wp.com/texasmetronews.com/wp-content/uploads/2026/11/11-20-26-Sylvia-Mollie-Black-Business-Spotlight.png?w=433&ssl=1",
+          "image": "",
           "photo_source": "",
-          "headline": "Black Business: Sylvia Mollie",
-          "url": "https://texasmetronews.com/black-business-sylvia-mollie/",
-          "source": "Texas Metro News",
-          "published": "2026-11-19T16:00:00+00:00"
+          "headline": "",
+          "url": "",
+          "source": "",
+          "published": ""
         },
         {
           "kind": "article",
@@ -549,43 +546,40 @@
           "group": "designers",
           "role": "designer",
           "origin": "Black American",
-          "designer": "Kimora Lee Simmons",
-          "brand": "Baby Phat",
-          "website": "https://babyphat.com",
-          "details": "https://www.bing.com/search?q=Baby+Phat+Kimora+Lee+Simmons+designer",
-          "instagram": "https://www.instagram.com/kimoraleesimmons/",
-          "categories": [
-            "streetwear",
-            "denim",
-            "comfort"
-          ],
-          "image": "https://s.yimg.com/lo/mysterio/api/18df47bddbbdb1dace33b1fdb591d49a4b5e1c228f4d179124e0920a05907fed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F828963a14a671c0eb4de9aa3733168cd.jpg",
-          "photo_source": "",
-          "headline": "Kimora Lee Simmons Celebrates Diddy’s Twin Daughters Turning 20",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kimora-lee-simmons-celebrates-diddy-153333906.html",
-          "source": "Yahoo",
-          "published": "2026-12-28T07:33:00+00:00"
-        },
-        {
-          "kind": "profile",
-          "group": "designers",
-          "role": "designer",
-          "origin": "Black American",
-          "designer": "Tremaine Emory",
-          "brand": "Denim Tears",
-          "website": "https://denimtears.com",
-          "details": "https://www.bing.com/search?q=Denim+Tears+Tremaine+Emory+designer",
+          "designer": "Pharrell Williams",
+          "brand": "Billionaire Boys Club / ICECREAM",
+          "website": "https://www.bbcicecream.com",
+          "details": "https://www.bing.com/search?q=Billionaire+Boys+Club+%2F+ICECREAM+Pharrell+Williams+designer",
           "instagram": "",
           "categories": [
-            "denim",
             "streetwear"
           ],
-          "image": "https://denimtears.com/cdn/shop/files/L1005329.jpg?v=1796395925&width=2048",
-          "photo_source": "https://denimtears.com",
-          "headline": "",
-          "url": "",
-          "source": "",
-          "published": ""
+          "image": "https://img.hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week.webp?max-h=442&w=760&fit=crop&crop=faces,center",
+          "photo_source": "",
+          "headline": "Pharrell's Billionaire Boys Club Shutters NYC, Miami Flagships Within a Week",
+          "url": "https://hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week/",
+          "source": "Hoodline",
+          "published": "2026-12-30T13:07:00+00:00"
+        },
+        {
+          "kind": "article",
+          "group": "designers",
+          "role": "designer",
+          "origin": "",
+          "designer": "Joe Robinson",
+          "brand": "Joe Freshgoods",
+          "website": "https://joefreshgoods.com",
+          "details": "https://www.bing.com/search?q=Joe+Freshgoods+Joe+Robinson+designer",
+          "instagram": "",
+          "categories": [
+            "streetwear"
+          ],
+          "image": "https://cdn.sanity.io/images/pu5wtzfc/production/0670dc1d040eac591f4cc1763b3ef5164ef5595f-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630",
+          "photo_source": "",
+          "headline": "A Look Back at New Balance’s 2026 Collaborations",
+          "url": "https://houseofheat.co/new-balance/every-new-balance-collab-released-2026",
+          "source": "houseofheat",
+          "published": "2026-12-29T16:00:00+00:00"
         },
         {
           "kind": "profile",
@@ -862,12 +856,12 @@
           "categories": [
             "comfort"
           ],
-          "image": "https://d.fashiontimes.co.uk/en/full/1789036/kanye-west.png?w=942&f=d7155d0f66dc4100e5540616438f0cfc",
+          "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/size/w1304/format/webp/2026/12/kanye-west-former-hidden-hills-estate-the-agency-1.webp",
           "photo_source": "",
-          "headline": "Kanye West Releases $140 Faux-Leather YEEZY Jacket Days After PETA Criticises Him and Bianca Censori Over Leather Outfits",
-          "url": "https://www.fashiontimes.co.uk/kanye-west-yeezy-140-faux-leather-jacket-peta-criticism-1770466",
-          "source": "fashiontimes",
-          "published": "2026-12-27T06:00:00+00:00"
+          "headline": "Rapper Kanye West, Yeezy firms ordered to pay $438,558 over uncleared Hurricane sample",
+          "url": "https://www.billionaires.africa/2026/12/30/rapper-kanye-west-yeezy-firms-ordered-to-pay-438-558-over-uncleared-hurricane-sample/",
+          "source": "billionaires",
+          "published": "2026-12-30T05:43:00+00:00"
         }
       ]
     },
@@ -1077,7 +1071,7 @@
           "origin": "",
           "designer": "Matthew Harris",
           "brand": "Mateo New York",
-          "website": "https://www.bing.com/search?q=Mateo+New+York+Matthew+Harris+designer",
+          "website": "https://mateonewyork.com",
           "details": "https://www.bing.com/search?q=Mateo+New+York+Matthew+Harris+designer",
           "instagram": "",
           "categories": [

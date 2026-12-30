@@ -1,71 +1,50 @@
 {
-  "date": "2026-12-29",
-  "summary": "0 posted, 5 rejected, 1 earlier cards removed",
+  "date": "2026-12-30",
+  "summary": "3 posted, 0 rejected, 1 earlier cards removed",
   "articles": [
     {
       "gallery": "designers",
-      "designer": "Letesha Renee",
-      "brand": "Eugene Taylor",
-      "headline": "Bobby Eugene Taylor",
-      "source": "The Daily Courier",
-      "url": "https://www.thedigitalcourier.com/archives/bobby-eugene-taylor/article_e168dc8d-44db-5ebb-95e7-05debb436400.html",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
+      "designer": "Pharrell Williams",
+      "brand": "Billionaire Boys Club / ICECREAM",
+      "headline": "Pharrell's Billionaire Boys Club Shutters NYC, Miami Flagships Within a Week",
+      "source": "Hoodline",
+      "url": "https://hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://img.hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week.webp?max-h=442&w=760&fit=crop&crop=faces,center",
+      "photo_note": "alt text names the designer; photo checked (760x442)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
       "designer": "Ye (Kanye West)",
       "brand": "Yeezy",
-      "headline": "Ye must pay $439K after ‘Hurricane’ copyright infringement verdict finalized by judge",
-      "source": "WGAU Radio",
-      "url": "https://www.wgauradio.com/news/trending/ye-must-pay-439k-after-hurricane-copyright-infringement-verdict-finalized-by-judge/JMAN4UMWGFAM3OOMAPES42HFMY/",
-      "result": "rejected",
-      "reason": "no designer talk near the name (likely a different person)",
-      "photo": "",
-      "photo_note": "",
+      "headline": "Rapper Kanye West, Yeezy firms ordered to pay $438,558 over uncleared Hurricane sample",
+      "source": "billionaires",
+      "url": "https://www.billionaires.africa/2026/12/30/rapper-kanye-west-yeezy-firms-ordered-to-pay-438-558-over-uncleared-hurricane-sample/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/size/w1304/format/webp/2026/12/kanye-west-former-hidden-hills-estate-the-agency-1.webp",
+      "photo_note": "captioned with the designer's name; photo checked (1200x1122)",
       "rejected_photos": []
     },
     {
       "gallery": "designers",
-      "designer": "Ye (Kanye West)",
-      "brand": "Yeezy",
-      "headline": "Kanye West's $5,800 shoes got more attention than his 2012 fashion show",
-      "source": "understitch, on MSN",
-      "url": "https://www.msn.com/en-us/news/other/kanye-west-s-5-800-shoes-got-more-attention-than-his-2012-fashion-show/vi-AA2kxXAW",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Nike SNKRS Most Sought-After Sneakers of 2026 — Travis Scott Collab, Kobe Protro, Virgil Abloh Archive: The Year’s Most Demanded Releases",
-      "source": "Men's Journal",
-      "url": "https://www.mensjournal.com/style/nike-snkrs-most-sought-after-sneakers-2026",
-      "result": "rejected",
-      "reason": "link returned error 403",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Virgil Abloh",
-      "brand": "Off-White",
-      "headline": "Skating the $2,000 Nike Off-White Blazers",
-      "source": "YouTube on MSN",
-      "url": "https://www.msn.com/en-us/lifestyle/other/skating-the-2-000-nike-off-white-blazers/vi-AA26QEuu",
-      "result": "rejected",
-      "reason": "page has almost no article text (paywall or blocked)",
-      "photo": "",
-      "photo_note": "",
-      "rejected_photos": []
+      "designer": "Joe Robinson",
+      "brand": "Joe Freshgoods",
+      "headline": "A Look Back at New Balance’s 2026 Collaborations",
+      "source": "houseofheat",
+      "url": "https://houseofheat.co/new-balance/every-new-balance-collab-released-2026",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/0670dc1d040eac591f4cc1763b3ef5164ef5595f-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630",
+      "photo_note": "article's main photo; photo checked (1200x630)",
+      "rejected_photos": [
+        {
+          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/f78c4ea92302343b3b597c43dfc4ae9417402429-2000x888.png/Joe-Freshgoods-New-Balance-Made-In-USA-990v3-Uniform-Clothes-Collection.png?w=320&h=142&auto=format",
+          "reason": "too small (320x142)"
+        }
+      ]
     }
   ],
   "websites": [
@@ -271,8 +250,8 @@
     },
     {
       "designer": "Matthew Harris",
-      "website": "(none)",
-      "result": "listed website did NOT open; no official website found — using a search link"
+      "website": "https://mateonewyork.com",
+      "result": "opens"
     },
     {
       "designer": "Johnny Nelson",
@@ -303,16 +282,32 @@
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
       "result": "opens"
+    },
+    {
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
+      "result": "opens"
+    },
+    {
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
+      "result": "opens"
     }
   ],
   "rechecked": [
     {
-      "designer": "Virgil Abloh",
-      "headline": "Retrospective honours late fashion trailblazer Virgil Abloh",
-      "removed_because": "link returned error 202"
+      "designer": "Kenya Freeman",
+      "headline": "Black Business: Sylvia Mollie",
+      "removed_because": "link did not open"
     }
   ],
   "photos": [
+    {
+      "person": "Kenya Freeman",
+      "photo": "(none found)",
+      "from": "",
+      "how": ""
+    },
     {
       "person": "Dynasty & Soull Ogun",
       "photo": "(none found)",
