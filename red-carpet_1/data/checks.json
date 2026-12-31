@@ -1,56 +1,60 @@
 {
-  "date": "2026-12-30",
-  "summary": "3 posted, 0 rejected, 1 earlier cards removed",
+  "date": "2026-12-31",
+  "summary": "1 posted, 2 rejected, 1 earlier cards removed",
   "articles": [
+    {
+      "gallery": "designers",
+      "designer": "Dapper Dan",
+      "brand": "Dapper Dan of Harlem",
+      "headline": "Blessed: trailer",
+      "source": "IMDb on MSN",
+      "url": "https://www.msn.com/en-us/news/other/blessed-trailer/vi-AA2kGwL1",
+      "result": "rejected",
+      "reason": "page has almost no article text (paywall or blocked)",
+      "photo": "",
+      "photo_note": "",
+      "rejected_photos": []
+    },
     {
       "gallery": "designers",
       "designer": "Pharrell Williams",
       "brand": "Billionaire Boys Club / ICECREAM",
-      "headline": "Pharrell's Billionaire Boys Club Shutters NYC, Miami Flagships Within a Week",
-      "source": "Hoodline",
-      "url": "https://hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://img.hoodline.com/2026/12/pharrell-s-billionaire-boys-club-shutters-nyc-miami-flagships-within-a-week.webp?max-h=442&w=760&fit=crop&crop=faces,center",
-      "photo_note": "alt text names the designer; photo checked (760x442)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Ye (Kanye West)",
-      "brand": "Yeezy",
-      "headline": "Rapper Kanye West, Yeezy firms ordered to pay $438,558 over uncleared Hurricane sample",
-      "source": "billionaires",
-      "url": "https://www.billionaires.africa/2026/12/30/rapper-kanye-west-yeezy-firms-ordered-to-pay-438-558-over-uncleared-hurricane-sample/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/size/w1304/format/webp/2026/12/kanye-west-former-hidden-hills-estate-the-agency-1.webp",
-      "photo_note": "captioned with the designer's name; photo checked (1200x1122)",
-      "rejected_photos": []
-    },
-    {
-      "gallery": "designers",
-      "designer": "Joe Robinson",
-      "brand": "Joe Freshgoods",
-      "headline": "A Look Back at New Balance’s 2026 Collaborations",
-      "source": "houseofheat",
-      "url": "https://houseofheat.co/new-balance/every-new-balance-collab-released-2026",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/0670dc1d040eac591f4cc1763b3ef5164ef5595f-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630",
-      "photo_note": "article's main photo; photo checked (1200x630)",
+      "headline": "Pharrell’s Billionaire Boys Club Prepares to Exit Miami and New York",
+      "source": "EURweb",
+      "url": "https://eurweb.com/billionaire-boys-club-miami-nyc-store-closures/",
+      "result": "rejected",
+      "reason": "article verified but no usable photo found",
+      "photo": "",
+      "photo_note": "no usable photo found",
       "rejected_photos": [
         {
-          "photo": "https://cdn.sanity.io/images/pu5wtzfc/production/f78c4ea92302343b3b597c43dfc4ae9417402429-2000x888.png/Joe-Freshgoods-New-Balance-Made-In-USA-990v3-Uniform-Clothes-Collection.png?w=320&h=142&auto=format",
-          "reason": "too small (320x142)"
+          "photo": "https://eurweb.com/wp-content/uploads/2023/06/Pharrell-Williams-Louis-Vuitton-star-studded-debut-Stefano-Rellandini-AFP-Getty-Images-cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbGo1Z2h1.jpg",
+          "reason": "too small (698x340)"
+        },
+        {
+          "photo": "http://www.bing.com/th?id=ONUT.gbT1JmGVqIetbtsct_B-Bg&pid=News",
+          "reason": "too small (600x399)"
         }
       ]
+    },
+    {
+      "gallery": "designers",
+      "designer": "Pharrell Williams",
+      "brand": "Billionaire Boys Club / ICECREAM",
+      "headline": "Billionaire Boys Club: Pharrell Williams to Close Two Flagship Stores in the United States",
+      "source": "Luxus Plus",
+      "url": "https://luxus-plus.com/en/billionaire-boys-club-pharrell-williams-to-close-two-flagship-stores-in-the-united-states/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://luxus-plus.com/wp-content/uploads/2026/12/GettyImages-622094620-scaled.jpg",
+      "photo_note": "article's main photo; photo checked (2560x1707)",
+      "rejected_photos": []
     }
   ],
   "websites": [
     {
-      "designer": "Kimora Lee Simmons",
-      "website": "https://babyphat.com",
+      "designer": "Pharrell Williams",
+      "website": "https://www.bbcicecream.com",
       "result": "opens"
     },
     {
@@ -59,8 +63,8 @@
       "result": "opens"
     },
     {
-      "designer": "Virgil Abloh",
-      "website": "https://www.off---white.com",
+      "designer": "Joe Robinson",
+      "website": "https://joefreshgoods.com",
       "result": "opens"
     },
     {
@@ -159,6 +163,11 @@
       "result": "opens"
     },
     {
+      "designer": "Kimora Lee Simmons",
+      "website": "https://babyphat.com",
+      "result": "opens"
+    },
+    {
       "designer": "Ev Bravado & Téla D'Amore",
       "website": "https://whodecideswar.com",
       "result": "opens"
@@ -179,13 +188,13 @@
       "result": "opens"
     },
     {
-      "designer": "Tremaine Emory",
-      "website": "https://denimtears.com",
+      "designer": "Tyler, the Creator",
+      "website": "https://golfwang.com",
       "result": "opens"
     },
     {
-      "designer": "Tyler, the Creator",
-      "website": "https://golfwang.com",
+      "designer": "Virgil Abloh",
+      "website": "https://www.off---white.com",
       "result": "opens"
     },
     {
@@ -282,26 +291,22 @@
       "designer": "B Michael",
       "website": "https://bmichaelamerica.com",
       "result": "opens"
-    },
-    {
-      "designer": "Pharrell Williams",
-      "website": "https://www.bbcicecream.com",
-      "result": "opens"
-    },
-    {
-      "designer": "Joe Robinson",
-      "website": "https://joefreshgoods.com",
-      "result": "opens"
     }
   ],
   "rechecked": [
     {
-      "designer": "Kenya Freeman",
-      "headline": "Black Business: Sylvia Mollie",
-      "removed_because": "link did not open"
+      "designer": "Victor Glemaud",
+      "headline": "",
+      "removed_because": "photo photo did not load (ConnectTimeout)"
     }
   ],
   "photos": [
+    {
+      "person": "Victor Glemaud",
+      "photo": "(none found)",
+      "from": "",
+      "how": ""
+    },
     {
       "person": "Kenya Freeman",
       "photo": "(none found)",
@@ -310,6 +315,12 @@
     },
     {
       "person": "Dynasty & Soull Ogun",
+      "photo": "(none found)",
+      "from": "",
+      "how": ""
+    },
+    {
+      "person": "Pharrell Williams",
       "photo": "(none found)",
       "from": "",
       "how": ""
