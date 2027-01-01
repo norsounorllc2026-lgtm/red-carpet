@@ -1,14 +1,27 @@
 {
-  "date": "2026-12-31",
-  "summary": "1 posted, 2 rejected, 1 earlier cards removed",
+  "date": "2027-01-01",
+  "summary": "1 posted, 2 rejected, 0 earlier cards removed",
   "articles": [
+    {
+      "gallery": "designers",
+      "designer": "Sergio Hudson",
+      "brand": "Sergio Hudson",
+      "headline": "Sergio Hudson",
+      "source": "The Impression",
+      "url": "https://theimpression.com/designer/sergio-hudson/",
+      "result": "posted",
+      "reason": "article verified",
+      "photo": "https://theimpression.com/wp-content/uploads/2026/09/fio00045-12000448-770x1155.jpg",
+      "photo_note": "alt text names the designer; photo checked (770x1155)",
+      "rejected_photos": []
+    },
     {
       "gallery": "designers",
       "designer": "Dapper Dan",
       "brand": "Dapper Dan of Harlem",
       "headline": "Blessed: trailer",
       "source": "IMDb on MSN",
-      "url": "https://www.msn.com/en-us/news/other/blessed-trailer/vi-AA2kGwL1",
+      "url": "https://www.msn.com/en-us/entertainment/celebrities/blessed-trailer/vi-AA2kGwL1",
       "result": "rejected",
       "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
@@ -17,37 +30,15 @@
     },
     {
       "gallery": "designers",
-      "designer": "Pharrell Williams",
-      "brand": "Billionaire Boys Club / ICECREAM",
-      "headline": "Pharrell’s Billionaire Boys Club Prepares to Exit Miami and New York",
-      "source": "EURweb",
-      "url": "https://eurweb.com/billionaire-boys-club-miami-nyc-store-closures/",
+      "designer": "Daymond John, J. Alexander Martin, Keith Perrin & Carl Brown",
+      "brand": "FUBU",
+      "headline": "Daymond John has a blunt message for anyone thinking about quitting their job to start a business",
+      "source": "FinanceBuzz on MSN",
+      "url": "https://www.msn.com/en-us/news/other/daymond-john-has-a-blunt-message-for-anyone-thinking-about-quitting-their-job-to-start-a-business/ar-AA2kdoYB",
       "result": "rejected",
-      "reason": "article verified but no usable photo found",
+      "reason": "page has almost no article text (paywall or blocked)",
       "photo": "",
-      "photo_note": "no usable photo found",
-      "rejected_photos": [
-        {
-          "photo": "https://eurweb.com/wp-content/uploads/2023/06/Pharrell-Williams-Louis-Vuitton-star-studded-debut-Stefano-Rellandini-AFP-Getty-Images-cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbGo1Z2h1.jpg",
-          "reason": "too small (698x340)"
-        },
-        {
-          "photo": "http://www.bing.com/th?id=ONUT.gbT1JmGVqIetbtsct_B-Bg&pid=News",
-          "reason": "too small (600x399)"
-        }
-      ]
-    },
-    {
-      "gallery": "designers",
-      "designer": "Pharrell Williams",
-      "brand": "Billionaire Boys Club / ICECREAM",
-      "headline": "Billionaire Boys Club: Pharrell Williams to Close Two Flagship Stores in the United States",
-      "source": "Luxus Plus",
-      "url": "https://luxus-plus.com/en/billionaire-boys-club-pharrell-williams-to-close-two-flagship-stores-in-the-united-states/",
-      "result": "posted",
-      "reason": "article verified",
-      "photo": "https://luxus-plus.com/wp-content/uploads/2026/12/GettyImages-622094620-scaled.jpg",
-      "photo_note": "article's main photo; photo checked (2560x1707)",
+      "photo_note": "",
       "rejected_photos": []
     }
   ],
@@ -293,34 +284,22 @@
       "result": "opens"
     }
   ],
-  "rechecked": [
-    {
-      "designer": "Victor Glemaud",
-      "headline": "",
-      "removed_because": "photo photo did not load (ConnectTimeout)"
-    }
-  ],
+  "rechecked": [],
   "photos": [
     {
       "person": "Victor Glemaud",
-      "photo": "(none found)",
-      "from": "",
-      "how": ""
+      "photo": "https://image-cdn.hypb.st/https://hypebeast.com/image/2020/07/victor-glemaud-fw2020-03.jpg?w=1260&cbr=1&q=90&fit=max",
+      "from": "https://hypebeast.com/2020/7/victor-glemaud-designer-profile-equality-body-inclusivity",
+      "how": "image search"
     },
     {
       "person": "Kenya Freeman",
-      "photo": "(none found)",
-      "from": "",
-      "how": ""
+      "photo": "https://sewinwithjuki.com/wp-content/uploads/2021/10/kenya.jpeg",
+      "from": "https://sewinwithjuki.com/2021/10/23/juki-designer-ambassador-kenya-freeman/",
+      "how": "image search"
     },
     {
       "person": "Dynasty & Soull Ogun",
-      "photo": "(none found)",
-      "from": "",
-      "how": ""
-    },
-    {
-      "person": "Pharrell Williams",
       "photo": "(none found)",
       "from": "",
       "how": ""
